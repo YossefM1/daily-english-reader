@@ -1,0 +1,162 @@
+{
+  "date": "2026-11-29",
+  "article_id": "C",
+  "article_title": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
+  "article_url": "https://www.bbc.co.uk/news/articles/cm98x7ky84g7o?at_medium=RSS&at_campaign=rss",
+  "article_level": "C",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level C; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "C-1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the article's central explanation for the decline in pill use?",
+      "difficulty": "C",
+      "options": [
+        "The pill has been withdrawn from the UK market",
+        "A complex shift involving wider choice, concerns about side effects and hormones, better information, and changing sexual behaviour",
+        "All doctors now advise patients to avoid hormonal contraception",
+        "The hormonal coil has become compulsory"
+      ],
+      "correct_answer": "A complex shift involving wider choice, concerns about side effects and hormones, better information, and changing sexual behaviour",
+      "explanation_hebrew": "הכתבה מציגה שינוי מורכב: יותר אפשרויות ומידע, חששות מהורמונים ותופעות לוואי, וחלק אפשרי גם לשינויים בהתנהגות המינית."
+    },
+    {
+      "id": "C-2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How did pill use change among women aged 16 to 24 over the decade?",
+      "difficulty": "C",
+      "options": [
+        "It rose from 32% to 48%",
+        "It stayed at 29%",
+        "It fell from 48% to 32%",
+        "It fell from 21% to 4%"
+      ],
+      "correct_answer": "It fell from 48% to 32%",
+      "explanation_hebrew": "לפי המחקר, שיעור השימוש בגלולה בקרב נשים בנות 16–24 ירד מ־48% ל־32%."
+    },
+    {
+      "id": "C-3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What comparison does the NHS give between fertility apps and the pill?",
+      "difficulty": "C",
+      "options": [
+        "Both are always 100% effective",
+        "Fertility apps are 76% effective when instructions are not followed exactly, while the pill is 91% effective with typical use",
+        "The pill is 76% effective with perfect use",
+        "Fertility apps are less than 10% effective even when used correctly"
+      ],
+      "correct_answer": "Fertility apps are 76% effective when instructions are not followed exactly, while the pill is 91% effective with typical use",
+      "explanation_hebrew": "הכתבה מציינת 76% לאפליקציות כשלא מקפידים בדיוק על ההוראות, לעומת 91% לגלולה בשימוש טיפוסי."
+    },
+    {
+      "id": "C-4",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "In this article, what does “typical use” mean?",
+      "difficulty": "C",
+      "options": [
+        "The effectiveness achieved in ordinary real-life use, where instructions may not be followed perfectly",
+        "Use only during a clinical trial",
+        "Taking more than one pill at a time",
+        "Using contraception solely to treat acne"
+      ],
+      "correct_answer": "The effectiveness achieved in ordinary real-life use, where instructions may not be followed perfectly",
+      "explanation_hebrew": "typical use מתאר יעילות בתנאי שימוש יומיומיים אמיתיים, שבהם אנשים אינם תמיד מקפידים באופן מושלם על ההוראות."
+    },
+    {
+      "id": "C-5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "What does Greta Costioli's experience illustrate about contraceptive decisions?",
+      "difficulty": "C",
+      "options": [
+        "Social media always provides medically accurate advice",
+        "Stopping the pill permanently cures PMOS",
+        "A method can have benefits and drawbacks, and the best choice may change for an individual",
+        "Doctors refuse to discuss alternative pills"
+      ],
+      "correct_answer": "A method can have benefits and drawbacks, and the best choice may change for an individual",
+      "explanation_hebrew": "גרטה הפסיקה את הגלולה אך חזרה לסוג אחר כאשר תסמיני PMOS חזרו; סיפורה מדגיש החלטה אישית שמאזנת יתרונות וחסרונות."
+    },
+    {
+      "id": "C-6",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Which change did the Natsal study find in use of the hormonal coil?",
+      "difficulty": "C",
+      "options": [
+        "It declined from 10% to 4%",
+        "It increased from 4% to 10%",
+        "It remained at 21%",
+        "It replaced condoms entirely"
+      ],
+      "correct_answer": "It increased from 4% to 10%",
+      "explanation_hebrew": "המחקר מצא שהשימוש בהתקן ההורמונלי עלה מ־4% ל־10% בעשור האחרון."
+    },
+    {
+      "id": "C-7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Contrast Maddison's concerns with the evidence presented about fertility and side effects.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש להבחין בין חששה האישי מפגיעה עתידית בפוריות לבין המחקרים שלא מצאו השפעה ארוכת טווח, ולציין גם תופעות וסיכונים מוכרים שה־NHS כן מפרט.",
+      "expected_points": [
+        "Maddison worried that long-term pill use might affect her future fertility.",
+        "The article says studies show no long-term effect on fertility.",
+        "The NHS lists possible mood changes.",
+        "It also notes a very small blood-clot risk and slightly increased risks of breast or cervical cancer.",
+        "The pill is nevertheless described as safe and effective for many users."
+      ]
+    },
+    {
+      "id": "C-8",
+      "category": "summary",
+      "type": "short_answer",
+      "prompt": "Explain how the experiences of Elle-Mae and Greta show different outcomes from hormonal contraception.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש להשוות בין הפגיעה הנפשית שחוותה Elle-Mae והמעבר להתקן במינון מקומי, לבין התועלת של Greta ל־PMOS, חזרת התסמינים והחלטתה לנסות גלולה אחרת.",
+      "expected_points": [
+        "Elle-Mae reported a severe mental-health impact from the mini pill and stopped taking it.",
+        "A hormonal coil with a small localised dose affected her mental health less but did not relieve her PMOS symptoms.",
+        "Greta said the pill had controlled acne and painful ovarian cysts.",
+        "Her symptoms returned after stopping, so she chose a different pill after consideration.",
+        "Their experiences support an individualised rather than one-size-fits-all approach."
+      ]
+    },
+    {
+      "id": "C-9",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Write 4–5 sentences analysing how the article distinguishes informed concern from misinformation.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לציין שהכתבה מכירה בתופעות לוואי ובחוויות אישיות, מתקנת את הטענה על פגיעה בפוריות, מביאה נתוני יעילות ודברי מומחים, ומדגישה בחירה מושכלת עם איש מקצוע.",
+      "expected_points": [
+        "The article gives space to personal experiences and recognised side effects.",
+        "It corrects the belief that pill use has a long-term effect on fertility.",
+        "It presents comparative effectiveness figures for pills and fertility apps.",
+        "Dr Pathak asks whether some fears about synthetic hormones are driven by misinformation.",
+        "Experts emphasise access to information and individual, informed decision-making."
+      ]
+    },
+    {
+      "id": "C-10",
+      "category": "main_idea",
+      "type": "summary",
+      "prompt": "Summarise in 5–6 sentences why the pill is no longer an automatic choice while remaining useful for many people.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לכלול את הירידה בנתוני השימוש, מגוון הסיבות, חלופות ואמצעי מניעה אחרים, שימושים רפואיים, יתרונות וסיכונים, והמסר שהבחירה אישית ומושכלת.",
+      "expected_points": [
+        "Pill use has fallen substantially among young women and across reproductive ages.",
+        "Women now have more contraceptive options and more information about hormones and side effects.",
+        "Some choose fertility tracking, condoms, implants, injections or coils, while less frequent sex may also affect the figures.",
+        "The pill can cause side effects but is considered safe and effective for many people.",
+        "It also treats conditions such as acne, painful periods, endometriosis and PMOS symptoms.",
+        "Experts say no single method suits everyone and choices should be informed and individual."
+      ]
+    }
+  ]
+}

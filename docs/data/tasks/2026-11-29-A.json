@@ -1,0 +1,158 @@
+{
+  "date": "2026-11-29",
+  "article_id": "A",
+  "article_title": "Pupils to learn financial literacy and how to spot misinformation",
+  "article_url": "https://www.bbc.co.uk/news/articles/cjr4gqwv21n3o?at_medium=RSS&at_campaign=rss",
+  "article_level": "A",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level A; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "A-1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the article mainly about?",
+      "difficulty": "A",
+      "options": [
+        "Planned changes to England's curriculum covering money, misinformation, speaking and digital skills",
+        "A decision to remove maths and reading from primary schools",
+        "A new national examination only for computer programmers",
+        "A campaign to replace classroom lessons with social media"
+      ],
+      "correct_answer": "Planned changes to England's curriculum covering money, misinformation, speaking and digital skills",
+      "explanation_hebrew": "הכתבה עוסקת בשינויים מתוכננים בתוכנית הלימודים באנגליה, ובהם אוריינות פיננסית, זיהוי מידע מטעה, מיומנויות דיבור ואוריינות דיגיטלית."
+    },
+    {
+      "id": "A-2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Which lessons will become compulsory from primary school?",
+      "difficulty": "A",
+      "options": [
+        "University preparation",
+        "Citizenship lessons",
+        "Driving lessons",
+        "Foreign-exchange trading"
+      ],
+      "correct_answer": "Citizenship lessons",
+      "explanation_hebrew": "הממשלה מתכננת להכניס שיעורי אזרחות כחובה כבר מבית הספר היסודי."
+    },
+    {
+      "id": "A-3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What will the new oracy assessment evaluate at the end of primary school?",
+      "difficulty": "A",
+      "options": [
+        "Only written spelling",
+        "Physical fitness and teamwork",
+        "Speaking and listening skills",
+        "Knowledge of computer hardware"
+      ],
+      "correct_answer": "Speaking and listening skills",
+      "explanation_hebrew": "הערכת ה־oracy תבדוק מיומנויות דיבור והקשבה בסוף בית הספר היסודי."
+    },
+    {
+      "id": "A-4",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What does “misinformation” mean in this article?",
+      "difficulty": "A",
+      "options": [
+        "Information that is false or misleading",
+        "Information written only by teachers",
+        "A difficult mathematical formula",
+        "A private conversation between pupils"
+      ],
+      "correct_answer": "Information that is false or misleading",
+      "explanation_hebrew": "misinformation הוא מידע שגוי או מטעה, שאותו התלמידים ילמדו לזהות ולבחון באופן ביקורתי."
+    },
+    {
+      "id": "A-5",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What will the new computing GCSE include?",
+      "difficulty": "A",
+      "options": [
+        "Only typing practice",
+        "Only lessons about online safety",
+        "Programming, computer science and practical skills",
+        "No technical subjects"
+      ],
+      "correct_answer": "Programming, computer science and practical skills",
+      "explanation_hebrew": "ה־GCSE החדש במחשוב יכלול תכנות, מדעי המחשב וגם כישורים מעשיים."
+    },
+    {
+      "id": "A-6",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why does Martin Lewis support teaching financial literacy?",
+      "difficulty": "A",
+      "options": [
+        "He believes it can help young people handle scams, bad deals and debt",
+        "He wants pupils to stop learning science",
+        "He thinks schools should lend money to families",
+        "He wants every child to become a banker"
+      ],
+      "correct_answer": "He believes it can help young people handle scams, bad deals and debt",
+      "explanation_hebrew": "מרטין לואיס טוען שהידע הפיננסי יעניק לצעירים כלים להתמודד עם הונאות, עסקאות גרועות וחובות."
+    },
+    {
+      "id": "A-7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Name three skills pupils will be taught to help them judge information and communicate well.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לציין שלוש מיומנויות מבוססות, כגון זיהוי הטיה, הבנת תוכן שנוצר בבינה מלאכותית, הסבר והצדקת דעות, הקשבה או מחלוקת מכבדת.",
+      "expected_points": [
+        "Recognising bias and misleading information.",
+        "Understanding how AI-generated content influences what people see.",
+        "Explaining, analysing and justifying views.",
+        "Listening and learning to disagree agreeably."
+      ]
+    },
+    {
+      "id": "A-8",
+      "category": "summary",
+      "type": "short_answer",
+      "prompt": "Explain the different views of Lucy Powell and Laura Trott on the curriculum changes.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש להציג שפאוול רואה בשינויים התאמה לעתיד ובניית כישורים רחבים, בעוד טרוט חוששת שהם יפגעו בידע הליבה ובהישגים הקיימים.",
+      "expected_points": [
+        "Powell says modernisation will prepare young people for a fast-changing future.",
+        "She emphasises strong foundations and adaptable lifelong learners.",
+        "Trott calls the reforms a shopping list of attractive ideas.",
+        "Trott argues they could erode core knowledge that supports strong academic results."
+      ]
+    },
+    {
+      "id": "A-9",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Write 3–4 sentences explaining how the proposed reforms connect school learning with adult life.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לקשר בין התמודדות עם כסף והונאות, הערכת מידע דיגיטלי, דיבור והקשבה, ואזרחות פעילה ומושכלת.",
+      "expected_points": [
+        "Financial literacy can prepare pupils for debt, scams and consumer decisions.",
+        "Media literacy can help them assess bias and AI-generated information.",
+        "Oracy can help them explain and justify their views.",
+        "Citizenship lessons aim to prepare active and informed citizens."
+      ]
+    },
+    {
+      "id": "A-10",
+      "category": "main_idea",
+      "type": "summary",
+      "prompt": "Summarise the curriculum reform package and the debate around it in 4–5 sentences.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לכלול אזרחות, אוריינות פיננסית ודיגיטלית, הערכת דיבור והקשבה, GCSE במחשוב, זמן קריאה והביקורת על פגיעה אפשרית בידע הליבה.",
+      "expected_points": [
+        "Compulsory citizenship will begin in primary school.",
+        "Pupils will learn financial, digital and media literacy, including how to spot bias and misinformation.",
+        "Primary pupils will be assessed in speaking and listening, and a new computing GCSE is planned.",
+        "Schools will also set aside regular reading time.",
+        "Supporters stress preparation for modern life, while critics fear core knowledge could be weakened."
+      ]
+    }
+  ]
+}
