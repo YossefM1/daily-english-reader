@@ -1,0 +1,159 @@
+{
+  "date": "2026-11-30",
+  "article_id": "A",
+  "article_title": "What's a tax code? And why you should check yours",
+  "article_url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko",
+  "article_level": "A",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level A; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "A-1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the article mainly explaining?",
+      "difficulty": "A",
+      "options": [
+        "How UK tax codes work, why they may change and how to check them",
+        "How to complete every part of a self-assessment return",
+        "Why employers will stop issuing payslips",
+        "How to open a private pension account"
+      ],
+      "correct_answer": "How UK tax codes work, why they may change and how to check them",
+      "explanation_hebrew": "הכתבה מסבירה מהו קוד מס, כיצד הוא משפיע על ניכוי המס, מדוע הוא משתנה וכיצד בודקים ומתקנים אותו."
+    },
+    {
+      "id": "A-2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What does a PAYE tax code tell an employer or pension provider?",
+      "difficulty": "A",
+      "options": [
+        "When to pay a salary",
+        "How much income tax to deduct",
+        "How much rent a worker pays",
+        "Whether someone owns a company"
+      ],
+      "correct_answer": "How much income tax to deduct",
+      "explanation_hebrew": "קוד PAYE אומר למעסיק או לספק הפנסיה כמה מס הכנסה לנכות מן ההכנסה."
+    },
+    {
+      "id": "A-3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What change will affect 3.5 million people from February next year?",
+      "difficulty": "A",
+      "options": [
+        "They will automatically pay no income tax",
+        "They will receive two paper notices",
+        "They will no longer automatically receive an annual paper tax-code notice",
+        "They will need to close their online tax accounts"
+      ],
+      "correct_answer": "They will no longer automatically receive an annual paper tax-code notice",
+      "explanation_hebrew": "ל־3.5 מיליון אנשים ההודעה השנתית לא תישלח עוד אוטומטית בדואר, אלא תהיה זמינה באופן דיגיטלי."
+    },
+    {
+      "id": "A-4",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What is a “personal allowance” in the article?",
+      "difficulty": "A",
+      "options": [
+        "The income someone can receive before paying income tax",
+        "A payment made only to employers",
+        "A fine for using the wrong tax code",
+        "The amount held in a pension"
+      ],
+      "correct_answer": "The income someone can receive before paying income tax",
+      "explanation_hebrew": "personal allowance הוא סכום ההכנסה שניתן לקבל לפני שמתחילים לשלם מס הכנסה."
+    },
+    {
+      "id": "A-5",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Why is 1257L the common code for one job or pension?",
+      "difficulty": "A",
+      "options": [
+        "It shows a salary of £1,257",
+        "It means the person lives in Wales",
+        "It means no allowances apply",
+        "It is based on the £12,570 standard allowance, with the zero removed and L added"
+      ],
+      "correct_answer": "It is based on the £12,570 standard allowance, with the zero removed and L added",
+      "explanation_hebrew": "HMRC מסיר את האפס מן הקצבה האישית £12,570 ומוסיף L לציון הזכאות לקצבה הסטנדרטית."
+    },
+    {
+      "id": "A-6",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why does the article advise using official channels when checking a tax code?",
+      "difficulty": "A",
+      "options": [
+        "Tax codes can never be viewed online",
+        "Fraudsters may exploit confusion and send misleading links",
+        "Employers are forbidden to discuss tax",
+        "Paper notices contain no personal information"
+      ],
+      "correct_answer": "Fraudsters may exploit confusion and send misleading links",
+      "explanation_hebrew": "הבלבול סביב קודי מס עלול לשמש נוכלים, ולכן מומלץ להיכנס דרך ערוצים רשמיים ולא ללחוץ על קישורים לא מוזמנים."
+    },
+    {
+      "id": "A-7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Give three reasons why a person's tax code might change.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לציין שלוש סיבות מבוססות, כגון החלפת עבודה, עבודה נוספת, הכנסה שלא שולם עליה מס, ריבית מחסכונות, החזר קצבת ילדים או הטבות חברה.",
+      "expected_points": [
+        "Changing jobs or taking an additional job.",
+        "Untaxed income or savings interest.",
+        "Repaying child benefit after income exceeds a threshold.",
+        "Receiving company benefits.",
+        "Paying some self-assessment tax through the code."
+      ]
+    },
+    {
+      "id": "A-8",
+      "category": "summary",
+      "type": "short_answer",
+      "prompt": "Explain what someone should do if they think their tax code is wrong after starting a new job.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לציין בדיקה באמצעות כלי HMRC, המתנה של 35 יום לעדכון נתוני ההכנסה, דיווח על שינוי בהכנסה ושימוש בערוצים רשמיים בלבד.",
+      "expected_points": [
+        "Check the code using HMRC's official tool.",
+        "Wait 35 days after starting the job for HMRC to receive the new income details.",
+        "Report a change in income if the code is wrong or has not changed when it should.",
+        "Avoid links in unsolicited emails."
+      ]
+    },
+    {
+      "id": "A-9",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Write 3–4 sentences explaining why checking a tax code matters.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש להסביר שקוד המס קובע את הניכוי, שטעות עלולה לגרום לתשלום יתר או חסר, שהוא כולל קצבאות וחיובים, ושיש לתקן טעויות מול HMRC.",
+      "expected_points": [
+        "The code controls how much income tax an employer or pension provider deducts.",
+        "It reflects allowances and charges.",
+        "An incorrect code can cause too much or too little tax to be paid.",
+        "Checking it allows mistakes or outdated information to be challenged."
+      ]
+    },
+    {
+      "id": "A-10",
+      "category": "main_idea",
+      "type": "summary",
+      "prompt": "Summarise the article's main guidance on tax codes in 4–5 sentences.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לכלול את תפקיד הקוד, משמעות 1257L, המעבר להודעות דיגיטליות, סיבות לשינוי ודרך הבדיקה הבטוחה.",
+      "expected_points": [
+        "A tax code tells an employer or pension provider how much tax to deduct.",
+        "1257L is based on the standard £12,570 personal allowance.",
+        "Millions of notices will move from paper to digital delivery.",
+        "Codes can change because of jobs, untaxed income, benefits or other circumstances.",
+        "People should use HMRC's official tools and report errors safely."
+      ]
+    }
+  ]
+}

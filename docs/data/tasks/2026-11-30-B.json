@@ -1,0 +1,162 @@
+{
+  "date": "2026-11-30",
+  "article_id": "B",
+  "article_title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+  "article_url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo",
+  "article_level": "B",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level B; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "B-1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the study's main finding?",
+      "difficulty": "B",
+      "options": [
+        "Graduates with identical degrees earn the same regardless of background",
+        "Graduates from poorer backgrounds earn substantially less over time than more privileged peers",
+        "STEM graduates earn less than all law graduates",
+        "University no longer improves earnings for disadvantaged students"
+      ],
+      "correct_answer": "Graduates from poorer backgrounds earn substantially less over time than more privileged peers",
+      "explanation_hebrew": "המחקר מצא שגם בעלי תארים זהים מרקע חלש יותר משתכרים פחות, והפער מתרחב לאורך הקריירה."
+    },
+    {
+      "id": "B-2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How large was the earnings gap ten years after graduation?",
+      "difficulty": "B",
+      "options": [
+        "3%",
+        "6%",
+        "13%",
+        "40%"
+      ],
+      "correct_answer": "13%",
+      "explanation_hebrew": "כעבור עשר שנים בוגרים מרקע מוחלש השתכרו 13% פחות מן החמישון המבוסס ביותר."
+    },
+    {
+      "id": "B-3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What remained true when researchers compared graduates at the same firm in the same place?",
+      "difficulty": "B",
+      "options": [
+        "There was still a 6% earnings difference",
+        "The gap disappeared completely",
+        "The gap rose to 30%",
+        "Only gender differences remained"
+      ],
+      "correct_answer": "There was still a 6% earnings difference",
+      "explanation_hebrew": "גם בתוך אותה חברה ובאותו מקום נותר פער של 6%, ולכן התעשייה והאזור אינם מסבירים לבדם את התופעה."
+    },
+    {
+      "id": "B-4",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What does “privilege premium” mean in the article?",
+      "difficulty": "B",
+      "options": [
+        "A university fee paid by wealthy families",
+        "A salary bonus for studying STEM",
+        "The earnings advantage associated with a more privileged background",
+        "A government payment for private-school graduates"
+      ],
+      "correct_answer": "The earnings advantage associated with a more privileged background",
+      "explanation_hebrew": "privilege premium מתאר יתרון שכר הקשור לרקע חברתי־כלכלי מבוסס יותר."
+    },
+    {
+      "id": "B-5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why might family and school networks help some graduates progress faster?",
+      "difficulty": "B",
+      "options": [
+        "They can provide contacts, knowledge of workplace norms and financial room to wait for better opportunities",
+        "They guarantee identical salaries by law",
+        "They replace the need for qualifications",
+        "They make employers ignore professional experience"
+      ],
+      "correct_answer": "They can provide contacts, knowledge of workplace norms and financial room to wait for better opportunities",
+      "explanation_hebrew": "קשרים, היכרות עם כללים לא כתובים ותמיכה כלכלית יכולים לסייע בחיפוש, מעבר מקום וקידום."
+    },
+    {
+      "id": "B-6",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Where was the class pay gap reported to be especially stark?",
+      "difficulty": "B",
+      "options": [
+        "Low-paying seasonal agriculture",
+        "High-paying law, finance and professional services",
+        "Only public-sector teaching",
+        "Every STEM subject equally"
+      ],
+      "correct_answer": "High-paying law, finance and professional services",
+      "explanation_hebrew": "הפער היה בולט במיוחד במקצועות עתירי שכר כגון משפטים, פיננסים ושירותים מקצועיים."
+    },
+    {
+      "id": "B-7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "How did the study identify and compare socio-economic backgrounds?",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לציין שהמחקר השווה את החמישון המבוסס ביותר לחלש ביותר והביא בחשבון סוג בית הספר, ארוחות חינם, עיסוק והשכלת ההורים ומדד קיפוח שכונתי.",
+      "expected_points": [
+        "It compared the most advantaged fifth with the least advantaged fifth.",
+        "It considered private versus state schooling.",
+        "It included eligibility for free school meals.",
+        "It included parental occupation and education.",
+        "It included neighbourhood deprivation."
+      ]
+    },
+    {
+      "id": "B-8",
+      "category": "summary",
+      "type": "short_answer",
+      "prompt": "Explain two reasons why university alone may not remove the class earnings gap.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש להסביר לפחות שני מנגנונים: רשתות וקשרים, כללים לא כתובים או הטיית מבטא, צורך מיידי בהכנסה, וחוסר יכולת לממן מעבר או התמחות לא בתשלום.",
+      "expected_points": [
+        "Professional and family networks can affect access and promotion.",
+        "Familiarity with unwritten workplace rules may differ.",
+        "Accent bias or class discrimination can remain after graduation.",
+        "People needing immediate income may take the first job available.",
+        "Those without family support have less freedom to relocate or accept unpaid placements."
+      ]
+    },
+    {
+      "id": "B-9",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Write 4–5 sentences explaining the proposed responses to the class pay gap.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לכלול איסוף ודיווח נתוני רקע חברתי־כלכלי, מודעות מעסיקים לחסמים, שקיפות שכר וניטור הפערים לאורך זמן.",
+      "expected_points": [
+        "Employers could collect data on staff socio-economic backgrounds.",
+        "Reporting requirements could include class alongside gender, ethnicity and disability.",
+        "Organisations should recognise unequal access to contacts and professional familiarity.",
+        "Employers should address obstacles such as accent bias.",
+        "Publishing salaries in job adverts can make underpayment easier to detect."
+      ]
+    },
+    {
+      "id": "B-10",
+      "category": "main_idea",
+      "type": "summary",
+      "prompt": "Summarise the evidence, suggested causes and proposed remedies in 5–6 sentences.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לכלול את מדגם 400 אלף הבוגרים, התרחבות הפער מ־6% ל־13%, קיום פער גם באותה חברה, גורמי רשתות ואפליה, התחומים שבהם הוא גדול, והמלצות השקיפות והדיווח.",
+      "expected_points": [
+        "The research analysed more than 400,000 graduates from 2010–2013.",
+        "Disadvantaged graduates earned 6% less after four years and 13% less after ten.",
+        "A 6% gap remained even within the same firm and location.",
+        "Networks, unwritten workplace rules, financial support and discrimination may contribute.",
+        "The gap was largest in high-paying professions and smaller in STEM.",
+        "Suggested remedies include socio-economic workforce reporting and greater pay transparency."
+      ]
+    }
+  ]
+}
