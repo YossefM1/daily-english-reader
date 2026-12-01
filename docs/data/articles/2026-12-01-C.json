@@ -1,0 +1,600 @@
+{
+  "date": "2026-12-01",
+  "id": "C",
+  "level": "C",
+  "level_label": "C — Advanced English",
+  "title": "What Spain's election means for Europe",
+  "source": "BBC",
+  "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-11-30T19:23:04+00:00",
+  "age_hours_at_selection": 6.84,
+  "word_count": 1028,
+  "generated_at": "2026-12-01T02:13:13.849589+00:00",
+  "difficulty_reason": "Dense analytical political commentary with complex sentences, abstract argument and significant background knowledge, rich in B2/C1/C2 vocabulary.",
+  "settings": {
+    "source_mode": "BBC-only",
+    "freshness_limit_hours": 12.0,
+    "history_exclusion": true,
+    "vocabulary_count": 25,
+    "quiz_enabled": true
+  },
+  "words": [
+    {
+      "word": "ballots",
+      "lemma": "ballot",
+      "level": "B2",
+      "hebrew": "פתקי הצבעה/קולות",
+      "explanation_hebrew": "הפתקים או הקולות בבחירות",
+      "pronunciation_hebrew": "בַּאלוֹטְס",
+      "example": "Voters placed their ballots in the box."
+    },
+    {
+      "word": "outcome",
+      "lemma": "outcome",
+      "level": "B2",
+      "hebrew": "תוצאה",
+      "explanation_hebrew": "התוצאה הסופית של אירוע או תהליך",
+      "pronunciation_hebrew": "אַאוּטְקַאם",
+      "example": "The outcome of the vote surprised everyone."
+    },
+    {
+      "word": "consequences",
+      "lemma": "consequence",
+      "level": "B2",
+      "hebrew": "השלכות/תוצאות",
+      "explanation_hebrew": "מה שקורה כתוצאה מפעולה",
+      "pronunciation_hebrew": "קוֹנְסִיקְוֶנְסֶס",
+      "example": "His choice had serious consequences."
+    },
+    {
+      "word": "reshape",
+      "lemma": "reshape",
+      "level": "B2",
+      "hebrew": "לעצב מחדש",
+      "explanation_hebrew": "לשנות את הצורה או המבנה של משהו",
+      "pronunciation_hebrew": "רִישֵׁייפּ",
+      "example": "The reform could reshape the economy."
+    },
+    {
+      "word": "embrace",
+      "lemma": "embrace",
+      "level": "B2",
+      "hebrew": "לאמץ/לחבק",
+      "explanation_hebrew": "לקבל בברכה רעיון או שינוי",
+      "pronunciation_hebrew": "אֶמְבְּרֵייס",
+      "example": "They chose to embrace new ideas."
+    },
+    {
+      "word": "sceptical",
+      "lemma": "sceptical",
+      "level": "C1",
+      "hebrew": "ספקן/מפקפק",
+      "explanation_hebrew": "שמטיל ספק ולא מאמין בקלות",
+      "pronunciation_hebrew": "סְקֶפְּטִיקַל",
+      "example": "She was sceptical of his promises."
+    },
+    {
+      "word": "combative",
+      "lemma": "combative",
+      "level": "C1",
+      "hebrew": "תוקפני/לוחמני",
+      "explanation_hebrew": "נוטה להתעמת ולהילחם",
+      "pronunciation_hebrew": "קוֹמְבַּטִיב",
+      "example": "His combative tone started an argument."
+    },
+    {
+      "word": "belies",
+      "lemma": "belie",
+      "level": "C2",
+      "hebrew": "סותר/מסתיר את האמת",
+      "explanation_hebrew": "נותן רושם מוטעה על המציאות",
+      "pronunciation_hebrew": "בִּילַייז",
+      "example": "Her calm face belies her worry."
+    },
+    {
+      "word": "populism",
+      "lemma": "populism",
+      "level": "C1",
+      "hebrew": "פופוליזם",
+      "explanation_hebrew": "גישה פוליטית הפונה לרגשות ההמון",
+      "pronunciation_hebrew": "פּוֹפְּיוּלִיזְם",
+      "example": "The party was accused of populism."
+    },
+    {
+      "word": "ousted",
+      "lemma": "oust",
+      "level": "C1",
+      "hebrew": "הודח/הורחק",
+      "explanation_hebrew": "הורחק בכוח מתפקיד או ממעמד",
+      "pronunciation_hebrew": "אַאוּסְטֶד",
+      "example": "The leader was ousted by voters."
+    },
+    {
+      "word": "incumbent",
+      "lemma": "incumbent",
+      "level": "C1",
+      "hebrew": "מכהן",
+      "explanation_hebrew": "מי שמחזיק כרגע בתפקיד",
+      "pronunciation_hebrew": "אִינְקַמְבֶּנְט",
+      "example": "The incumbent lost the election."
+    },
+    {
+      "word": "incompetence",
+      "lemma": "incompetence",
+      "level": "C1",
+      "hebrew": "חוסר יכולת/כישלון מקצועי",
+      "explanation_hebrew": "העדר כישורים לבצע תפקיד",
+      "pronunciation_hebrew": "אִינְקוֹמְפִּיטֶנְס",
+      "example": "He was fired for incompetence."
+    },
+    {
+      "word": "corruption",
+      "lemma": "corruption",
+      "level": "B2",
+      "hebrew": "שחיתות",
+      "explanation_hebrew": "שימוש לרעה בכוח למטרות אישיות",
+      "pronunciation_hebrew": "קוֹרַאפְּשֶׁן",
+      "example": "The scandal exposed deep corruption."
+    },
+    {
+      "word": "bellwether",
+      "lemma": "bellwether",
+      "level": "C2",
+      "hebrew": "סימן מקדים/מדד מנבא",
+      "explanation_hebrew": "דבר שמנבא מגמה עתידית",
+      "pronunciation_hebrew": "בֶּלְוֶות'ֶר",
+      "example": "This state is a bellwether in elections."
+    },
+    {
+      "word": "foretold",
+      "lemma": "foretell",
+      "level": "C2",
+      "hebrew": "ניבא/חזה מראש",
+      "explanation_hebrew": "אמר מראש שמשהו יקרה",
+      "pronunciation_hebrew": "פוֹרְטוֹלְד",
+      "example": "The signs foretold a coming storm."
+    },
+    {
+      "word": "sovereign",
+      "lemma": "sovereign",
+      "level": "C1",
+      "hebrew": "ריבוני/עצמאי",
+      "explanation_hebrew": "בעל שלטון עצמאי ובלתי תלוי",
+      "pronunciation_hebrew": "סוֹבְרִין",
+      "example": "Each sovereign nation sets its own laws."
+    },
+    {
+      "word": "uniformly",
+      "lemma": "uniformly",
+      "level": "C1",
+      "hebrew": "באופן אחיד",
+      "explanation_hebrew": "בצורה זהה בכל מקום",
+      "pronunciation_hebrew": "יוּנִיפוֹרְמְלִי",
+      "example": "The rule applies uniformly to all."
+    },
+    {
+      "word": "pragmatism",
+      "lemma": "pragmatism",
+      "level": "C1",
+      "hebrew": "פרגמטיות/מעשיות",
+      "explanation_hebrew": "גישה מעשית המתמקדת בתוצאות",
+      "pronunciation_hebrew": "פְּרַגְמָטִיזְם",
+      "example": "She solved it with calm pragmatism."
+    },
+    {
+      "word": "mainstream",
+      "lemma": "mainstream",
+      "level": "B2",
+      "hebrew": "זרם מרכזי",
+      "explanation_hebrew": "הדעה או הכיוון המקובל על הרוב",
+      "pronunciation_hebrew": "מֵיינְסְטְרִים",
+      "example": "The idea entered the mainstream."
+    },
+    {
+      "word": "trenchant",
+      "lemma": "trenchant",
+      "level": "C2",
+      "hebrew": "חד/נוקב",
+      "explanation_hebrew": "ברור, חריף ובעל עוצמה",
+      "pronunciation_hebrew": "טְרֶנְצֶ'נְט",
+      "example": "He gave a trenchant criticism."
+    },
+    {
+      "word": "coalition",
+      "lemma": "coalition",
+      "level": "B2",
+      "hebrew": "קואליציה",
+      "explanation_hebrew": "ברית בין מפלגות או קבוצות",
+      "pronunciation_hebrew": "קוֹאַלִישֶׁן",
+      "example": "The parties formed a coalition."
+    },
+    {
+      "word": "penalise",
+      "lemma": "penalise",
+      "level": "C1",
+      "hebrew": "להעניש/להטיל קנס",
+      "explanation_hebrew": "לגרום נזק או עונש למישהו",
+      "pronunciation_hebrew": "פֶּנַלַייז",
+      "example": "The deal could penalise local farmers."
+    },
+    {
+      "word": "cautious",
+      "lemma": "cautious",
+      "level": "B2",
+      "hebrew": "זהיר",
+      "explanation_hebrew": "נוהג בזהירות כדי להימנע מסיכון",
+      "pronunciation_hebrew": "קוֹשֶׁס",
+      "example": "Be cautious when crossing the road."
+    },
+    {
+      "word": "preoccupied",
+      "lemma": "preoccupy",
+      "level": "C1",
+      "hebrew": "שקוע/טרוד",
+      "explanation_hebrew": "עסוק מאוד במחשבות על משהו",
+      "pronunciation_hebrew": "פְּרִיאוֹקְיוּפַּייד",
+      "example": "She was preoccupied with her work."
+    },
+    {
+      "word": "fractures",
+      "lemma": "fracture",
+      "level": "C1",
+      "hebrew": "מתפצל/נסדק",
+      "explanation_hebrew": "נשבר או מתפרק לחלקים",
+      "pronunciation_hebrew": "פְרַקְצֶ'רְז",
+      "example": "The group fractures under pressure."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "C-q1",
+      "word": "ballots",
+      "type": "english_to_hebrew",
+      "question": "What does “ballots” mean?",
+      "options": [
+        "תוצאה",
+        "לעצב מחדש",
+        "השלכות/תוצאות",
+        "פתקי הצבעה/קולות"
+      ],
+      "correct_answer": "פתקי הצבעה/קולות",
+      "explanation_hebrew": "“ballots” פירושו פתקי הצבעה/קולות."
+    },
+    {
+      "id": "C-q2",
+      "word": "outcome",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית משמעותה “תוצאה”?",
+      "options": [
+        "consequences",
+        "embrace",
+        "outcome",
+        "reshape"
+      ],
+      "correct_answer": "outcome",
+      "explanation_hebrew": "המילה “outcome” פירושה תוצאה."
+    },
+    {
+      "id": "C-q3",
+      "word": "consequences",
+      "type": "english_to_hebrew",
+      "question": "What does “consequences” mean?",
+      "options": [
+        "לאמץ/לחבק",
+        "השלכות/תוצאות",
+        "ספקן/מפקפק",
+        "לעצב מחדש"
+      ],
+      "correct_answer": "השלכות/תוצאות",
+      "explanation_hebrew": "“consequences” פירושו השלכות/תוצאות."
+    },
+    {
+      "id": "C-q4",
+      "word": "reshape",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית משמעותה “לעצב מחדש”?",
+      "options": [
+        "reshape",
+        "combative",
+        "sceptical",
+        "embrace"
+      ],
+      "correct_answer": "reshape",
+      "explanation_hebrew": "המילה “reshape” פירושה לעצב מחדש."
+    },
+    {
+      "id": "C-q5",
+      "word": "embrace",
+      "type": "english_to_hebrew",
+      "question": "What does “embrace” mean?",
+      "options": [
+        "סותר/מסתיר את האמת",
+        "ספקן/מפקפק",
+        "לאמץ/לחבק",
+        "תוקפני/לוחמני"
+      ],
+      "correct_answer": "לאמץ/לחבק",
+      "explanation_hebrew": "“embrace” פירושו לאמץ/לחבק."
+    },
+    {
+      "id": "C-q6",
+      "word": "sceptical",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית משמעותה “ספקן/מפקפק”?",
+      "options": [
+        "sceptical",
+        "populism",
+        "combative",
+        "belies"
+      ],
+      "correct_answer": "sceptical",
+      "explanation_hebrew": "המילה “sceptical” פירושה ספקן/מפקפק."
+    },
+    {
+      "id": "C-q7",
+      "word": "combative",
+      "type": "english_to_hebrew",
+      "question": "What does “combative” mean?",
+      "options": [
+        "הודח/הורחק",
+        "פופוליזם",
+        "תוקפני/לוחמני",
+        "סותר/מסתיר את האמת"
+      ],
+      "correct_answer": "תוקפני/לוחמני",
+      "explanation_hebrew": "“combative” פירושו תוקפני/לוחמני."
+    },
+    {
+      "id": "C-q8",
+      "word": "belies",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית משמעותה “סותר/מסתיר את האמת”?",
+      "options": [
+        "belies",
+        "ousted",
+        "incumbent",
+        "populism"
+      ],
+      "correct_answer": "belies",
+      "explanation_hebrew": "המילה “belies” פירושה סותר/מסתיר את האמת."
+    },
+    {
+      "id": "C-q9",
+      "word": "populism",
+      "type": "english_to_hebrew",
+      "question": "What does “populism” mean?",
+      "options": [
+        "הודח/הורחק",
+        "חוסר יכולת/כישלון מקצועי",
+        "מכהן",
+        "פופוליזם"
+      ],
+      "correct_answer": "פופוליזם",
+      "explanation_hebrew": "“populism” פירושו פופוליזם."
+    },
+    {
+      "id": "C-q10",
+      "word": "ousted",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית משמעותה “הודח/הורחק”?",
+      "options": [
+        "corruption",
+        "incompetence",
+        "ousted",
+        "incumbent"
+      ],
+      "correct_answer": "ousted",
+      "explanation_hebrew": "המילה “ousted” פירושה הודח/הורחק."
+    },
+    {
+      "id": "C-q11",
+      "word": "incumbent",
+      "type": "english_to_hebrew",
+      "question": "What does “incumbent” mean?",
+      "options": [
+        "סימן מקדים/מדד מנבא",
+        "מכהן",
+        "חוסר יכולת/כישלון מקצועי",
+        "שחיתות"
+      ],
+      "correct_answer": "מכהן",
+      "explanation_hebrew": "“incumbent” פירושו מכהן."
+    },
+    {
+      "id": "C-q12",
+      "word": "incompetence",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית משמעותה “חוסר יכולת/כישלון מקצועי”?",
+      "options": [
+        "corruption",
+        "foretold",
+        "incompetence",
+        "bellwether"
+      ],
+      "correct_answer": "incompetence",
+      "explanation_hebrew": "המילה “incompetence” פירושה חוסר יכולת/כישלון מקצועי."
+    },
+    {
+      "id": "C-q13",
+      "word": "corruption",
+      "type": "english_to_hebrew",
+      "question": "What does “corruption” mean?",
+      "options": [
+        "סימן מקדים/מדד מנבא",
+        "ניבא/חזה מראש",
+        "שחיתות",
+        "ריבוני/עצמאי"
+      ],
+      "correct_answer": "שחיתות",
+      "explanation_hebrew": "“corruption” פירושו שחיתות."
+    },
+    {
+      "id": "C-q14",
+      "word": "bellwether",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית משמעותה “סימן מקדים/מדד מנבא”?",
+      "options": [
+        "sovereign",
+        "uniformly",
+        "bellwether",
+        "foretold"
+      ],
+      "correct_answer": "bellwether",
+      "explanation_hebrew": "המילה “bellwether” פירושה סימן מקדים/מדד מנבא."
+    },
+    {
+      "id": "C-q15",
+      "word": "foretold",
+      "type": "english_to_hebrew",
+      "question": "What does “foretold” mean?",
+      "options": [
+        "באופן אחיד",
+        "ריבוני/עצמאי",
+        "פרגמטיות/מעשיות",
+        "ניבא/חזה מראש"
+      ],
+      "correct_answer": "ניבא/חזה מראש",
+      "explanation_hebrew": "“foretold” פירושו ניבא/חזה מראש."
+    },
+    {
+      "id": "C-q16",
+      "word": "sovereign",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית משמעותה “ריבוני/עצמאי”?",
+      "options": [
+        "sovereign",
+        "mainstream",
+        "uniformly",
+        "pragmatism"
+      ],
+      "correct_answer": "sovereign",
+      "explanation_hebrew": "המילה “sovereign” פירושה ריבוני/עצמאי."
+    },
+    {
+      "id": "C-q17",
+      "word": "uniformly",
+      "type": "english_to_hebrew",
+      "question": "What does “uniformly” mean?",
+      "options": [
+        "פרגמטיות/מעשיות",
+        "זרם מרכזי",
+        "חד/נוקב",
+        "באופן אחיד"
+      ],
+      "correct_answer": "באופן אחיד",
+      "explanation_hebrew": "“uniformly” פירושו באופן אחיד."
+    },
+    {
+      "id": "C-q18",
+      "word": "pragmatism",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית משמעותה “פרגמטיות/מעשיות”?",
+      "options": [
+        "mainstream",
+        "coalition",
+        "trenchant",
+        "pragmatism"
+      ],
+      "correct_answer": "pragmatism",
+      "explanation_hebrew": "המילה “pragmatism” פירושה פרגמטיות/מעשיות."
+    },
+    {
+      "id": "C-q19",
+      "word": "mainstream",
+      "type": "english_to_hebrew",
+      "question": "What does “mainstream” mean?",
+      "options": [
+        "זרם מרכזי",
+        "חד/נוקב",
+        "קואליציה",
+        "להעניש/להטיל קנס"
+      ],
+      "correct_answer": "זרם מרכזי",
+      "explanation_hebrew": "“mainstream” פירושו זרם מרכזי."
+    },
+    {
+      "id": "C-q20",
+      "word": "trenchant",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית משמעותה “חד/נוקב”?",
+      "options": [
+        "penalise",
+        "coalition",
+        "cautious",
+        "trenchant"
+      ],
+      "correct_answer": "trenchant",
+      "explanation_hebrew": "המילה “trenchant” פירושה חד/נוקב."
+    },
+    {
+      "id": "C-q21",
+      "word": "coalition",
+      "type": "english_to_hebrew",
+      "question": "What does “coalition” mean?",
+      "options": [
+        "קואליציה",
+        "להעניש/להטיל קנס",
+        "זהיר",
+        "שקוע/טרוד"
+      ],
+      "correct_answer": "קואליציה",
+      "explanation_hebrew": "“coalition” פירושו קואליציה."
+    },
+    {
+      "id": "C-q22",
+      "word": "penalise",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית משמעותה “להעניש/להטיל קנס”?",
+      "options": [
+        "penalise",
+        "cautious",
+        "preoccupied",
+        "fractures"
+      ],
+      "correct_answer": "penalise",
+      "explanation_hebrew": "המילה “penalise” פירושה להעניש/להטיל קנס."
+    },
+    {
+      "id": "C-q23",
+      "word": "cautious",
+      "type": "english_to_hebrew",
+      "question": "What does “cautious” mean?",
+      "options": [
+        "שקוע/טרוד",
+        "פתקי הצבעה/קולות",
+        "זהיר",
+        "מתפצל/נסדק"
+      ],
+      "correct_answer": "זהיר",
+      "explanation_hebrew": "“cautious” פירושו זהיר."
+    },
+    {
+      "id": "C-q24",
+      "word": "preoccupied",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית משמעותה “שקוע/טרוד”?",
+      "options": [
+        "fractures",
+        "preoccupied",
+        "ballots",
+        "outcome"
+      ],
+      "correct_answer": "preoccupied",
+      "explanation_hebrew": "המילה “preoccupied” פירושה שקוע/טרוד."
+    },
+    {
+      "id": "C-q25",
+      "word": "fractures",
+      "type": "english_to_hebrew",
+      "question": "What does “fractures” mean?",
+      "options": [
+        "מתפצל/נסדק",
+        "השלכות/תוצאות",
+        "תוצאה",
+        "פתקי הצבעה/קולות"
+      ],
+      "correct_answer": "מתפצל/נסדק",
+      "explanation_hebrew": "“fractures” פירושו מתפצל/נסדק."
+    }
+  ]
+}
