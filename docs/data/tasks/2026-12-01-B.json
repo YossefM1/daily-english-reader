@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-01",
+  "article_id": "B",
+  "article_title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+  "article_url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+  "article_level": "B",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level B; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "B-1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What does the article identify as the main reason for Nvidia's transformation?",
+      "difficulty": "B",
+      "options": [
+        "It stopped making all gaming products",
+        "Its GPUs and software became essential to the surge in AI computing demand",
+        "It bought Apple and Microsoft",
+        "It became the only company permitted to build data centres"
+      ],
+      "correct_answer": "Its GPUs and software became essential to the surge in AI computing demand",
+      "explanation_hebrew": "המעבר של Nvidia מענקית גיימינג לענקית AI נבע מהתאמת ה־GPU והאקוסיסטם התוכנתי לחישוב כללי ולדרישות העצומות של AI."
+    },
+    {
+      "id": "B-2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What was Nvidia's original goal when it was founded in 1993?",
+      "difficulty": "B",
+      "options": [
+        "To build smartphones",
+        "To operate cloud data centres",
+        "To make chips for 3D graphics in PCs and video games",
+        "To train language models"
+      ],
+      "correct_answer": "To make chips for 3D graphics in PCs and video games",
+      "explanation_hebrew": "המטרה המקורית הייתה ייצור שבבים לגרפיקה תלת־ממדית במחשבים אישיים ובמשחקי וידאו."
+    },
+    {
+      "id": "B-3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Why did Nvidia's growth accelerate sharply after 2022?",
+      "difficulty": "B",
+      "options": [
+        "ChatGPT and other generative AI systems increased demand for computing power and data-centre chips",
+        "Governments banned competing chips",
+        "Gaming consoles stopped using graphics processors",
+        "Nvidia reduced annual revenue"
+      ],
+      "correct_answer": "ChatGPT and other generative AI systems increased demand for computing power and data-centre chips",
+      "explanation_hebrew": "השקת ChatGPT ומודלי AI נוספים יצרה ביקוש עצום לכוח חישוב ולמרכזי נתונים המבוססים על שבבי Nvidia."
+    },
+    {
+      "id": "B-4",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What does “underpinning” mean in the statement that Nvidia's technology is underpinning the AI boom?",
+      "difficulty": "B",
+      "options": [
+        "Restricting and slowing it",
+        "Providing essential support for it",
+        "Replacing every AI company",
+        "Advertising it on social media"
+      ],
+      "correct_answer": "Providing essential support for it",
+      "explanation_hebrew": "underpinning פירושו לספק בסיס או תמיכה חיונית; שבבי Nvidia מאפשרים חלק גדול מהחישוב של מערכות AI."
+    },
+    {
+      "id": "B-5",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What share of the high-end AI chip market did Nvidia hold in the second quarter of 2026?",
+      "difficulty": "B",
+      "options": [
+        "22%",
+        "50%",
+        "78%",
+        "95%"
+      ],
+      "correct_answer": "78%",
+      "explanation_hebrew": "לפי ההערכה שבכתבה, Nvidia החזיקה ב־78% משוק שבבי ה־AI המתקדמים ברבעון השני של 2026."
+    },
+    {
+      "id": "B-6",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why did Nvidia's 2006 software become a long-term competitive advantage?",
+      "difficulty": "B",
+      "options": [
+        "It let GPUs perform general-purpose computing and created an ecosystem later used by AI developers",
+        "It removed the need for microchips",
+        "It guaranteed that no rivals could enter the market",
+        "It made all Nvidia products free"
+      ],
+      "correct_answer": "It let GPUs perform general-purpose computing and created an ecosystem later used by AI developers",
+      "explanation_hebrew": "התוכנה הרחיבה את ה־GPU מעבר לגרפיקה ויצרה אקוסיסטם שמפתחים אימצו עוד לפני גל ה־AI הנוכחי."
+    },
+    {
+      "id": "B-7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Trace Nvidia's market-value rise using three figures from the article.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לציין לפחות שלוש אבני דרך נכונות, כגון 9 מיליארד דולר ב־2011, 100 מיליארד ב־2018, 800 מיליארד ב־2021, 5 טריליון בשיא וכ־3.6 טריליון כיום.",
+      "expected_points": [
+        "About $9bn in late November 2011.",
+        "About $100bn by 2018.",
+        "About $800bn by 2021.",
+        "It became the first $5tn company in October last year.",
+        "It is worth about $3.6tn today."
+      ]
+    },
+    {
+      "id": "B-8",
+      "category": "summary",
+      "type": "short_answer",
+      "prompt": "Explain how Nvidia's technical breakthroughs prepared it for the AI boom.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לתאר את השקת ה־GPU ב־1999, הרחבתו לחישוב כללי ב־2006, השימושים מעבר לגיימינג והאקוסיסטם שהפך חשוב למודלי AI ולמרכזי נתונים.",
+      "expected_points": [
+        "The 1999 GPU handled complex calculations and transformed game graphics.",
+        "Nvidia recognised that GPUs could serve industries beyond gaming.",
+        "Its 2006 software enabled general-purpose computing on GPUs.",
+        "This supported early AI development and built a mature software ecosystem.",
+        "Later AI models and data centres demanded exactly this combination of chips and software."
+      ]
+    },
+    {
+      "id": "B-9",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Write 4–5 sentences comparing the opportunities and risks facing Nvidia now.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לשלב ביקוש ל־AI, נתח שוק ורווחיות מול תחרות, חשש מבועת AI, ירידת המניה והמחלוקת סביב המנכ״ל.",
+      "expected_points": [
+        "AI investment by major technology companies continues to drive demand.",
+        "Nvidia holds an estimated 78% share and remains highly profitable.",
+        "Broadcom, Marvell and AMD provide competition.",
+        "Investors worry that AI may not meet expectations and that a stock-market bubble exists.",
+        "The controversy around Jensen Huang has added uncertainty and contributed to a share-price fall."
+      ]
+    },
+    {
+      "id": "B-10",
+      "category": "main_idea",
+      "type": "summary",
+      "prompt": "Summarise Nvidia's rise and present uncertainty in 5–6 sentences.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לכלול את יסוד החברה לגיימינג, פריצות הדרך של 1999 ו־2006, האצת 2022, נתוני השוק וההכנסות, והסיכונים הנוכחיים.",
+      "expected_points": [
+        "Nvidia began in 1993 as a maker of graphics chips for PCs and games.",
+        "Its 1999 GPU and 2006 general-computing software expanded the technology's uses.",
+        "The generative-AI boom after 2022 sharply increased demand for its chips.",
+        "The company reached a 78% estimated market share and 2026 revenue of $215.9bn.",
+        "Its valuation peaked at $5tn before falling to about $3.6tn.",
+        "Competition, AI-bubble fears and leadership controversy now create risks despite strong profitability."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-01",
+  "article_id": "A",
+  "article_title": "'Slopaganda' named Oxford word of the year 2026",
+  "article_url": "https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo?at_medium=RSS&at_campaign=rss",
+  "article_level": "A",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level A; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "A-1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the article mainly about?",
+      "difficulty": "A",
+      "options": [
+        "Why Oxford University Press chose “slopaganda” as its 2026 word of the year",
+        "How to build an AI image generator",
+        "Why social media companies stopped political advertising",
+        "A history of the Oxford English Dictionary since the 1920s"
+      ],
+      "correct_answer": "Why Oxford University Press chose “slopaganda” as its 2026 word of the year",
+      "explanation_hebrew": "הכתבה מסבירה מה פירוש slopaganda, מדוע המונח נבחר ומה הוא משקף בשיח על AI ורשתות חברתיות."
+    },
+    {
+      "id": "A-2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How does Oxford University Press define “slopaganda”?",
+      "difficulty": "A",
+      "options": [
+        "A short drama designed for smartphones",
+        "Extreme pessimism about climate change",
+        "Low-quality propaganda made with generative AI and widely shared online",
+        "Any incorrect spelling produced by a computer"
+      ],
+      "correct_answer": "Low-quality propaganda made with generative AI and widely shared online",
+      "explanation_hebrew": "OUP מגדיר את המונח כתעמולה באיכות נמוכה שנוצרת בעזרת AI גנרטיבי ומופצת באופן רחב ברשת."
+    },
+    {
+      "id": "A-3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Which three terms did “slopaganda” beat on the shortlist?",
+      "difficulty": "A",
+      "options": [
+        "Rage bait, selfie and rizz",
+        "Doomerism, microdrama and post-literate",
+        "Human, mogging and brain rot",
+        "Deepfake, chatbot and algorithm"
+      ],
+      "correct_answer": "Doomerism, microdrama and post-literate",
+      "explanation_hebrew": "שלושת המונחים האחרים ברשימה הקצרה היו doomerism, microdrama ו־post-literate."
+    },
+    {
+      "id": "A-4",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "Why is “slopaganda” a blended word?",
+      "difficulty": "A",
+      "options": [
+        "It combines “slop” with “propaganda”",
+        "It combines “social” with “language”",
+        "It combines “slow” with “agenda”",
+        "It combines “slogan” with “data”"
+      ],
+      "correct_answer": "It combines “slop” with “propaganda”",
+      "explanation_hebrew": "המילה משלבת slop, חומר AI באיכות נמוכה, עם propaganda, מידע מטעה המקדם מטרה מסוימת."
+    },
+    {
+      "id": "A-5",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "By how much did use of the word increase in the last 12 months, according to OUP?",
+      "difficulty": "A",
+      "options": [
+        "13%",
+        "130%",
+        "1,300%",
+        "13,000%"
+      ],
+      "correct_answer": "1,300%",
+      "explanation_hebrew": "לפי OUP, השימוש במונח עלה ב־1,300% במהלך 12 החודשים האחרונים."
+    },
+    {
+      "id": "A-6",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why can absurd AI images still function as slopaganda?",
+      "difficulty": "A",
+      "options": [
+        "They can trigger strong emotions and influence underlying views even without presenting a believable lie",
+        "They are always labelled as political advertisements",
+        "They can only be seen by academic researchers",
+        "They prevent users from reacting emotionally"
+      ],
+      "correct_answer": "They can trigger strong emotions and influence underlying views even without presenting a believable lie",
+      "explanation_hebrew": "התמונות אינן חייבות להיות שקר אמין; הן יכולות לעורר תגובה עמוקה וכך להשפיע על עמדות."
+    },
+    {
+      "id": "A-7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Explain how the meaning of “slopaganda” changed over time.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לציין שהמונח שימש בשנות ה־1920 לדבר שעשוי בצורה גרועה, ובסוף 2025 חוקרים החזירו אותו לתיאור מסרים פוליטיים שנוצרים ומופצים באמצעות AI.",
+      "expected_points": [
+        "In the 1920s it was shorthand for something poorly made.",
+        "At the end of 2025, researchers reintroduced it.",
+        "Its newer meaning concerns generative AI creating and distributing political messaging."
+      ]
+    },
+    {
+      "id": "A-8",
+      "category": "summary",
+      "type": "short_answer",
+      "prompt": "Contrast slopaganda with traditional deepfakes or fake news as described in the article.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש להסביר שזיופים מסורתיים נועדו להטעות באמצעות שקרים, בעוד slopaganda עשוי להשתמש בתמונות אבסורדיות כדי לעורר רגשות ולהשפיע על השקפות.",
+      "expected_points": [
+        "Traditional deepfakes and fake news are described as attempts to deceive with lies.",
+        "Slopaganda may use obviously absurd imagery.",
+        "Its goal can be to elicit deep-rooted emotional reactions.",
+        "Those reactions may influence people's underlying views."
+      ]
+    },
+    {
+      "id": "A-9",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Write 3–4 sentences explaining what the 2026 shortlist reveals about current culture.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש להתייחס לחששות מ־AI ותעמולה, פסימיות, תוכן קצר לסמארטפון וירידה בחשיבות המילה הכתובה.",
+      "expected_points": [
+        "Slopaganda reflects concern about AI-generated persuasion.",
+        "Doomerism reflects extreme pessimism about threats such as AI or climate change.",
+        "Microdrama reflects short-form smartphone entertainment.",
+        "Post-literate reflects concern about declining literacy and the written word."
+      ]
+    },
+    {
+      "id": "A-10",
+      "category": "main_idea",
+      "type": "summary",
+      "prompt": "Summarise the selection of “slopaganda” and its meaning in 4–5 sentences.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לכלול את הזכייה, ההגדרה, מקור המילה, העלייה בשימוש והחשש מהשפעה רגשית מהירה ורחבה.",
+      "expected_points": [
+        "Oxford University Press named “slopaganda” its 2026 word of the year.",
+        "The term means low-quality AI-generated propaganda spread online.",
+        "It blends “slop” and “propaganda” and gained a specific AI-related meaning recently.",
+        "Its usage rose by 1,300% in a year.",
+        "The word captures concern about emotionally persuasive content produced at unprecedented speed and scale."
+      ]
+    }
+  ]
+}

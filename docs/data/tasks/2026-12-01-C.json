@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-01",
+  "article_id": "C",
+  "article_title": "What Spain's election means for Europe",
+  "article_url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+  "article_level": "C",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level C; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "C-1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What central question does the article ask about Spain's election?",
+      "difficulty": "C",
+      "options": [
+        "Whether Spain will leave the euro immediately",
+        "Whether the result is a bellwether for a broader European shift to the right and changes in EU politics",
+        "Whether every European country will cancel elections",
+        "Whether Vox will govern without the People's Party"
+      ],
+      "correct_answer": "Whether the result is a bellwether for a broader European shift to the right and changes in EU politics",
+      "explanation_hebrew": "הכתבה בוחנת אם תוצאות ספרד מנבאות מגמה ימנית רחבה באירופה וכיצד קואליציה כזו עשויה להשפיע על האיחוד."
+    },
+    {
+      "id": "C-2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Which countries are due to hold elections next year according to the article?",
+      "difficulty": "C",
+      "options": [
+        "France, Poland and Italy",
+        "Germany, Spain and Portugal",
+        "Hungary, Serbia and Sweden",
+        "Belgium, Ireland and Greece"
+      ],
+      "correct_answer": "France, Poland and Italy",
+      "explanation_hebrew": "הכתבה מציינת בחירות עתידיות בצרפת, פולין ואיטליה שעשויות להשפיע על הנהגת ארבע מחמש המדינות הגדולות באיחוד."
+    },
+    {
+      "id": "C-3",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What does “bellwether” mean in the discussion of Spain's vote?",
+      "difficulty": "C",
+      "options": [
+        "A legal barrier between political parties",
+        "An event that signals or predicts a wider trend",
+        "A promise to increase public spending",
+        "A parliamentary group in Brussels"
+      ],
+      "correct_answer": "An event that signals or predicts a wider trend",
+      "explanation_hebrew": "bellwether הוא אירוע או סימן שעשוי לנבא מגמה רחבה יותר, כאן תזוזה ימינה ברחבי אירופה."
+    },
+    {
+      "id": "C-4",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What is the political “firewall” described in the article?",
+      "difficulty": "C",
+      "options": [
+        "An EU border-control computer system",
+        "A rule preventing all coalition governments",
+        "A pledge by mainstream parties not to cooperate with parties further to the right",
+        "A policy banning migration from Morocco"
+      ],
+      "correct_answer": "A pledge by mainstream parties not to cooperate with parties further to the right",
+      "explanation_hebrew": "ה־firewall הוא סירובן של מפלגות מרכזיות לשתף פעולה עם מפלגות ימניות קיצוניות יותר, כפי שנהוג במיוחד בגרמניה."
+    },
+    {
+      "id": "C-5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why could a successful PP–Vox government weaken arguments for the firewall?",
+      "difficulty": "C",
+      "options": [
+        "It could be presented as evidence that cooperation with the far right can still keep a country within Europe's mainstream",
+        "It would automatically dissolve the European Parliament",
+        "It would make every far-right party identical",
+        "It would remove all policy disagreements"
+      ],
+      "correct_answer": "It could be presented as evidence that cooperation with the far right can still keep a country within Europe's mainstream",
+      "explanation_hebrew": "אם הקואליציה תתפקד ותשמור את ספרד במיינסטרים האירופי, תומכיה יטענו שההחרמה הפוליטית לא הייתה נחוצה."
+    },
+    {
+      "id": "C-6",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "On which issues might the People's Party and Vox disagree?",
+      "difficulty": "C",
+      "options": [
+        "EU trade deals, support for Ukraine and migration from Morocco",
+        "The date of Spain's election only",
+        "Whether Spain should have a currency",
+        "The existence of the European Union budget"
+      ],
+      "correct_answer": "EU trade deals, support for Ukraine and migration from Morocco",
+      "explanation_hebrew": "הכתבה מזהה מחלוקות אפשריות סביב הסכמי סחר, תמיכה פתוחה באוקראינה והגירה ממרוקו."
+    },
+    {
+      "id": "C-7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Give two reasons the Spanish result might not prove a continent-wide populist wave.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לציין שתי הסתייגויות: ממשלות לאומניות הודחו בהונגריה ובסרביה, הבוחרים הספרדים יכלו להעניש ממשלה לא פופולרית ומואשמת בשחיתות, והמפלגות הימניות אינן אחידות.",
+      "expected_points": [
+        "Voters recently ousted right-wing nationalist leaders in Hungary and Serbia.",
+        "Spain's incumbent was deeply unpopular and accused of incompetence and corruption.",
+        "Local dissatisfaction can remove governments without indicating an ideological wave.",
+        "European right-wing parties belong to different groupings and do not share identical positions.",
+        "Giorgia Meloni has moved toward pragmatic mainstream positions on some issues."
+      ]
+    },
+    {
+      "id": "C-8",
+      "category": "summary",
+      "type": "short_answer",
+      "prompt": "Explain how a wider rightward shift could affect EU policy and institutions.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש להסביר שהאיחוד עשוי לנקוט קו קשוח יותר בהגירה ובאקלים, להיות חשדן ולוחמני יותר מול בריסל, להיאבק סביב התקציב ולהיחלש בשל מחלוקות פנימיות.",
+      "expected_points": [
+        "Governments could become more sceptical of the EU and more combative with Brussels.",
+        "Immigration policy could become substantially tougher.",
+        "Climate action could be weakened or slowed.",
+        "Hard-right parties may demand that money be taken back from the EU budget.",
+        "Internal divisions could preoccupy and weaken the EU."
+      ]
+    },
+    {
+      "id": "C-9",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Write 4–5 sentences analysing why governing may test the PP and Vox more than campaigning did.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש להתייחס לצורך בפשרות, הבטחות סותרות של הורדת מסים והגדלת הוצאות, טיפול בכלכלה ובהגירה ומחלוקות באוקראינה, מרוקו ובריסל.",
+      "expected_points": [
+        "The parties will need policy compromises to form and maintain a coalition.",
+        "They must reconcile promises of tax cuts with increased spending.",
+        "They will become responsible for economic performance and migration outcomes.",
+        "Differences over Ukraine, Morocco, EU trade and Brussels could create splits.",
+        "Their success or failure will affect arguments about cooperation with far-right parties elsewhere."
+      ]
+    },
+    {
+      "id": "C-10",
+      "category": "main_idea",
+      "type": "summary",
+      "prompt": "Summarise the competing interpretations of Spain's election and its possible European consequences in 5–6 sentences.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לכלול את טענת הגל הימני, הבחירות הקרובות, ההסבר המקומי החלופי, התלות של PP ב־Vox, מבחן ה־firewall וההשפעה האפשרית על מדיניות וחוסן האיחוד.",
+      "expected_points": [
+        "Some analysts see Spain as the first sign of a wider European move to the right before elections in France, Poland and Italy.",
+        "Marine Le Pen presents the result as part of a patriotic wave.",
+        "Others argue Spanish voters mainly rejected an unpopular government and that European politics remains varied.",
+        "The People's Party will rely on Vox and make policy compromises.",
+        "The coalition's performance could either weaken or strengthen the case for a firewall against far-right parties.",
+        "A broader shift could harden migration policy, reduce climate ambition and deepen divisions within the EU."
+      ]
+    }
+  ]
+}
