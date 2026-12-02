@@ -1,0 +1,600 @@
+{
+  "date": "2026-12-02",
+  "id": "C",
+  "level": "C",
+  "level_label": "C — Advanced English",
+  "title": "What's the cyber security risk in modern cars?",
+  "source": "BBC",
+  "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-02T00:49:42+00:00",
+  "age_hours_at_selection": 1.39,
+  "word_count": 1332,
+  "generated_at": "2026-12-02T02:13:08.511291+00:00",
+  "difficulty_reason": "Long, information-dense analysis with technical detail and many expert voices; B2/C1/C2 vocabulary and real background knowledge of technology and security needed.",
+  "settings": {
+    "source_mode": "BBC-only",
+    "freshness_limit_hours": 12.0,
+    "history_exclusion": true,
+    "vocabulary_count": 25,
+    "quiz_enabled": true
+  },
+  "words": [
+    {
+      "word": "leaking",
+      "lemma": "leak",
+      "level": "B2",
+      "hebrew": "דולף / חודר",
+      "explanation_hebrew": "עובר פנימה בהדרגה",
+      "pronunciation_hebrew": "לִיקִינג",
+      "example": "IT is leaking into the car industry."
+    },
+    {
+      "word": "automotive",
+      "lemma": "automotive",
+      "level": "C1",
+      "hebrew": "של תעשיית הרכב",
+      "explanation_hebrew": "הקשור למכוניות",
+      "pronunciation_hebrew": "אוֹטוֹמוֹטִיב",
+      "example": "Automotive software is becoming more complex."
+    },
+    {
+      "word": "vulnerabilities",
+      "lemma": "vulnerability",
+      "level": "C1",
+      "hebrew": "פגיעויות",
+      "explanation_hebrew": "חולשות אבטחה",
+      "pronunciation_hebrew": "וַלנֶרַבִּילִיטִיז",
+      "example": "Researchers found several vulnerabilities in cars."
+    },
+    {
+      "word": "infotainment",
+      "lemma": "infotainment",
+      "level": "C1",
+      "hebrew": "מערכת מידע ובידור",
+      "explanation_hebrew": "מסך הבידור והמידע ברכב",
+      "pronunciation_hebrew": "אִינפוֹטֵיינמֶנט",
+      "example": "He installed software on the car's infotainment system."
+    },
+    {
+      "word": "compromise",
+      "lemma": "compromise",
+      "level": "C1",
+      "hebrew": "לפרוץ / לסכן",
+      "explanation_hebrew": "להשתלט או לפגוע באבטחה",
+      "pronunciation_hebrew": "קוֹמפּרוֹמַייז",
+      "example": "Anyone with access could compromise the vehicle."
+    },
+    {
+      "word": "commissioned",
+      "lemma": "commission",
+      "level": "C1",
+      "hebrew": "הוזמן לביצוע",
+      "explanation_hebrew": "נשכר לבצע עבודה",
+      "pronunciation_hebrew": "קוֹמִישֶנד",
+      "example": "They were commissioned by carmakers to test security."
+    },
+    {
+      "word": "benign",
+      "lemma": "benign",
+      "level": "C1",
+      "hebrew": "לא מזיק",
+      "explanation_hebrew": "נראה תמים וללא סכנה",
+      "pronunciation_hebrew": "בִּינַיין",
+      "example": "Hacking the radio might sound benign."
+    },
+    {
+      "word": "consequences",
+      "lemma": "consequence",
+      "level": "B2",
+      "hebrew": "השלכות",
+      "explanation_hebrew": "תוצאות של מעשה",
+      "pronunciation_hebrew": "קוֹנסִיקוֶונסֶז",
+      "example": "A small flaw can have serious consequences."
+    },
+    {
+      "word": "occupants",
+      "lemma": "occupant",
+      "level": "C1",
+      "hebrew": "נוסעים / יושבים",
+      "explanation_hebrew": "האנשים הנמצאים בתוך הרכב",
+      "pronunciation_hebrew": "אוֹקְיוּפַּנטס",
+      "example": "The system knows how many occupants are in the car."
+    },
+    {
+      "word": "sensitive",
+      "lemma": "sensitive",
+      "level": "B2",
+      "hebrew": "רגיש",
+      "explanation_hebrew": "מידע שיש לשמור בסוד",
+      "pronunciation_hebrew": "סֶנסִיטִיב",
+      "example": "Your driving routes are sensitive information."
+    },
+    {
+      "word": "malicious",
+      "lemma": "malicious",
+      "level": "C1",
+      "hebrew": "זדוני",
+      "explanation_hebrew": "בכוונה לפגוע",
+      "pronunciation_hebrew": "מַלִישֶס",
+      "example": "They could use the car for malicious purposes."
+    },
+    {
+      "word": "scenarios",
+      "lemma": "scenario",
+      "level": "B2",
+      "hebrew": "תרחישים",
+      "explanation_hebrew": "מצבים אפשריים",
+      "pronunciation_hebrew": "סֶנַאריוֹז",
+      "example": "There are many malicious scenarios to consider."
+    },
+    {
+      "word": "demonstrated",
+      "lemma": "demonstrate",
+      "level": "B2",
+      "hebrew": "הדגים / הוכיח",
+      "explanation_hebrew": "הראה בבירור שמשהו נכון",
+      "pronunciation_hebrew": "דֶמוֹנסטרֵייטֶד",
+      "example": "The team demonstrated how to hack the car."
+    },
+    {
+      "word": "steering",
+      "lemma": "steering",
+      "level": "B2",
+      "hebrew": "היגוי",
+      "explanation_hebrew": "שליטה בכיוון הרכב",
+      "pronunciation_hebrew": "סְטִירִינג",
+      "example": "Attackers could gain access to the steering."
+    },
+    {
+      "word": "vendor",
+      "lemma": "vendor",
+      "level": "C1",
+      "hebrew": "ספק / יצרן",
+      "explanation_hebrew": "גורם המספק מוצר או שירות",
+      "pronunciation_hebrew": "וֶנדוֹר",
+      "example": "Data is sent to the car vendor's cloud services."
+    },
+    {
+      "word": "immunity",
+      "lemma": "immunity",
+      "level": "C1",
+      "hebrew": "חסינות",
+      "explanation_hebrew": "הגנה מוחלטת מפני פגיעה",
+      "pronunciation_hebrew": "אִימְיוּנִיטִי",
+      "example": "No sector can guarantee immunity from crime."
+    },
+    {
+      "word": "sophisticated",
+      "lemma": "sophisticated",
+      "level": "C1",
+      "hebrew": "מתוחכם",
+      "explanation_hebrew": "מתקדם ומורכב",
+      "pronunciation_hebrew": "סוֹפִיסטִיקֵייטֶד",
+      "example": "Manufacturers face increasingly sophisticated threats."
+    },
+    {
+      "word": "monitoring",
+      "lemma": "monitoring",
+      "level": "B2",
+      "hebrew": "ניטור",
+      "explanation_hebrew": "מעקב רציף אחר משהו",
+      "pronunciation_hebrew": "מוֹנִיטוֹרִינג",
+      "example": "They use AI to improve monitoring of threats."
+    },
+    {
+      "word": "emerging",
+      "lemma": "emerging",
+      "level": "B2",
+      "hebrew": "מתהווה / חדש",
+      "explanation_hebrew": "שמתחיל להופיע",
+      "pronunciation_hebrew": "אִימֶרגִ'ינג",
+      "example": "Companies respond faster to emerging risks."
+    },
+    {
+      "word": "comply",
+      "lemma": "comply",
+      "level": "C1",
+      "hebrew": "לציית",
+      "explanation_hebrew": "לפעול לפי כללים",
+      "pronunciation_hebrew": "קוֹמפּלַיי",
+      "example": "Manufacturers must comply with international regulation."
+    },
+    {
+      "word": "regulation",
+      "lemma": "regulation",
+      "level": "B2",
+      "hebrew": "רגולציה / תקנות",
+      "explanation_hebrew": "כללים רשמיים",
+      "pronunciation_hebrew": "רֶגיוּלֵיישֶן",
+      "example": "They comply with international regulation."
+    },
+    {
+      "word": "lifecycle",
+      "lemma": "lifecycle",
+      "level": "C1",
+      "hebrew": "מחזור חיים",
+      "explanation_hebrew": "כל שלבי קיומו של מוצר",
+      "pronunciation_hebrew": "לַייףסַייקֶל",
+      "example": "They address risks throughout a vehicle's lifecycle."
+    },
+    {
+      "word": "connectivity",
+      "lemma": "connectivity",
+      "level": "C1",
+      "hebrew": "קישוריות",
+      "explanation_hebrew": "יכולת התחברות לרשת",
+      "pronunciation_hebrew": "קוֹנֶקטִיבִיטִי",
+      "example": "The firm manages connectivity for vehicles."
+    },
+    {
+      "word": "reconnaissance",
+      "lemma": "reconnaissance",
+      "level": "C2",
+      "hebrew": "איסוף מודיעין",
+      "explanation_hebrew": "בדיקה מקדימה לפני פעולה",
+      "pronunciation_hebrew": "ריקוֹנִיסַנס",
+      "example": "AI lowered the cost of the reconnaissance stage."
+    },
+    {
+      "word": "vigilant",
+      "lemma": "vigilant",
+      "level": "C1",
+      "hebrew": "ערני",
+      "explanation_hebrew": "שומר היטב ומודע לסכנות",
+      "pronunciation_hebrew": "וִיגִ'ילַנט",
+      "example": "The industry is very vigilant about attacks."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "C-q1",
+      "word": "leaking",
+      "type": "english_to_hebrew",
+      "question": "What does “leaking” mean?",
+      "options": [
+        "מערכת מידע ובידור",
+        "דולף / חודר",
+        "פגיעויות",
+        "של תעשיית הרכב"
+      ],
+      "correct_answer": "דולף / חודר",
+      "explanation_hebrew": "“leaking” פירושו דולף / חודר."
+    },
+    {
+      "id": "C-q2",
+      "word": "automotive",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “של תעשיית הרכב”?",
+      "options": [
+        "compromise",
+        "infotainment",
+        "vulnerabilities",
+        "automotive"
+      ],
+      "correct_answer": "automotive",
+      "explanation_hebrew": "המילה “automotive” פירושה של תעשיית הרכב."
+    },
+    {
+      "id": "C-q3",
+      "word": "vulnerabilities",
+      "type": "english_to_hebrew",
+      "question": "What does “vulnerabilities” mean?",
+      "options": [
+        "לפרוץ / לסכן",
+        "פגיעויות",
+        "הוזמן לביצוע",
+        "מערכת מידע ובידור"
+      ],
+      "correct_answer": "פגיעויות",
+      "explanation_hebrew": "“vulnerabilities” פירושו פגיעויות."
+    },
+    {
+      "id": "C-q4",
+      "word": "infotainment",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מערכת מידע ובידור”?",
+      "options": [
+        "benign",
+        "commissioned",
+        "infotainment",
+        "compromise"
+      ],
+      "correct_answer": "infotainment",
+      "explanation_hebrew": "המילה “infotainment” פירושה מערכת מידע ובידור."
+    },
+    {
+      "id": "C-q5",
+      "word": "compromise",
+      "type": "english_to_hebrew",
+      "question": "What does “compromise” mean?",
+      "options": [
+        "לפרוץ / לסכן",
+        "לא מזיק",
+        "השלכות",
+        "הוזמן לביצוע"
+      ],
+      "correct_answer": "לפרוץ / לסכן",
+      "explanation_hebrew": "“compromise” פירושו לפרוץ / לסכן."
+    },
+    {
+      "id": "C-q6",
+      "word": "commissioned",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “הוזמן לביצוע”?",
+      "options": [
+        "consequences",
+        "occupants",
+        "commissioned",
+        "benign"
+      ],
+      "correct_answer": "commissioned",
+      "explanation_hebrew": "המילה “commissioned” פירושה הוזמן לביצוע."
+    },
+    {
+      "id": "C-q7",
+      "word": "benign",
+      "type": "english_to_hebrew",
+      "question": "What does “benign” mean?",
+      "options": [
+        "השלכות",
+        "נוסעים / יושבים",
+        "רגיש",
+        "לא מזיק"
+      ],
+      "correct_answer": "לא מזיק",
+      "explanation_hebrew": "“benign” פירושו לא מזיק."
+    },
+    {
+      "id": "C-q8",
+      "word": "consequences",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “השלכות”?",
+      "options": [
+        "occupants",
+        "sensitive",
+        "consequences",
+        "malicious"
+      ],
+      "correct_answer": "consequences",
+      "explanation_hebrew": "המילה “consequences” פירושה השלכות."
+    },
+    {
+      "id": "C-q9",
+      "word": "occupants",
+      "type": "english_to_hebrew",
+      "question": "What does “occupants” mean?",
+      "options": [
+        "נוסעים / יושבים",
+        "זדוני",
+        "תרחישים",
+        "רגיש"
+      ],
+      "correct_answer": "נוסעים / יושבים",
+      "explanation_hebrew": "“occupants” פירושו נוסעים / יושבים."
+    },
+    {
+      "id": "C-q10",
+      "word": "sensitive",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “רגיש”?",
+      "options": [
+        "scenarios",
+        "malicious",
+        "sensitive",
+        "demonstrated"
+      ],
+      "correct_answer": "sensitive",
+      "explanation_hebrew": "המילה “sensitive” פירושה רגיש."
+    },
+    {
+      "id": "C-q11",
+      "word": "malicious",
+      "type": "english_to_hebrew",
+      "question": "What does “malicious” mean?",
+      "options": [
+        "תרחישים",
+        "היגוי",
+        "זדוני",
+        "הדגים / הוכיח"
+      ],
+      "correct_answer": "זדוני",
+      "explanation_hebrew": "“malicious” פירושו זדוני."
+    },
+    {
+      "id": "C-q12",
+      "word": "scenarios",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “תרחישים”?",
+      "options": [
+        "vendor",
+        "demonstrated",
+        "steering",
+        "scenarios"
+      ],
+      "correct_answer": "scenarios",
+      "explanation_hebrew": "המילה “scenarios” פירושה תרחישים."
+    },
+    {
+      "id": "C-q13",
+      "word": "demonstrated",
+      "type": "english_to_hebrew",
+      "question": "What does “demonstrated” mean?",
+      "options": [
+        "חסינות",
+        "ספק / יצרן",
+        "הדגים / הוכיח",
+        "היגוי"
+      ],
+      "correct_answer": "הדגים / הוכיח",
+      "explanation_hebrew": "“demonstrated” פירושו הדגים / הוכיח."
+    },
+    {
+      "id": "C-q14",
+      "word": "steering",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “היגוי”?",
+      "options": [
+        "steering",
+        "sophisticated",
+        "vendor",
+        "immunity"
+      ],
+      "correct_answer": "steering",
+      "explanation_hebrew": "המילה “steering” פירושה היגוי."
+    },
+    {
+      "id": "C-q15",
+      "word": "vendor",
+      "type": "english_to_hebrew",
+      "question": "What does “vendor” mean?",
+      "options": [
+        "חסינות",
+        "ספק / יצרן",
+        "ניטור",
+        "מתוחכם"
+      ],
+      "correct_answer": "ספק / יצרן",
+      "explanation_hebrew": "“vendor” פירושו ספק / יצרן."
+    },
+    {
+      "id": "C-q16",
+      "word": "immunity",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “חסינות”?",
+      "options": [
+        "emerging",
+        "immunity",
+        "monitoring",
+        "sophisticated"
+      ],
+      "correct_answer": "immunity",
+      "explanation_hebrew": "המילה “immunity” פירושה חסינות."
+    },
+    {
+      "id": "C-q17",
+      "word": "sophisticated",
+      "type": "english_to_hebrew",
+      "question": "What does “sophisticated” mean?",
+      "options": [
+        "מתהווה / חדש",
+        "מתוחכם",
+        "לציית",
+        "ניטור"
+      ],
+      "correct_answer": "מתוחכם",
+      "explanation_hebrew": "“sophisticated” פירושו מתוחכם."
+    },
+    {
+      "id": "C-q18",
+      "word": "monitoring",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “ניטור”?",
+      "options": [
+        "comply",
+        "monitoring",
+        "emerging",
+        "regulation"
+      ],
+      "correct_answer": "monitoring",
+      "explanation_hebrew": "המילה “monitoring” פירושה ניטור."
+    },
+    {
+      "id": "C-q19",
+      "word": "emerging",
+      "type": "english_to_hebrew",
+      "question": "What does “emerging” mean?",
+      "options": [
+        "מתהווה / חדש",
+        "רגולציה / תקנות",
+        "לציית",
+        "מחזור חיים"
+      ],
+      "correct_answer": "מתהווה / חדש",
+      "explanation_hebrew": "“emerging” פירושו מתהווה / חדש."
+    },
+    {
+      "id": "C-q20",
+      "word": "comply",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “לציית”?",
+      "options": [
+        "connectivity",
+        "lifecycle",
+        "comply",
+        "regulation"
+      ],
+      "correct_answer": "comply",
+      "explanation_hebrew": "המילה “comply” פירושה לציית."
+    },
+    {
+      "id": "C-q21",
+      "word": "regulation",
+      "type": "english_to_hebrew",
+      "question": "What does “regulation” mean?",
+      "options": [
+        "מחזור חיים",
+        "קישוריות",
+        "איסוף מודיעין",
+        "רגולציה / תקנות"
+      ],
+      "correct_answer": "רגולציה / תקנות",
+      "explanation_hebrew": "“regulation” פירושו רגולציה / תקנות."
+    },
+    {
+      "id": "C-q22",
+      "word": "lifecycle",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מחזור חיים”?",
+      "options": [
+        "vigilant",
+        "lifecycle",
+        "reconnaissance",
+        "connectivity"
+      ],
+      "correct_answer": "lifecycle",
+      "explanation_hebrew": "המילה “lifecycle” פירושה מחזור חיים."
+    },
+    {
+      "id": "C-q23",
+      "word": "connectivity",
+      "type": "english_to_hebrew",
+      "question": "What does “connectivity” mean?",
+      "options": [
+        "דולף / חודר",
+        "ערני",
+        "איסוף מודיעין",
+        "קישוריות"
+      ],
+      "correct_answer": "קישוריות",
+      "explanation_hebrew": "“connectivity” פירושו קישוריות."
+    },
+    {
+      "id": "C-q24",
+      "word": "reconnaissance",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “איסוף מודיעין”?",
+      "options": [
+        "reconnaissance",
+        "automotive",
+        "leaking",
+        "vigilant"
+      ],
+      "correct_answer": "reconnaissance",
+      "explanation_hebrew": "המילה “reconnaissance” פירושה איסוף מודיעין."
+    },
+    {
+      "id": "C-q25",
+      "word": "vigilant",
+      "type": "english_to_hebrew",
+      "question": "What does “vigilant” mean?",
+      "options": [
+        "של תעשיית הרכב",
+        "דולף / חודר",
+        "פגיעויות",
+        "ערני"
+      ],
+      "correct_answer": "ערני",
+      "explanation_hebrew": "“vigilant” פירושו ערני."
+    }
+  ]
+}
