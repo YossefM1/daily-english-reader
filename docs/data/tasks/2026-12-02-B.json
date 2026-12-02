@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-02",
+  "article_id": "B",
+  "article_title": "Discount retailer Poundstretcher up for sale, boss tells staff",
+  "article_url": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
+  "article_level": "B",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level B; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "B-1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the central development reported in the article?",
+      "difficulty": "B",
+      "options": [
+        "Poundstretcher's owners have begun looking for a buyer for the retailer",
+        "Poundstretcher has agreed to buy Poundland",
+        "Poundstretcher is closing all 300 shops immediately",
+        "Fortress has sold Majestic and Punch to fund Poundstretcher"
+      ],
+      "correct_answer": "Poundstretcher's owners have begun looking for a buyer for the retailer",
+      "explanation_hebrew": "האירוע המרכזי הוא פתיחת תהליך למציאת בעלים חדש לפאונדסטרצ'ר."
+    },
+    {
+      "id": "B-2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Which pressures did chief executive Andy Atkinson identify in his letter to staff?",
+      "difficulty": "B",
+      "options": [
+        "Falling online sales, new taxes and a shortage of shops",
+        "Rising costs, tighter household budgets and changes in discount retail",
+        "A lack of suppliers, foreign exchange losses and flooding",
+        "Higher advertising spending, too many staff and falling rents"
+      ],
+      "correct_answer": "Rising costs, tighter household budgets and changes in discount retail",
+      "explanation_hebrew": "אטקינסון מנה עלויות עולות, תקציבי משקי בית מצומצמים ושינויים משמעותיים בשוק הקמעונאות המוזלת."
+    },
+    {
+      "id": "B-3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How is Poundstretcher's current position different from Poundland's?",
+      "difficulty": "B",
+      "options": [
+        "Poundstretcher has no shops in the UK",
+        "Poundstretcher is already being run by administrators",
+        "Poundstretcher is still trading solvently and is not in an insolvency process",
+        "Poundstretcher's owners have stopped all day-to-day funding"
+      ],
+      "correct_answer": "Poundstretcher is still trading solvently and is not in an insolvency process",
+      "explanation_hebrew": "בניגוד לפאונדלנד שנכנסה להליך חדלות פירעון, פאונדסטרצ'ר עדיין סוחרת באופן סולבנטי."
+    },
+    {
+      "id": "B-4",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What does the phrase “wafer thin margins” mean in this business context?",
+      "difficulty": "B",
+      "options": [
+        "The stores sell only very light products",
+        "The company has unusually wide profit margins",
+        "Suppliers accept payment only in small coins",
+        "The difference between revenue and costs is extremely small"
+      ],
+      "correct_answer": "The difference between revenue and costs is extremely small",
+      "explanation_hebrew": "הביטוי מתאר שולי רווח זעירים, ולכן לעסק כמעט אין יכולת לספוג עליות בעלויות."
+    },
+    {
+      "id": "B-5",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What loss did Poundstretcher report for the 15-month period ending in June?",
+      "difficulty": "B",
+      "options": [
+        "£4.38m",
+        "£43.8m",
+        "£300m",
+        "£3,000m"
+      ],
+      "correct_answer": "£43.8m",
+      "explanation_hebrew": "בדוחות האחרונים נרשם הפסד של 43.8 מיליון ליש״ט בתקופה של 15 חודשים."
+    },
+    {
+      "id": "B-6",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why does Julie Palmer think launching the sale before Christmas is significant?",
+      "difficulty": "B",
+      "options": [
+        "It proves Christmas trading is legally prohibited",
+        "It means Poundstretcher has already found a buyer",
+        "It suggests the owners want certainty soon rather than wait for peak-season results",
+        "It shows Fortress plans to reopen Poundland before Christmas"
+      ],
+      "correct_answer": "It suggests the owners want certainty soon rather than wait for peak-season results",
+      "explanation_hebrew": "לדבריה, מכירה לפני תקופת השיא של חג המולד מרמזת שהבעלים מעדיפים ודאות מוקדמת."
+    },
+    {
+      "id": "B-7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Explain the change in Fortress Investment Group's approach to the two discount retailers.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לציין שפורטress התעניינה תחילה ברכישת פאונדלנד, נעלמה מהמו״מ המאוחר יותר, וכעת מעמידה למכירה את פאונדסטרצ'ר שבבעלותה.",
+      "expected_points": [
+        "Fortress initially expressed interest in buying Poundland.",
+        "It was absent from the more recent Poundland negotiations.",
+        "It has now started a process to sell Poundstretcher, which it owns."
+      ]
+    },
+    {
+      "id": "B-8",
+      "category": "inference",
+      "type": "short_answer",
+      "prompt": "Why do low margins make rising costs especially dangerous for discount retailers?",
+      "difficulty": "B",
+      "rubric_hebrew": "יש להסביר ששולי רווח קטנים משאירים מעט מאוד מרחב לספוג עלויות עבודה, ארנונה עסקית, שכר דירה ומחירי ספקים גבוהים יותר.",
+      "expected_points": [
+        "Discount retailers operate with very small profit margins.",
+        "Rising labour costs reduce the remaining profit.",
+        "Business rates and rents add pressure.",
+        "Supplier price increases are difficult to absorb without harming the business."
+      ]
+    },
+    {
+      "id": "B-9",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Write 3–4 sentences comparing the information staff were meant to receive with Lewis Browning's experience.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש להזכיר את מכתב המנכ״ל ל־3,000 עובדים, את העובדה שלואיס שמע מהתקשורת, ואת טענתו שגם ביקור בחנות לא הביא לעדכון.",
+      "expected_points": [
+        "The chief executive wrote to the company's 3,000 staff about the sale.",
+        "Lewis Browning said he learned about it from news reports.",
+        "He had been off work because of an injury.",
+        "He said neither his manager nor colleagues mentioned the sale when he visited the store."
+      ]
+    },
+    {
+      "id": "B-10",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise why Poundstretcher is for sale and the challenges a buyer would face in 4–5 sentences.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לכלול את לחצי העלויות והתקציבים, התחרות, ההפסד, שולי הרווח הדקים, ואת הצורך בבעלים עם הון ואורך נשימה לשיקום.",
+      "expected_points": [
+        "Poundstretcher faces rising costs, tighter household budgets and intense competition.",
+        "It reported a £43.8m loss over 15 months.",
+        "Thin margins leave little capacity to absorb further cost increases.",
+        "The company is still solvent, unlike Poundland.",
+        "A buyer would need enough capital and patience to complete a turnaround."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-02",
+  "article_id": "A",
+  "article_title": "Thousands of one-year-olds invited for flu vaccine across England",
+  "article_url": "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko?at_medium=RSS&at_campaign=rss",
+  "article_level": "A",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level A; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "A-1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the main purpose of the FluSNIFF-Toddler study?",
+      "difficulty": "A",
+      "options": [
+        "To find out whether the nasal flu vaccine works well enough for the NHS to offer it routinely to all one-year-olds",
+        "To replace every childhood injection with a nasal spray",
+        "To compare flu rates in England with those in other countries",
+        "To test whether pharmacies can vaccinate school-age children"
+      ],
+      "correct_answer": "To find out whether the nasal flu vaccine works well enough for the NHS to offer it routinely to all one-year-olds",
+      "explanation_hebrew": "מטרת המחקר היא לבדוק אם החיסון בתרסיס לאף יעיל ומתאים מספיק כדי שה־NHS יוכל להציעו לכל בני השנה."
+    },
+    {
+      "id": "A-2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How many one-year-olds do doctors want to vaccinate in the study?",
+      "difficulty": "A",
+      "options": [
+        "1,000",
+        "3,000",
+        "13,300",
+        "30,000"
+      ],
+      "correct_answer": "3,000",
+      "explanation_hebrew": "הרופאים מבקשים לחסן 3,000 פעוטות בני שנה במסגרת המחקר."
+    },
+    {
+      "id": "A-3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What will each child receive at the two study appointments?",
+      "difficulty": "A",
+      "options": [
+        "Two doses of the real vaccine",
+        "A real vaccine followed by a blood test",
+        "The real vaccine at one appointment and a dummy nasal spray at the other",
+        "A flu injection at one appointment and antibiotics at the other"
+      ],
+      "correct_answer": "The real vaccine at one appointment and a dummy nasal spray at the other",
+      "explanation_hebrew": "כל ילד יקבל באחד המפגשים את החיסון האמיתי ובמפגש האחר תרסיס דמה."
+    },
+    {
+      "id": "A-4",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "In the report, what does “deteriorated rapidly” mean about Ronnie?",
+      "difficulty": "A",
+      "options": [
+        "He recovered slowly at home",
+        "He became bored during treatment",
+        "His temperature stayed exactly the same",
+        "His condition became much worse very quickly"
+      ],
+      "correct_answer": "His condition became much worse very quickly",
+      "explanation_hebrew": "הביטוי מתאר החמרה מהירה מאוד במצבו של רוני, מחום ועד פינוי דחוף לבית החולים."
+    },
+    {
+      "id": "A-5",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What outcome will researchers compare during the four weeks after each spray?",
+      "difficulty": "A",
+      "options": [
+        "How many children miss nursery",
+        "How often the children need medical care for wheezing",
+        "How long each family travels to the GP surgery",
+        "Whether children prefer the real spray"
+      ],
+      "correct_answer": "How often the children need medical care for wheezing",
+      "explanation_hebrew": "החוקרים ישוו את תדירות הצורך בטיפול רפואי בשל צפצופים בנשימה בארבעת השבועות שלאחר כל תרסיס."
+    },
+    {
+      "id": "A-6",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why does Prof Lucy Chappell say the trial is being run through local GP practices?",
+      "difficulty": "A",
+      "options": [
+        "To keep the study secret from hospitals",
+        "To include only children with kidney problems",
+        "To make participation easier and closer to families' homes",
+        "To avoid using any dummy spray"
+      ],
+      "correct_answer": "To make participation easier and closer to families' homes",
+      "explanation_hebrew": "לדבריה, מרפאות מקומיות מקלות על משפחות להשתתף קרוב לבית ומרחיבות את הנגישות למחקר."
+    },
+    {
+      "id": "A-7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Describe the medical care Ronnie needed after catching flu.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לציין לפחות שלושה פרטים: טיפול נמרץ, פרכוסים מסוכנים, תרדמת יזומה ומכונת הנשמה.",
+      "expected_points": [
+        "Ronnie was treated in intensive care.",
+        "He experienced dangerous seizures.",
+        "Doctors put him in an induced coma.",
+        "A ventilator helped him breathe."
+      ]
+    },
+    {
+      "id": "A-8",
+      "category": "inference",
+      "type": "short_answer",
+      "prompt": "Explain why Ronnie's story supports the reason for studying flu vaccination in one-year-olds.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לקשר בין מחלתו הקשה של רוני בגיל 15 חודשים לבין האפשרות שחיסון יגן על פעוטות ממחלה קשה.",
+      "expected_points": [
+        "Ronnie was only 15 months old when flu made him critically ill.",
+        "His illness worsened rapidly and required intensive care.",
+        "The study is testing a vaccine that could prevent severe flu in children of a similar age."
+      ]
+    },
+    {
+      "id": "A-9",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Write 3–4 sentences explaining who can currently receive a free children's flu vaccine and how the study could change that.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לציין שכיום בני שנתיים ומעלה וילדים צעירים עם מצבים רפואיים מסוימים זכאים, ורוב בני השנה אינם זכאים; תוצאות חיוביות עשויות להרחיב את ההצעה לכל בני השנה כבר בשנה הבאה.",
+      "expected_points": [
+        "Children aged two and over are already invited.",
+        "Babies and young children with certain long-term conditions can receive it.",
+        "Most one-year-olds are not currently eligible.",
+        "Positive study results could lead to a free NHS vaccine for all one-year-olds as early as next year."
+      ]
+    },
+    {
+      "id": "A-10",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise the flu-vaccine study and its possible importance in 4–5 sentences.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לכלול את מספר המשתתפים, מבנה שני המפגשים, מדד הצפצופים, הנגישות דרך מרפאות מקומיות והאפשרות לשינוי מדיניות ה־NHS.",
+      "expected_points": [
+        "The study aims to vaccinate 3,000 one-year-olds through 133 GP surgeries.",
+        "Each child receives the real vaccine once and a dummy spray once.",
+        "Researchers compare medical care for wheezing after each spray.",
+        "Local GP practices make participation easier for families.",
+        "The results could support routine free vaccination for all one-year-olds."
+      ]
+    }
+  ]
+}

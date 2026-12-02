@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-02",
+  "article_id": "C",
+  "article_title": "What's the cyber security risk in modern cars?",
+  "article_url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+  "article_level": "C",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level C; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "C-1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What central argument does the article make about modern connected cars?",
+      "difficulty": "C",
+      "options": [
+        "Their complex connectivity creates many potential attack routes, although updates and security work can reduce the risks",
+        "They are less vulnerable than older cars because they contain no software",
+        "Every demonstrated research flaw has already been exploited by criminals",
+        "Only electric cars can be affected by cyberattacks"
+      ],
+      "correct_answer": "Their complex connectivity creates many potential attack routes, although updates and security work can reduce the risks",
+      "explanation_hebrew": "הכתבה מציגה את הקישוריות והמורכבות כמקורות סיכון, לצד עדכונים, בדיקות ורגולציה שמאפשרים לצמצם אותו."
+    },
+    {
+      "id": "C-2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Why was Eric McDonald's Honda vulnerability called “EvilValet”?",
+      "difficulty": "C",
+      "options": [
+        "It affected only vehicles used as taxis",
+        "Someone with temporary physical access, such as a valet, could install software through USB",
+        "It allowed parking attendants to charge drivers remotely",
+        "It disabled a car only while it was in valet mode"
+      ],
+      "correct_answer": "Someone with temporary physical access, such as a valet, could install software through USB",
+      "explanation_hebrew": "השם נובע מכך שאדם שקיבל גישה זמנית לרכב, למשל מחנה, יכול היה לחבר USB ולהתקין תוכנה."
+    },
+    {
+      "id": "C-3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Which set lists only routes mentioned for data entering or leaving a vehicle?",
+      "difficulty": "C",
+      "options": [
+        "Satellite television, paper maps and fuel nozzles",
+        "Seat belts, tyres and windscreen wipers",
+        "Bluetooth, USB sockets, EV charging points, OTA updates and vendor cloud services",
+        "Road signs, toll booths and mechanical keys only"
+      ],
+      "correct_answer": "Bluetooth, USB sockets, EV charging points, OTA updates and vendor cloud services",
+      "explanation_hebrew": "הכתבה מונה במפורש Bluetooth, חיבורי USB, עמדות טעינה, עדכונים מרחוק ושירותי ענן של היצרן."
+    },
+    {
+      "id": "C-4",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "In the article, what does AI lowering the cost of “reconnaissance” mean for attackers?",
+      "difficulty": "C",
+      "options": [
+        "AI makes replacement car parts cheaper",
+        "AI reduces the cost of insuring connected vehicles",
+        "AI automatically repairs software vulnerabilities",
+        "AI makes gathering information and planning a sophisticated attack easier and cheaper"
+      ],
+      "correct_answer": "AI makes gathering information and planning a sophisticated attack easier and cheaper",
+      "explanation_hebrew": "reconnaissance כאן הוא שלב איסוף המידע והתכנון המקדים; AI מוזיל ומקל במיוחד את ההנדסה ההפוכה והתכנון."
+    },
+    {
+      "id": "C-5",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What made the KARR vulnerability especially concerning for some second-hand owners?",
+      "difficulty": "C",
+      "options": [
+        "The device worked only after a paid subscription was cancelled",
+        "They might not know the aftermarket device was installed, yet could still be exposed",
+        "The flaw required the owner to replace the steering wheel",
+        "Only newly manufactured cars could receive the software fix"
+      ],
+      "correct_answer": "They might not know the aftermarket device was installed, yet could still be exposed",
+      "explanation_hebrew": "בעלי רכב יד שנייה עלולים לא לדעת שהמכשיר הותקן, אך עדיין להיות חשופים לשליטה בלתי מורשית."
+    },
+    {
+      "id": "C-6",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why can the infotainment system not simply be isolated completely from critical car systems?",
+      "difficulty": "C",
+      "options": [
+        "Entertainment software must control all braking decisions",
+        "Manufacturers refuse to separate any electronic components",
+        "Functions such as parking assist need the screen and some ability to interact with the car",
+        "Bluetooth cannot operate unless it is connected directly to the steering wheel"
+      ],
+      "correct_answer": "Functions such as parking assist need the screen and some ability to interact with the car",
+      "explanation_hebrew": "מערכות כמו סיוע בחניה משתמשות במסך וגם משפיעות על הרכב, ולכן אי אפשר להפריד לחלוטין את יחידת הבידור."
+    },
+    {
+      "id": "C-7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Describe two examples in the article where vulnerabilities affected more than entertainment features.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש להביא שתי דוגמאות קונקרטיות, כגון גניבת רכב דרך חיווט הפנס, גישה להיגוי דרך IVI, או שליטה בדלתות ובמשבת דרך KARR.",
+      "expected_points": [
+        "Thieves stole Ian Tabor's car after accessing electronics through wires behind a headlight.",
+        "PCA showed that an IVI could sometimes provide access to critical elements such as steering.",
+        "The KARR flaw allowed control of doors, the immobiliser, lights and horn."
+      ]
+    },
+    {
+      "id": "C-8",
+      "category": "inference",
+      "type": "short_answer",
+      "prompt": "Explain the article's apparent paradox that connectivity both increases cyber risk and can make cars easier to repair.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש להסביר שקישוריות מוסיפה נקודות כניסה לתוקפים, אך גם מאפשרת ליצרנים להפיץ עדכוני OTA לצי רכב שלם בלי להמתין לריקול.",
+      "expected_points": [
+        "More connections create additional routes for attackers.",
+        "Connected software can contain flaws that affect many vehicles.",
+        "Manufacturers can patch fleet-wide problems through over-the-air updates.",
+        "OTA fixes can avoid waiting for a physical recall."
+      ]
+    },
+    {
+      "id": "C-9",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Write 4–5 sentences evaluating who shares responsibility for automotive cybersecurity.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לדון באחריות היצרן, בספקי רכיבים ותוכנה, ברגולטורים ובמרכז הסייבר, ובאחריות בעלי הרכב לעדכונים ולהתקנים חיצוניים.",
+      "expected_points": [
+        "Manufacturers have ultimate responsibility for securing the vehicle.",
+        "They depend on many suppliers, making verification of every line of code impractical.",
+        "Industry bodies, regulators and the National Cyber Security Centre help set and support protections.",
+        "Owners should install patches promptly and be cautious about aftermarket devices.",
+        "Physical anti-theft measures can provide an additional layer of protection."
+      ]
+    },
+    {
+      "id": "C-10",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise the evidence, limitations and practical advice in the article in 5–6 sentences.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לכלול דוגמאות לפרצות, סיכוני פרטיות ובטיחות, העובדה שרוב הפרצות הן מחקריות, השפעת AI, פתרונות OTA, והמלצות לבעלי רכב.",
+      "expected_points": [
+        "Researchers have demonstrated flaws involving USB, Bluetooth, vehicle wiring and aftermarket devices.",
+        "Possible consequences include theft, surveillance, rerouting and access to critical systems.",
+        "Most vulnerabilities described remain research demonstrations rather than widespread criminal attacks.",
+        "AI may make reconnaissance and planning easier for attackers.",
+        "Manufacturers use testing, regulation and OTA updates to reduce risk.",
+        "Owners should accept updates quickly, scrutinise aftermarket devices and consider a physical steering lock."
+      ]
+    }
+  ]
+}
