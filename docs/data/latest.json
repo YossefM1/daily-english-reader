@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "id": "B",
   "level": "B",
   "level_label": "B — Intermediate English",
-  "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
+  "title": "Got the winter itch? Here's why - and how to treat it",
   "source": "BBC",
-  "url": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
-  "published_at": "2026-12-01T22:23:25+00:00",
-  "age_hours_at_selection": 3.83,
-  "word_count": 649,
-  "generated_at": "2026-12-02T02:13:08.511291+00:00",
-  "difficulty_reason": "Moderate business report with some financial background; clear sentences but B1/B2/C1 commercial vocabulary such as administration and margins.",
+  "url": "https://www.bbc.co.uk/news/articles/cv5y12pelzkro",
+  "published_at": "2026-12-03T00:57:45+00:00",
+  "age_hours_at_selection": 1.27,
+  "word_count": 805,
+  "generated_at": "2026-12-03T02:14:04.440413+00:00",
+  "difficulty_reason": "Medium-length health explainer with clear structure but denser, more technical vocabulary (B1/B2/C1) and some everyday science background.",
   "settings": {
     "source_mode": "BBC-only",
     "freshness_limit_hours": 12.0,
@@ -20,581 +20,581 @@
   },
   "words": [
     {
-      "word": "discount",
-      "lemma": "discount",
+      "word": "ailment",
+      "lemma": "ailment",
+      "level": "C1",
+      "hebrew": "מיחוש",
+      "explanation_hebrew": "מחלה קלה או בעיה בריאותית לא חמורה",
+      "pronunciation_hebrew": "אֵיילְמֶנְט",
+      "example": "A cold is a common winter ailment."
+    },
+    {
+      "word": "underrated",
+      "lemma": "underrate",
+      "level": "C1",
+      "hebrew": "מוערך בחסר",
+      "explanation_hebrew": "שלא מקבלים את ההערכה שמגיעה לו",
+      "pronunciation_hebrew": "אַנְדֶרְרֵייטֶד",
+      "example": "Sleep is an underrated part of good health."
+    },
+    {
+      "word": "symptom",
+      "lemma": "symptom",
+      "level": "B2",
+      "hebrew": "תסמין",
+      "explanation_hebrew": "סימן המעיד על מחלה או בעיה",
+      "pronunciation_hebrew": "סִימְפְּטוֹם",
+      "example": "A high fever is a symptom of many illnesses."
+    },
+    {
+      "word": "conditions",
+      "lemma": "condition",
       "level": "B1",
-      "hebrew": "הנחה / זול",
-      "explanation_hebrew": "במחיר מוזל",
-      "pronunciation_hebrew": "דִיסקַאונט",
-      "example": "The discount shop sells goods cheaply."
+      "hebrew": "מצבים רפואיים",
+      "explanation_hebrew": "מחלות או מצבים בריאותיים",
+      "pronunciation_hebrew": "קוֹנְדִישֶנְז",
+      "example": "Some skin conditions get worse in winter."
     },
     {
-      "word": "retailer",
-      "lemma": "retailer",
+      "word": "dryness",
+      "lemma": "dryness",
       "level": "B2",
-      "hebrew": "קמעונאי",
-      "explanation_hebrew": "עסק שמוכר ללקוחות",
-      "pronunciation_hebrew": "ריטֵיילֶר",
-      "example": "The retailer has 300 shops across the UK."
+      "hebrew": "יובש",
+      "explanation_hebrew": "מצב שבו משהו חסר לחות",
+      "pronunciation_hebrew": "דְּרַייְנֶס",
+      "example": "Dryness can make the skin itch."
     },
     {
-      "word": "declined",
-      "lemma": "decline",
+      "word": "significant",
+      "lemma": "significant",
       "level": "B2",
-      "hebrew": "סירב / דחה",
-      "explanation_hebrew": "אמר לא בנימוס",
-      "pronunciation_hebrew": "דִיקלַיינד",
-      "example": "The firm declined to comment on the sale."
+      "hebrew": "משמעותי",
+      "explanation_hebrew": "גדול או חשוב מספיק כדי להשפיע",
+      "pronunciation_hebrew": "סִיגְנִיפִיקַנְט",
+      "example": "The change had a significant effect on her skin."
     },
     {
-      "word": "rivals",
-      "lemma": "rival",
+      "word": "moisture",
+      "lemma": "moisture",
       "level": "B2",
-      "hebrew": "מתחרים",
-      "explanation_hebrew": "עסקים המתחרים זה בזה",
-      "pronunciation_hebrew": "רַייבַלז",
-      "example": "The shop has many rivals in the sector."
+      "hebrew": "לחות",
+      "explanation_hebrew": "כמות קטנה של מים בתוך משהו",
+      "pronunciation_hebrew": "מוֹיסְצֶ'ר",
+      "example": "The cream locks in moisture."
     },
     {
-      "word": "sector",
-      "lemma": "sector",
+      "word": "humidity",
+      "lemma": "humidity",
       "level": "B2",
-      "hebrew": "מגזר / ענף",
-      "explanation_hebrew": "חלק מתחום כלכלי",
-      "pronunciation_hebrew": "סֶקטוֹר",
-      "example": "Competition in the discount sector is strong."
+      "hebrew": "לחות באוויר",
+      "explanation_hebrew": "כמות המים הנמצאת באוויר",
+      "pronunciation_hebrew": "הְיוּמִידִיטִי",
+      "example": "Low humidity can dry out your skin."
     },
     {
-      "word": "collapsed",
-      "lemma": "collapse",
-      "level": "B2",
-      "hebrew": "קרס",
-      "explanation_hebrew": "נכשל והתמוטט",
-      "pronunciation_hebrew": "קוֹלַאפּסט",
-      "example": "The rival company collapsed last week."
-    },
-    {
-      "word": "administration",
-      "lemma": "administration",
+      "word": "flaky",
+      "lemma": "flaky",
       "level": "C1",
-      "hebrew": "כינוס נכסים",
-      "explanation_hebrew": "מצב משפטי של חברה חדלת פירעון",
-      "pronunciation_hebrew": "אַדמִינִיסטרֵיישֶן",
-      "example": "The chain collapsed into administration."
+      "hebrew": "מתקלף",
+      "explanation_hebrew": "נושר בפתיתים קטנים",
+      "pronunciation_hebrew": "פְלֵייקִי",
+      "example": "Her dry skin became flaky in the cold."
     },
     {
-      "word": "negotiations",
-      "lemma": "negotiation",
+      "word": "irritation",
+      "lemma": "irritation",
       "level": "B2",
-      "hebrew": "משא ומתן",
-      "explanation_hebrew": "שיחות להשגת הסכם",
-      "pronunciation_hebrew": "נֶגוֹשִיאֵיישֶנז",
-      "example": "He was not present in the recent negotiations."
+      "hebrew": "גירוי",
+      "explanation_hebrew": "תחושת אי-נוחות או גירוד בעור",
+      "pronunciation_hebrew": "אִירִיטֵיישֶן",
+      "example": "Rough fabric can cause skin irritation."
     },
     {
-      "word": "insider",
-      "lemma": "insider",
-      "level": "B2",
-      "hebrew": "מקור פנימי",
-      "explanation_hebrew": "אדם עם ידע פנימי",
-      "pronunciation_hebrew": "אִינסַיידֶר",
-      "example": "An insider said talks had ended."
-    },
-    {
-      "word": "consultation",
-      "lemma": "consultation",
-      "level": "B2",
-      "hebrew": "התייעצות",
-      "explanation_hebrew": "בקשת דעה או עצה",
-      "pronunciation_hebrew": "קוֹנסַלטֵיישֶן",
-      "example": "The board acted in consultation with the shareholder."
-    },
-    {
-      "word": "shareholder",
-      "lemma": "shareholder",
-      "level": "B2",
-      "hebrew": "בעל מניות",
-      "explanation_hebrew": "מי שמחזיק חלק בחברה",
-      "pronunciation_hebrew": "שֵרהוֹלדֶר",
-      "example": "The main shareholder wanted to sell."
-    },
-    {
-      "word": "pressures",
-      "lemma": "pressure",
-      "level": "B2",
-      "hebrew": "לחצים",
-      "explanation_hebrew": "קשיים הדוחקים בעסק",
-      "pronunciation_hebrew": "פְּרֶשֶרז",
-      "example": "The company faced significant financial pressures."
-    },
-    {
-      "word": "funding",
-      "lemma": "funding",
-      "level": "B2",
-      "hebrew": "מימון",
-      "explanation_hebrew": "כסף הניתן לפעילות",
-      "pronunciation_hebrew": "פַאנדִינג",
-      "example": "Owners cut off funding for daily operations."
-    },
-    {
-      "word": "operations",
-      "lemma": "operation",
-      "level": "B2",
-      "hebrew": "פעילות שוטפת",
-      "explanation_hebrew": "העבודה היומיומית של עסק",
-      "pronunciation_hebrew": "אוֹפֶּרֵיישֶנז",
-      "example": "They stopped funding day-to-day operations."
-    },
-    {
-      "word": "administrators",
-      "lemma": "administrator",
-      "level": "C1",
-      "hebrew": "מנהלי כינוס",
-      "explanation_hebrew": "אנשי מקצוע המנהלים חברה חדלת פירעון",
-      "pronunciation_hebrew": "אַדמִינִיסטרֵייטֶרז",
-      "example": "The business is now run by administrators."
-    },
-    {
-      "word": "restructuring",
-      "lemma": "restructuring",
-      "level": "C1",
-      "hebrew": "הבראה / ארגון מחדש",
-      "explanation_hebrew": "שינוי מבנה של עסק",
-      "pronunciation_hebrew": "רִיסטרַקצֶ'רִינג",
-      "example": "The company had undergone a restructuring."
-    },
-    {
-      "word": "insolvency",
-      "lemma": "insolvency",
-      "level": "C1",
-      "hebrew": "חדלות פירעון",
-      "explanation_hebrew": "מצב של חוסר יכולת לשלם חובות",
-      "pronunciation_hebrew": "אִינסוֹלבֶנסִי",
-      "example": "The business was not in an insolvency process."
-    },
-    {
-      "word": "capital",
-      "lemma": "capital",
-      "level": "B2",
-      "hebrew": "הון",
-      "explanation_hebrew": "כסף המושקע בעסק",
-      "pronunciation_hebrew": "קַאפִּיטַל",
-      "example": "The new owner needs capital to grow."
-    },
-    {
-      "word": "appetite",
-      "lemma": "appetite",
-      "level": "C1",
-      "hebrew": "תיאבון / נכונות",
-      "explanation_hebrew": "רצון לקחת סיכון או לפעול",
-      "pronunciation_hebrew": "אַפֶּטַיט",
-      "example": "Investors had no appetite for the deal."
-    },
-    {
-      "word": "turnaround",
-      "lemma": "turnaround",
-      "level": "C1",
-      "hebrew": "מפנה / התאוששות",
-      "explanation_hebrew": "שינוי ממצב רע לטוב",
-      "pronunciation_hebrew": "טֶרנַארַאונד",
-      "example": "They hope to see the turnaround through."
-    },
-    {
-      "word": "certainty",
-      "lemma": "certainty",
-      "level": "B2",
-      "hebrew": "ודאות",
-      "explanation_hebrew": "ביטחון מלא לגבי התוצאה",
-      "pronunciation_hebrew": "סֶרטֶנטִי",
-      "example": "The owners want certainty sooner rather than later."
-    },
-    {
-      "word": "competition",
-      "lemma": "competition",
+      "word": "combination",
+      "lemma": "combination",
       "level": "B1",
-      "hebrew": "תחרות",
-      "explanation_hebrew": "מאבק בין עסקים",
-      "pronunciation_hebrew": "קוֹמפֶּטִישֶן",
-      "example": "There is strong competition in the market."
+      "hebrew": "שילוב",
+      "explanation_hebrew": "חיבור של כמה דברים יחד",
+      "pronunciation_hebrew": "קוֹמְבִּינֵיישֶן",
+      "example": "A combination of cold and wind dries the skin."
     },
     {
-      "word": "acquired",
-      "lemma": "acquire",
+      "word": "challenging",
+      "lemma": "challenge",
       "level": "B2",
-      "hebrew": "רכש",
-      "explanation_hebrew": "קנה בעלות על משהו",
-      "pronunciation_hebrew": "אַקווַיירד",
-      "example": "The firm acquired the retailer in 2024."
+      "hebrew": "מאתגר",
+      "explanation_hebrew": "קשה אך לא בלתי אפשרי",
+      "pronunciation_hebrew": "צַ'אלֶנְגִ'ינְג",
+      "example": "Winter is challenging for sensitive skin."
     },
     {
-      "word": "margins",
-      "lemma": "margin",
+      "word": "ingredients",
+      "lemma": "ingredient",
+      "level": "B1",
+      "hebrew": "מרכיבים",
+      "explanation_hebrew": "החומרים שמהם עשוי מוצר",
+      "pronunciation_hebrew": "אִינְגְרִידִיאֶנְטְס",
+      "example": "Look for creams with gentle ingredients."
+    },
+    {
+      "word": "attract",
+      "lemma": "attract",
+      "level": "B1",
+      "hebrew": "למשוך",
+      "explanation_hebrew": "לגרום למשהו להתקרב או להיאחז",
+      "pronunciation_hebrew": "אַטְרַקְט",
+      "example": "These ingredients attract water to the skin."
+    },
+    {
+      "word": "barrier",
+      "lemma": "barrier",
+      "level": "B2",
+      "hebrew": "מחסום",
+      "explanation_hebrew": "משהו שחוסם או מגן מפני מעבר",
+      "pronunciation_hebrew": "בַּארְיֶר",
+      "example": "The cream forms a protective barrier."
+    },
+    {
+      "word": "fragrance",
+      "lemma": "fragrance",
+      "level": "B2",
+      "hebrew": "בושם",
+      "explanation_hebrew": "ריח נעים שמוסיפים למוצר",
+      "pronunciation_hebrew": "פְרֵייגְרַנְס",
+      "example": "Choose soap without added fragrance."
+    },
+    {
+      "word": "excessive",
+      "lemma": "excessive",
       "level": "C1",
-      "hebrew": "שולי רווח",
-      "explanation_hebrew": "ההפרש בין עלות למחיר",
-      "pronunciation_hebrew": "מַארגִ'ינז",
-      "example": "Discount shops work off very thin margins."
+      "hebrew": "מופרז",
+      "explanation_hebrew": "יותר מדי, מעבר למה שצריך",
+      "pronunciation_hebrew": "אִיקְסֶסִיב",
+      "example": "Avoid excessive use of hot water."
     },
     {
-      "word": "absorb",
-      "lemma": "absorb",
+      "word": "coarse",
+      "lemma": "coarse",
+      "level": "C1",
+      "hebrew": "גס במרקם",
+      "explanation_hebrew": "בעל מרקם מחוספס ולא חלק",
+      "pronunciation_hebrew": "קוֹרְס",
+      "example": "Wool fibres can feel coarse against the skin."
+    },
+    {
+      "word": "friction",
+      "lemma": "friction",
       "level": "B2",
-      "hebrew": "לספוג",
-      "explanation_hebrew": "לשאת עלות או השפעה",
-      "pronunciation_hebrew": "אַבזוֹרב",
-      "example": "Low margins leave little room to absorb rising costs."
+      "hebrew": "חיכוך",
+      "explanation_hebrew": "השפשוף שנוצר כשמשהו נע על משטח",
+      "pronunciation_hebrew": "פְרִיקְשֶן",
+      "example": "Friction from clothing can irritate the skin."
+    },
+    {
+      "word": "breathable",
+      "lemma": "breathable",
+      "level": "B2",
+      "hebrew": "נושם (בד)",
+      "explanation_hebrew": "בד שמאפשר לאוויר לעבור דרכו",
+      "pronunciation_hebrew": "בְּרִידַבֶּל",
+      "example": "Cotton is a soft, breathable fabric."
+    },
+    {
+      "word": "resist",
+      "lemma": "resist",
+      "level": "B2",
+      "hebrew": "לעמוד בפני",
+      "explanation_hebrew": "להימנע מלעשות משהו מפתה",
+      "pronunciation_hebrew": "רִיזִיסְט",
+      "example": "It is hard to resist scratching an itch."
+    },
+    {
+      "word": "temporary",
+      "lemma": "temporary",
+      "level": "B1",
+      "hebrew": "זמני",
+      "explanation_hebrew": "נמשך לזמן קצר בלבד",
+      "pronunciation_hebrew": "טֶמְפּוֹרֶרִי",
+      "example": "Scratching gives only temporary relief."
+    },
+    {
+      "word": "vicious",
+      "lemma": "vicious",
+      "level": "C1",
+      "hebrew": "אכזרי",
+      "explanation_hebrew": "חמור וקשה, כמו מעגל שקשה לצאת ממנו",
+      "pronunciation_hebrew": "וִישֶס",
+      "example": "Scratching starts a vicious cycle of itching."
+    },
+    {
+      "word": "inflammation",
+      "lemma": "inflammation",
+      "level": "B2",
+      "hebrew": "דלקת",
+      "explanation_hebrew": "נפיחות ואדמומיות בעקבות גירוי או פציעה",
+      "pronunciation_hebrew": "אִינְפְלַמֵיישֶן",
+      "example": "Scratching increases inflammation of the skin."
+    },
+    {
+      "word": "persistent",
+      "lemma": "persistent",
+      "level": "B2",
+      "hebrew": "מתמשך",
+      "explanation_hebrew": "שנמשך לאורך זמן ולא חולף",
+      "pronunciation_hebrew": "פֶּרְסִיסְטֶנְט",
+      "example": "Persistent itching may need a doctor's advice."
     }
   ],
   "quiz": [
     {
       "id": "B-q1",
-      "word": "discount",
+      "word": "ailment",
       "type": "english_to_hebrew",
-      "question": "What does “discount” mean?",
+      "question": "What does “ailment” mean?",
       "options": [
-        "סירב / דחה",
-        "קמעונאי",
-        "הנחה / זול",
-        "מתחרים"
+        "לחות באוויר",
+        "לעמוד בפני",
+        "מיחוש",
+        "מוערך בחסר"
       ],
-      "correct_answer": "הנחה / זול",
-      "explanation_hebrew": "“discount” פירושו הנחה / זול."
+      "correct_answer": "מיחוש",
+      "explanation_hebrew": "“ailment” פירושו מיחוש."
     },
     {
       "id": "B-q2",
-      "word": "retailer",
+      "word": "underrated",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “קמעונאי”?",
+      "question": "איזו מילה באנגלית פירושה “מוערך בחסר”?",
       "options": [
-        "sector",
-        "rivals",
-        "declined",
-        "retailer"
+        "underrated",
+        "barrier",
+        "challenging",
+        "flaky"
       ],
-      "correct_answer": "retailer",
-      "explanation_hebrew": "המילה “retailer” פירושה קמעונאי."
+      "correct_answer": "underrated",
+      "explanation_hebrew": "המילה “underrated” פירושה מוערך בחסר."
     },
     {
       "id": "B-q3",
-      "word": "declined",
+      "word": "symptom",
       "type": "english_to_hebrew",
-      "question": "What does “declined” mean?",
+      "question": "What does “symptom” mean?",
       "options": [
-        "סירב / דחה",
-        "קרס",
-        "מתחרים",
-        "מגזר / ענף"
+        "מצבים רפואיים",
+        "מופרז",
+        "תסמין",
+        "בושם"
       ],
-      "correct_answer": "סירב / דחה",
-      "explanation_hebrew": "“declined” פירושו סירב / דחה."
+      "correct_answer": "תסמין",
+      "explanation_hebrew": "“symptom” פירושו תסמין."
     },
     {
       "id": "B-q4",
-      "word": "rivals",
+      "word": "conditions",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “מתחרים”?",
+      "question": "איזו מילה באנגלית פירושה “מצבים רפואיים”?",
       "options": [
-        "administration",
-        "sector",
-        "collapsed",
-        "rivals"
+        "underrated",
+        "fragrance",
+        "moisture",
+        "conditions"
       ],
-      "correct_answer": "rivals",
-      "explanation_hebrew": "המילה “rivals” פירושה מתחרים."
+      "correct_answer": "conditions",
+      "explanation_hebrew": "המילה “conditions” פירושה מצבים רפואיים."
     },
     {
       "id": "B-q5",
-      "word": "sector",
+      "word": "dryness",
       "type": "english_to_hebrew",
-      "question": "What does “sector” mean?",
+      "question": "What does “dryness” mean?",
       "options": [
-        "קרס",
-        "כינוס נכסים",
-        "מגזר / ענף",
-        "משא ומתן"
+        "יובש",
+        "לעמוד בפני",
+        "מאתגר",
+        "גירוי"
       ],
-      "correct_answer": "מגזר / ענף",
-      "explanation_hebrew": "“sector” פירושו מגזר / ענף."
+      "correct_answer": "יובש",
+      "explanation_hebrew": "“dryness” פירושו יובש."
     },
     {
       "id": "B-q6",
-      "word": "collapsed",
+      "word": "significant",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “קרס”?",
+      "question": "איזו מילה באנגלית פירושה “משמעותי”?",
       "options": [
-        "insider",
-        "negotiations",
-        "administration",
-        "collapsed"
+        "excessive",
+        "significant",
+        "moisture",
+        "flaky"
       ],
-      "correct_answer": "collapsed",
-      "explanation_hebrew": "המילה “collapsed” פירושה קרס."
+      "correct_answer": "significant",
+      "explanation_hebrew": "המילה “significant” פירושה משמעותי."
     },
     {
       "id": "B-q7",
-      "word": "administration",
+      "word": "moisture",
       "type": "english_to_hebrew",
-      "question": "What does “administration” mean?",
+      "question": "What does “moisture” mean?",
       "options": [
-        "התייעצות",
-        "משא ומתן",
-        "כינוס נכסים",
-        "מקור פנימי"
+        "מחסום",
+        "מופרז",
+        "אכזרי",
+        "לחות"
       ],
-      "correct_answer": "כינוס נכסים",
-      "explanation_hebrew": "“administration” פירושו כינוס נכסים."
+      "correct_answer": "לחות",
+      "explanation_hebrew": "“moisture” פירושו לחות."
     },
     {
       "id": "B-q8",
-      "word": "negotiations",
+      "word": "humidity",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “משא ומתן”?",
+      "question": "איזו מילה באנגלית פירושה “לחות באוויר”?",
       "options": [
-        "consultation",
-        "negotiations",
-        "insider",
-        "shareholder"
+        "symptom",
+        "moisture",
+        "humidity",
+        "irritation"
       ],
-      "correct_answer": "negotiations",
-      "explanation_hebrew": "המילה “negotiations” פירושה משא ומתן."
+      "correct_answer": "humidity",
+      "explanation_hebrew": "המילה “humidity” פירושה לחות באוויר."
     },
     {
       "id": "B-q9",
-      "word": "insider",
+      "word": "flaky",
       "type": "english_to_hebrew",
-      "question": "What does “insider” mean?",
+      "question": "What does “flaky” mean?",
       "options": [
-        "מקור פנימי",
-        "התייעצות",
-        "בעל מניות",
-        "לחצים"
+        "מיחוש",
+        "מופרז",
+        "בושם",
+        "מתקלף"
       ],
-      "correct_answer": "מקור פנימי",
-      "explanation_hebrew": "“insider” פירושו מקור פנימי."
+      "correct_answer": "מתקלף",
+      "explanation_hebrew": "“flaky” פירושו מתקלף."
     },
     {
       "id": "B-q10",
-      "word": "consultation",
+      "word": "irritation",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “התייעצות”?",
+      "question": "איזו מילה באנגלית פירושה “גירוי”?",
       "options": [
-        "shareholder",
-        "pressures",
-        "funding",
-        "consultation"
+        "barrier",
+        "coarse",
+        "irritation",
+        "significant"
       ],
-      "correct_answer": "consultation",
-      "explanation_hebrew": "המילה “consultation” פירושה התייעצות."
+      "correct_answer": "irritation",
+      "explanation_hebrew": "המילה “irritation” פירושה גירוי."
     },
     {
       "id": "B-q11",
-      "word": "shareholder",
+      "word": "combination",
       "type": "english_to_hebrew",
-      "question": "What does “shareholder” mean?",
+      "question": "What does “combination” mean?",
       "options": [
-        "מימון",
-        "בעל מניות",
-        "לחצים",
-        "פעילות שוטפת"
+        "שילוב",
+        "לחות",
+        "לחות באוויר",
+        "משמעותי"
       ],
-      "correct_answer": "בעל מניות",
-      "explanation_hebrew": "“shareholder” פירושו בעל מניות."
+      "correct_answer": "שילוב",
+      "explanation_hebrew": "“combination” פירושו שילוב."
     },
     {
       "id": "B-q12",
-      "word": "pressures",
+      "word": "challenging",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “לחצים”?",
+      "question": "איזו מילה באנגלית פירושה “מאתגר”?",
       "options": [
-        "administrators",
-        "operations",
-        "pressures",
-        "funding"
+        "persistent",
+        "temporary",
+        "challenging",
+        "coarse"
       ],
-      "correct_answer": "pressures",
-      "explanation_hebrew": "המילה “pressures” פירושה לחצים."
+      "correct_answer": "challenging",
+      "explanation_hebrew": "המילה “challenging” פירושה מאתגר."
     },
     {
       "id": "B-q13",
-      "word": "funding",
+      "word": "ingredients",
       "type": "english_to_hebrew",
-      "question": "What does “funding” mean?",
+      "question": "What does “ingredients” mean?",
       "options": [
-        "מנהלי כינוס",
-        "הבראה / ארגון מחדש",
-        "מימון",
-        "פעילות שוטפת"
+        "מרכיבים",
+        "שילוב",
+        "נושם (בד)",
+        "יובש"
       ],
-      "correct_answer": "מימון",
-      "explanation_hebrew": "“funding” פירושו מימון."
+      "correct_answer": "מרכיבים",
+      "explanation_hebrew": "“ingredients” פירושו מרכיבים."
     },
     {
       "id": "B-q14",
-      "word": "operations",
+      "word": "attract",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “פעילות שוטפת”?",
+      "question": "איזו מילה באנגלית פירושה “למשוך”?",
       "options": [
-        "insolvency",
-        "administrators",
-        "restructuring",
-        "operations"
+        "attract",
+        "dryness",
+        "excessive",
+        "inflammation"
       ],
-      "correct_answer": "operations",
-      "explanation_hebrew": "המילה “operations” פירושה פעילות שוטפת."
+      "correct_answer": "attract",
+      "explanation_hebrew": "המילה “attract” פירושה למשוך."
     },
     {
       "id": "B-q15",
-      "word": "administrators",
+      "word": "barrier",
       "type": "english_to_hebrew",
-      "question": "What does “administrators” mean?",
+      "question": "What does “barrier” mean?",
       "options": [
-        "מנהלי כינוס",
-        "הון",
-        "הבראה / ארגון מחדש",
-        "חדלות פירעון"
+        "מחסום",
+        "מוערך בחסר",
+        "חיכוך",
+        "מתמשך"
       ],
-      "correct_answer": "מנהלי כינוס",
-      "explanation_hebrew": "“administrators” פירושו מנהלי כינוס."
+      "correct_answer": "מחסום",
+      "explanation_hebrew": "“barrier” פירושו מחסום."
     },
     {
       "id": "B-q16",
-      "word": "restructuring",
+      "word": "fragrance",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “הבראה / ארגון מחדש”?",
+      "question": "איזו מילה באנגלית פירושה “בושם”?",
       "options": [
-        "insolvency",
-        "appetite",
-        "capital",
-        "restructuring"
+        "humidity",
+        "coarse",
+        "fragrance",
+        "ingredients"
       ],
-      "correct_answer": "restructuring",
-      "explanation_hebrew": "המילה “restructuring” פירושה הבראה / ארגון מחדש."
+      "correct_answer": "fragrance",
+      "explanation_hebrew": "המילה “fragrance” פירושה בושם."
     },
     {
       "id": "B-q17",
-      "word": "insolvency",
+      "word": "excessive",
       "type": "english_to_hebrew",
-      "question": "What does “insolvency” mean?",
+      "question": "What does “excessive” mean?",
       "options": [
-        "תיאבון / נכונות",
-        "מפנה / התאוששות",
-        "הון",
-        "חדלות פירעון"
+        "מחסום",
+        "למשוך",
+        "מופרז",
+        "דלקת"
       ],
-      "correct_answer": "חדלות פירעון",
-      "explanation_hebrew": "“insolvency” פירושו חדלות פירעון."
+      "correct_answer": "מופרז",
+      "explanation_hebrew": "“excessive” פירושו מופרז."
     },
     {
       "id": "B-q18",
-      "word": "capital",
+      "word": "coarse",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “הון”?",
+      "question": "איזו מילה באנגלית פירושה “גס במרקם”?",
       "options": [
-        "appetite",
-        "turnaround",
-        "capital",
-        "certainty"
+        "excessive",
+        "coarse",
+        "temporary",
+        "inflammation"
       ],
-      "correct_answer": "capital",
-      "explanation_hebrew": "המילה “capital” פירושה הון."
+      "correct_answer": "coarse",
+      "explanation_hebrew": "המילה “coarse” פירושה גס במרקם."
     },
     {
       "id": "B-q19",
-      "word": "appetite",
+      "word": "friction",
       "type": "english_to_hebrew",
-      "question": "What does “appetite” mean?",
+      "question": "What does “friction” mean?",
       "options": [
-        "ודאות",
-        "תחרות",
-        "תיאבון / נכונות",
-        "מפנה / התאוששות"
+        "לחות",
+        "אכזרי",
+        "מוערך בחסר",
+        "חיכוך"
       ],
-      "correct_answer": "תיאבון / נכונות",
-      "explanation_hebrew": "“appetite” פירושו תיאבון / נכונות."
+      "correct_answer": "חיכוך",
+      "explanation_hebrew": "“friction” פירושו חיכוך."
     },
     {
       "id": "B-q20",
-      "word": "turnaround",
+      "word": "breathable",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “מפנה / התאוששות”?",
+      "question": "איזו מילה באנגלית פירושה “נושם (בד)”?",
       "options": [
-        "competition",
-        "acquired",
-        "certainty",
-        "turnaround"
+        "breathable",
+        "inflammation",
+        "combination",
+        "dryness"
       ],
-      "correct_answer": "turnaround",
-      "explanation_hebrew": "המילה “turnaround” פירושה מפנה / התאוששות."
+      "correct_answer": "breathable",
+      "explanation_hebrew": "המילה “breathable” פירושה נושם (בד)."
     },
     {
       "id": "B-q21",
-      "word": "certainty",
+      "word": "resist",
       "type": "english_to_hebrew",
-      "question": "What does “certainty” mean?",
+      "question": "What does “resist” mean?",
       "options": [
-        "שולי רווח",
-        "תחרות",
-        "רכש",
-        "ודאות"
+        "לחות באוויר",
+        "מחסום",
+        "מצבים רפואיים",
+        "לעמוד בפני"
       ],
-      "correct_answer": "ודאות",
-      "explanation_hebrew": "“certainty” פירושו ודאות."
+      "correct_answer": "לעמוד בפני",
+      "explanation_hebrew": "“resist” פירושו לעמוד בפני."
     },
     {
       "id": "B-q22",
-      "word": "competition",
+      "word": "temporary",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “תחרות”?",
+      "question": "איזו מילה באנגלית פירושה “זמני”?",
       "options": [
-        "competition",
-        "acquired",
-        "absorb",
-        "margins"
+        "friction",
+        "temporary",
+        "dryness",
+        "vicious"
       ],
-      "correct_answer": "competition",
-      "explanation_hebrew": "המילה “competition” פירושה תחרות."
+      "correct_answer": "temporary",
+      "explanation_hebrew": "המילה “temporary” פירושה זמני."
     },
     {
       "id": "B-q23",
-      "word": "acquired",
+      "word": "vicious",
       "type": "english_to_hebrew",
-      "question": "What does “acquired” mean?",
+      "question": "What does “vicious” mean?",
       "options": [
-        "שולי רווח",
-        "הנחה / זול",
-        "רכש",
-        "לספוג"
+        "לחות",
+        "משמעותי",
+        "אכזרי",
+        "גירוי"
       ],
-      "correct_answer": "רכש",
-      "explanation_hebrew": "“acquired” פירושו רכש."
+      "correct_answer": "אכזרי",
+      "explanation_hebrew": "“vicious” פירושו אכזרי."
     },
     {
       "id": "B-q24",
-      "word": "margins",
+      "word": "inflammation",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “שולי רווח”?",
+      "question": "איזו מילה באנגלית פירושה “דלקת”?",
       "options": [
-        "absorb",
-        "margins",
-        "retailer",
-        "discount"
+        "inflammation",
+        "friction",
+        "ingredients",
+        "resist"
       ],
-      "correct_answer": "margins",
-      "explanation_hebrew": "המילה “margins” פירושה שולי רווח."
+      "correct_answer": "inflammation",
+      "explanation_hebrew": "המילה “inflammation” פירושה דלקת."
     },
     {
       "id": "B-q25",
-      "word": "absorb",
+      "word": "persistent",
       "type": "english_to_hebrew",
-      "question": "What does “absorb” mean?",
+      "question": "What does “persistent” mean?",
       "options": [
-        "לספוג",
-        "קמעונאי",
-        "סירב / דחה",
-        "הנחה / זול"
+        "מתמשך",
+        "מחסום",
+        "זמני",
+        "גירוי"
       ],
-      "correct_answer": "לספוג",
-      "explanation_hebrew": "“absorb” פירושו לספוג."
+      "correct_answer": "מתמשך",
+      "explanation_hebrew": "“persistent” פירושו מתמשך."
     }
   ]
 }

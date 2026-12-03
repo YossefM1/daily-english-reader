@@ -1,0 +1,600 @@
+{
+  "date": "2026-12-03",
+  "id": "A",
+  "level": "A",
+  "level_label": "A — Easier English",
+  "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+  "source": "BBC",
+  "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo",
+  "published_at": "2026-12-03T00:01:15+00:00",
+  "age_hours_at_selection": 2.21,
+  "word_count": 387,
+  "generated_at": "2026-12-03T02:14:04.440413+00:00",
+  "difficulty_reason": "Short, direct report with simple sentences and a single clear topic; mostly B1/B2 vocabulary and very little background knowledge needed.",
+  "settings": {
+    "source_mode": "BBC-only",
+    "freshness_limit_hours": 12.0,
+    "history_exclusion": true,
+    "vocabulary_count": 25,
+    "quiz_enabled": true
+  },
+  "words": [
+    {
+      "word": "analysis",
+      "lemma": "analysis",
+      "level": "B2",
+      "hebrew": "ניתוח",
+      "explanation_hebrew": "בדיקה מעמיקה של נתונים או מידע",
+      "pronunciation_hebrew": "אֲנָלִיסִיס",
+      "example": "The report is based on a careful analysis of the data."
+    },
+    {
+      "word": "average",
+      "lemma": "average",
+      "level": "B1",
+      "hebrew": "ממוצע",
+      "explanation_hebrew": "הערך האמצעי שמתקבל מחלוקת סכום במספר הפריטים",
+      "pronunciation_hebrew": "אֶבְרִג'",
+      "example": "The average price went down last month."
+    },
+    {
+      "word": "dropped",
+      "lemma": "drop",
+      "level": "B1",
+      "hebrew": "ירד",
+      "explanation_hebrew": "הפך לנמוך יותר",
+      "pronunciation_hebrew": "דְּרוֹפְּט",
+      "example": "The temperature dropped overnight."
+    },
+    {
+      "word": "decrease",
+      "lemma": "decrease",
+      "level": "B2",
+      "hebrew": "ירידה",
+      "explanation_hebrew": "הקטנה בכמות או ברמה",
+      "pronunciation_hebrew": "דִּיקְרִיס",
+      "example": "There was a sharp decrease in sales."
+    },
+    {
+      "word": "figures",
+      "lemma": "figure",
+      "level": "B1",
+      "hebrew": "נתונים",
+      "explanation_hebrew": "מספרים המייצגים מידע",
+      "pronunciation_hebrew": "פִיגֶ'רְז",
+      "example": "The latest figures show a clear trend."
+    },
+    {
+      "word": "adjusted",
+      "lemma": "adjust",
+      "level": "B2",
+      "hebrew": "מותאם",
+      "explanation_hebrew": "שונה מעט כדי להתאים למצב",
+      "pronunciation_hebrew": "אַגַ'סְטֶד",
+      "example": "The results were adjusted for inflation."
+    },
+    {
+      "word": "inflation",
+      "lemma": "inflation",
+      "level": "B2",
+      "hebrew": "אינפלציה",
+      "explanation_hebrew": "עלייה כללית במחירים לאורך זמן",
+      "pronunciation_hebrew": "אִינְפְלֵיישֶן",
+      "example": "High inflation makes everyday goods more expensive."
+    },
+    {
+      "word": "reduction",
+      "lemma": "reduction",
+      "level": "B2",
+      "hebrew": "הפחתה",
+      "explanation_hebrew": "הקטנה של כמות, מחיר או גודל",
+      "pronunciation_hebrew": "רִידַקְשֶן",
+      "example": "Customers welcomed the price reduction."
+    },
+    {
+      "word": "remain",
+      "lemma": "remain",
+      "level": "B1",
+      "hebrew": "להישאר",
+      "explanation_hebrew": "להמשיך להיות במצב מסוים",
+      "pronunciation_hebrew": "רִימֵיין",
+      "example": "Prices remain high despite the fall."
+    },
+    {
+      "word": "expensive",
+      "lemma": "expensive",
+      "level": "B1",
+      "hebrew": "יקר",
+      "explanation_hebrew": "עולה הרבה כסף",
+      "pronunciation_hebrew": "אִיקְסְפֶּנְסִיב",
+      "example": "Flights are more expensive in summer."
+    },
+    {
+      "word": "conflict",
+      "lemma": "conflict",
+      "level": "B2",
+      "hebrew": "סכסוך",
+      "explanation_hebrew": "מאבק או מריבה חריפה בין צדדים",
+      "pronunciation_hebrew": "קוֹנְפְלִיקְט",
+      "example": "The conflict affected the whole region."
+    },
+    {
+      "word": "spiralling",
+      "lemma": "spiral",
+      "level": "C1",
+      "hebrew": "מאמיר בחדות",
+      "explanation_hebrew": "עולה או גדל במהירות ובאופן לא מבוקר",
+      "pronunciation_hebrew": "סְפַּיירַלִינְג",
+      "example": "Spiralling costs forced the company to close."
+    },
+    {
+      "word": "soaring",
+      "lemma": "soar",
+      "level": "C1",
+      "hebrew": "מזנק",
+      "explanation_hebrew": "עולה במהירות לגובה רב",
+      "pronunciation_hebrew": "סוֹרִינְג",
+      "example": "Soaring oil prices worried drivers."
+    },
+    {
+      "word": "hostilities",
+      "lemma": "hostility",
+      "level": "C1",
+      "hebrew": "פעולות איבה",
+      "explanation_hebrew": "לחימה או מעשי מלחמה בין צדדים",
+      "pronunciation_hebrew": "הוֹסְטִילִיטִיז",
+      "example": "The hostilities continued for months."
+    },
+    {
+      "word": "motorists",
+      "lemma": "motorist",
+      "level": "B2",
+      "hebrew": "נהגים",
+      "explanation_hebrew": "אנשים הנוהגים במכונית",
+      "pronunciation_hebrew": "מוֹטוֹרִיסְטְס",
+      "example": "Motorists were warned about the icy roads."
+    },
+    {
+      "word": "fluctuating",
+      "lemma": "fluctuate",
+      "level": "C1",
+      "hebrew": "מתנודד",
+      "explanation_hebrew": "משתנה שוב ושוב כלפי מעלה ומטה",
+      "pronunciation_hebrew": "פְלַקְצ'וּאֵיטִינְג",
+      "example": "Fluctuating prices make planning difficult."
+    },
+    {
+      "word": "pandemic",
+      "lemma": "pandemic",
+      "level": "B2",
+      "hebrew": "מגפה עולמית",
+      "explanation_hebrew": "מחלה המתפשטת על פני מדינות רבות",
+      "pronunciation_hebrew": "פַּנְדֶמִיק",
+      "example": "The pandemic changed how people work."
+    },
+    {
+      "word": "hovering",
+      "lemma": "hover",
+      "level": "B2",
+      "hebrew": "נע סביב",
+      "explanation_hebrew": "נשאר קרוב לרמה מסוימת",
+      "pronunciation_hebrew": "הוֹבֶרִינְג",
+      "example": "The price was hovering around one pound."
+    },
+    {
+      "word": "spikes",
+      "lemma": "spike",
+      "level": "B2",
+      "hebrew": "זינוקים חדים",
+      "explanation_hebrew": "עליות פתאומיות וחדות",
+      "pronunciation_hebrew": "סְפַּייקְס",
+      "example": "There were two big spikes in demand."
+    },
+    {
+      "word": "retailers",
+      "lemma": "retailer",
+      "level": "B2",
+      "hebrew": "קמעונאים",
+      "explanation_hebrew": "עסקים שמוכרים מוצרים ישירות ללקוחות",
+      "pronunciation_hebrew": "רִיטֵיילֶרְז",
+      "example": "Retailers cut their prices before the holidays."
+    },
+    {
+      "word": "estimate",
+      "lemma": "estimate",
+      "level": "B2",
+      "hebrew": "להעריך",
+      "explanation_hebrew": "לחשב בקירוב מספר או ערך",
+      "pronunciation_hebrew": "אֶסְטִימֵייט",
+      "example": "Experts estimate costs will keep falling."
+    },
+    {
+      "word": "regional",
+      "lemma": "regional",
+      "level": "B2",
+      "hebrew": "אזורי",
+      "explanation_hebrew": "הקשור לאזור מסוים",
+      "pronunciation_hebrew": "רִיגְ'יוֹנַל",
+      "example": "There are regional differences in fuel prices."
+    },
+    {
+      "word": "forecourt",
+      "lemma": "forecourt",
+      "level": "C1",
+      "hebrew": "רחבת תדלוק",
+      "explanation_hebrew": "השטח הפתוח שלפני תחנת דלק או חנות",
+      "pronunciation_hebrew": "פוֹרְקוֹרְט",
+      "example": "He filled up at the cheapest forecourt in town."
+    },
+    {
+      "word": "savings",
+      "lemma": "saving",
+      "level": "B1",
+      "hebrew": "חיסכון",
+      "explanation_hebrew": "הכסף שנחסך או ההפרש שנחסך",
+      "pronunciation_hebrew": "סֵייבִינְגְז",
+      "example": "The deal offers real savings for families."
+    },
+    {
+      "word": "ongoing",
+      "lemma": "ongoing",
+      "level": "B2",
+      "hebrew": "מתמשך",
+      "explanation_hebrew": "שעדיין נמשך ולא הסתיים",
+      "pronunciation_hebrew": "אוֹנְגוֹאִינְג",
+      "example": "The ongoing crisis affected global trade."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "A-q1",
+      "word": "analysis",
+      "type": "english_to_hebrew",
+      "question": "What does “analysis” mean?",
+      "options": [
+        "ניתוח",
+        "נהגים",
+        "להישאר",
+        "מותאם"
+      ],
+      "correct_answer": "ניתוח",
+      "explanation_hebrew": "“analysis” פירושו ניתוח."
+    },
+    {
+      "id": "A-q2",
+      "word": "average",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “ממוצע”?",
+      "options": [
+        "analysis",
+        "average",
+        "ongoing",
+        "regional"
+      ],
+      "correct_answer": "average",
+      "explanation_hebrew": "המילה “average” פירושה ממוצע."
+    },
+    {
+      "id": "A-q3",
+      "word": "dropped",
+      "type": "english_to_hebrew",
+      "question": "What does “dropped” mean?",
+      "options": [
+        "רחבת תדלוק",
+        "ירד",
+        "ממוצע",
+        "חיסכון"
+      ],
+      "correct_answer": "ירד",
+      "explanation_hebrew": "“dropped” פירושו ירד."
+    },
+    {
+      "id": "A-q4",
+      "word": "decrease",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “ירידה”?",
+      "options": [
+        "remain",
+        "conflict",
+        "decrease",
+        "figures"
+      ],
+      "correct_answer": "decrease",
+      "explanation_hebrew": "המילה “decrease” פירושה ירידה."
+    },
+    {
+      "id": "A-q5",
+      "word": "figures",
+      "type": "english_to_hebrew",
+      "question": "What does “figures” mean?",
+      "options": [
+        "אזורי",
+        "נע סביב",
+        "נהגים",
+        "נתונים"
+      ],
+      "correct_answer": "נתונים",
+      "explanation_hebrew": "“figures” פירושו נתונים."
+    },
+    {
+      "id": "A-q6",
+      "word": "adjusted",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מותאם”?",
+      "options": [
+        "retailers",
+        "motorists",
+        "conflict",
+        "adjusted"
+      ],
+      "correct_answer": "adjusted",
+      "explanation_hebrew": "המילה “adjusted” פירושה מותאם."
+    },
+    {
+      "id": "A-q7",
+      "word": "inflation",
+      "type": "english_to_hebrew",
+      "question": "What does “inflation” mean?",
+      "options": [
+        "נתונים",
+        "אינפלציה",
+        "מותאם",
+        "רחבת תדלוק"
+      ],
+      "correct_answer": "אינפלציה",
+      "explanation_hebrew": "“inflation” פירושו אינפלציה."
+    },
+    {
+      "id": "A-q8",
+      "word": "reduction",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “הפחתה”?",
+      "options": [
+        "savings",
+        "expensive",
+        "reduction",
+        "spikes"
+      ],
+      "correct_answer": "reduction",
+      "explanation_hebrew": "המילה “reduction” פירושה הפחתה."
+    },
+    {
+      "id": "A-q9",
+      "word": "remain",
+      "type": "english_to_hebrew",
+      "question": "What does “remain” mean?",
+      "options": [
+        "ירידה",
+        "מתמשך",
+        "להישאר",
+        "נהגים"
+      ],
+      "correct_answer": "להישאר",
+      "explanation_hebrew": "“remain” פירושו להישאר."
+    },
+    {
+      "id": "A-q10",
+      "word": "expensive",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “יקר”?",
+      "options": [
+        "hostilities",
+        "expensive",
+        "conflict",
+        "figures"
+      ],
+      "correct_answer": "expensive",
+      "explanation_hebrew": "המילה “expensive” פירושה יקר."
+    },
+    {
+      "id": "A-q11",
+      "word": "conflict",
+      "type": "english_to_hebrew",
+      "question": "What does “conflict” mean?",
+      "options": [
+        "ממוצע",
+        "סכסוך",
+        "נהגים",
+        "מתמשך"
+      ],
+      "correct_answer": "סכסוך",
+      "explanation_hebrew": "“conflict” פירושו סכסוך."
+    },
+    {
+      "id": "A-q12",
+      "word": "spiralling",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מאמיר בחדות”?",
+      "options": [
+        "spiralling",
+        "hovering",
+        "regional",
+        "estimate"
+      ],
+      "correct_answer": "spiralling",
+      "explanation_hebrew": "המילה “spiralling” פירושה מאמיר בחדות."
+    },
+    {
+      "id": "A-q13",
+      "word": "soaring",
+      "type": "english_to_hebrew",
+      "question": "What does “soaring” mean?",
+      "options": [
+        "מזנק",
+        "להישאר",
+        "ממוצע",
+        "מתנודד"
+      ],
+      "correct_answer": "מזנק",
+      "explanation_hebrew": "“soaring” פירושו מזנק."
+    },
+    {
+      "id": "A-q14",
+      "word": "hostilities",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “פעולות איבה”?",
+      "options": [
+        "hostilities",
+        "fluctuating",
+        "retailers",
+        "spikes"
+      ],
+      "correct_answer": "hostilities",
+      "explanation_hebrew": "המילה “hostilities” פירושה פעולות איבה."
+    },
+    {
+      "id": "A-q15",
+      "word": "motorists",
+      "type": "english_to_hebrew",
+      "question": "What does “motorists” mean?",
+      "options": [
+        "הפחתה",
+        "להעריך",
+        "נהגים",
+        "נתונים"
+      ],
+      "correct_answer": "נהגים",
+      "explanation_hebrew": "“motorists” פירושו נהגים."
+    },
+    {
+      "id": "A-q16",
+      "word": "fluctuating",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מתנודד”?",
+      "options": [
+        "reduction",
+        "expensive",
+        "soaring",
+        "fluctuating"
+      ],
+      "correct_answer": "fluctuating",
+      "explanation_hebrew": "המילה “fluctuating” פירושה מתנודד."
+    },
+    {
+      "id": "A-q17",
+      "word": "pandemic",
+      "type": "english_to_hebrew",
+      "question": "What does “pandemic” mean?",
+      "options": [
+        "להישאר",
+        "הפחתה",
+        "מגפה עולמית",
+        "זינוקים חדים"
+      ],
+      "correct_answer": "מגפה עולמית",
+      "explanation_hebrew": "“pandemic” פירושו מגפה עולמית."
+    },
+    {
+      "id": "A-q18",
+      "word": "hovering",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “נע סביב”?",
+      "options": [
+        "pandemic",
+        "expensive",
+        "hovering",
+        "reduction"
+      ],
+      "correct_answer": "hovering",
+      "explanation_hebrew": "המילה “hovering” פירושה נע סביב."
+    },
+    {
+      "id": "A-q19",
+      "word": "spikes",
+      "type": "english_to_hebrew",
+      "question": "What does “spikes” mean?",
+      "options": [
+        "להישאר",
+        "מאמיר בחדות",
+        "קמעונאים",
+        "זינוקים חדים"
+      ],
+      "correct_answer": "זינוקים חדים",
+      "explanation_hebrew": "“spikes” פירושו זינוקים חדים."
+    },
+    {
+      "id": "A-q20",
+      "word": "retailers",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “קמעונאים”?",
+      "options": [
+        "retailers",
+        "reduction",
+        "pandemic",
+        "expensive"
+      ],
+      "correct_answer": "retailers",
+      "explanation_hebrew": "המילה “retailers” פירושה קמעונאים."
+    },
+    {
+      "id": "A-q21",
+      "word": "estimate",
+      "type": "english_to_hebrew",
+      "question": "What does “estimate” mean?",
+      "options": [
+        "קמעונאים",
+        "מגפה עולמית",
+        "להעריך",
+        "יקר"
+      ],
+      "correct_answer": "להעריך",
+      "explanation_hebrew": "“estimate” פירושו להעריך."
+    },
+    {
+      "id": "A-q22",
+      "word": "regional",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “אזורי”?",
+      "options": [
+        "figures",
+        "ongoing",
+        "regional",
+        "average"
+      ],
+      "correct_answer": "regional",
+      "explanation_hebrew": "המילה “regional” פירושה אזורי."
+    },
+    {
+      "id": "A-q23",
+      "word": "forecourt",
+      "type": "english_to_hebrew",
+      "question": "What does “forecourt” mean?",
+      "options": [
+        "מזנק",
+        "יקר",
+        "מגפה עולמית",
+        "רחבת תדלוק"
+      ],
+      "correct_answer": "רחבת תדלוק",
+      "explanation_hebrew": "“forecourt” פירושו רחבת תדלוק."
+    },
+    {
+      "id": "A-q24",
+      "word": "savings",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “חיסכון”?",
+      "options": [
+        "hostilities",
+        "forecourt",
+        "remain",
+        "savings"
+      ],
+      "correct_answer": "savings",
+      "explanation_hebrew": "המילה “savings” פירושה חיסכון."
+    },
+    {
+      "id": "A-q25",
+      "word": "ongoing",
+      "type": "english_to_hebrew",
+      "question": "What does “ongoing” mean?",
+      "options": [
+        "נתונים",
+        "מתמשך",
+        "ניתוח",
+        "חיסכון"
+      ],
+      "correct_answer": "מתמשך",
+      "explanation_hebrew": "“ongoing” פירושו מתמשך."
+    }
+  ]
+}
