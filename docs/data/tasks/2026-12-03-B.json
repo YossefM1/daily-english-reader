@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-03",
+  "article_id": "B",
+  "article_title": "Got the winter itch? Here's why - and how to treat it",
+  "article_url": "https://www.bbc.co.uk/news/articles/cv5y12pelzkro",
+  "article_level": "B",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level B; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "B-1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the article mainly designed to do?",
+      "difficulty": "B",
+      "options": [
+        "Explain why winter conditions irritate skin, suggest practical treatments, and identify when medical advice is needed",
+        "Recommend that everyone take steroid creams throughout winter",
+        "Show that winter itch affects only people with eczema",
+        "Argue that hot showers are the best treatment for dry skin"
+      ],
+      "correct_answer": "Explain why winter conditions irritate skin, suggest practical treatments, and identify when medical advice is needed",
+      "explanation_hebrew": "הכתבה משלבת הסבר לסיבות לגרד חורפי, דרכי טיפול ביתיות וסימנים שמצריכים פנייה לרופא."
+    },
+    {
+      "id": "B-2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Which combination contributes to moisture loss from the skin in winter?",
+      "difficulty": "B",
+      "options": [
+        "Warm rain, high humidity and short showers",
+        "Cold dry air, wind, central heating and changes in daily habits",
+        "Cotton clothing, moisturiser and cool bedrooms",
+        "Mineral oil, ceramides and lukewarm water"
+      ],
+      "correct_answer": "Cold dry air, wind, central heating and changes in daily habits",
+      "explanation_hebrew": "אוויר קר ודל בלחות, רוח, חימום מרכזי ושינויים בהרגלים יחד מגבירים אובדן לחות מהעור."
+    },
+    {
+      "id": "B-3",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What do humectant ingredients such as glycerine, hyaluronic acid and urea do?",
+      "difficulty": "B",
+      "options": [
+        "Remove the skin's natural oils",
+        "Make wool fibres softer",
+        "Attract and hold water within the skin",
+        "Release histamine to stop itching"
+      ],
+      "correct_answer": "Attract and hold water within the skin",
+      "explanation_hebrew": "המרכיבים האלה מושכים מים ושומרים אותם בתוך העור, ולכן מסייעים נגד יובש."
+    },
+    {
+      "id": "B-4",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What does the article mean by a scratching “vicious cycle”?",
+      "difficulty": "B",
+      "options": [
+        "Scratching permanently cures the itch",
+        "Scratching cools the skin without side effects",
+        "Scratching removes allergens from clothing",
+        "Scratching briefly relieves discomfort but increases inflammation and creates more itching"
+      ],
+      "correct_answer": "Scratching briefly relieves discomfort but increases inflammation and creates more itching",
+      "explanation_hebrew": "ההקלה זמנית, אך הגירוד מגביר דלקת ושחרור חומרים שמעוררים עוד גרד."
+    },
+    {
+      "id": "B-5",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What shower routine does Dr Flohr recommend?",
+      "difficulty": "B",
+      "options": [
+        "Very hot water for at least 20 minutes",
+        "Lukewarm showers lasting about 5–10 minutes, followed by gentle drying and moisturiser",
+        "Cold showers with fragranced soap and vigorous rubbing",
+        "A long bath followed by exfoliation"
+      ],
+      "correct_answer": "Lukewarm showers lasting about 5–10 minutes, followed by gentle drying and moisturiser",
+      "explanation_hebrew": "ההמלצה היא מקלחת פושרת וקצרה, טפיחה עדינה לייבוש ומריחת קרם מיד לאחר מכן."
+    },
+    {
+      "id": "B-6",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why can a cotton or silk layer under a wool jumper reduce irritation?",
+      "difficulty": "B",
+      "options": [
+        "It increases friction against the skin",
+        "It traps more heat and sweat than synthetic fabric",
+        "It creates a softer breathable barrier between coarse wool fibres and the skin",
+        "It replaces the need for moisturiser in every case"
+      ],
+      "correct_answer": "It creates a softer breathable barrier between coarse wool fibres and the skin",
+      "explanation_hebrew": "שכבה רכה ונושמת מפרידה בין סיבי הצמר המחוספסים לעור ומפחיתה חיכוך וגירוי."
+    },
+    {
+      "id": "B-7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Name the different roles of ceramides, petrolatum and mineral oil in moisturisers.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לציין שסרמידים מסייעים לריכוך העור, ואילו פטרולאטום ושמן מינרלי יוצרים שכבת הגנה שמפחיתה אובדן מים.",
+      "expected_points": [
+        "Ceramides help soften the skin.",
+        "Petrolatum can create a protective barrier.",
+        "Mineral oil can also reduce water loss through a barrier."
+      ]
+    },
+    {
+      "id": "B-8",
+      "category": "inference",
+      "type": "short_answer",
+      "prompt": "Explain why persistent itching should not always be treated as a simple winter skin problem.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש להסביר שגרד מתמשך עשוי להיות קשור לאקזמה, אורטיקריה מקור או בעיות רפואיות כגון מחלות כבד, כליה, בלוטת התריס או חסר ברזל חמור.",
+      "expected_points": [
+        "Eczema can cause severe inflamed and itchy skin.",
+        "Raised itchy welts may indicate cold urticaria.",
+        "Persistent itch can sometimes be linked to liver, kidney or thyroid disease.",
+        "Severe iron deficiency is another possible underlying cause.",
+        "Medical advice is appropriate when these warning signs or persistent symptoms occur."
+      ]
+    },
+    {
+      "id": "B-9",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Write 4–5 sentences giving a practical evening routine for someone with ordinary winter itch.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לכלול מקלחת קצרה ופושרת, ייבוש בטפיחות, קרם מתאים, חדר קריר, הימנעות מגירוד ואפשרות לקומפרס לח.",
+      "expected_points": [
+        "Take a 5–10 minute lukewarm shower.",
+        "Use an emollient wash rather than excessive fragranced soap.",
+        "Pat the skin dry and apply moisturiser immediately.",
+        "Keep the bedroom relatively cool and reapply moisturiser before sleep.",
+        "Pat itchy areas or use a slightly wet compress instead of scratching."
+      ]
+    },
+    {
+      "id": "B-10",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise the causes, treatments and medical warning signs of winter itch in 5–6 sentences.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לכלול גורמי סביבה והרגלים, מרכיבי קרם מומלצים, שינויים במקלחת ובלבוש, הימנעות מגירוד, ומתי לפנות לרופא.",
+      "expected_points": [
+        "Cold dry air, wind and indoor heating draw moisture from the skin.",
+        "Hot showers and irritating fabrics can worsen dryness and itching.",
+        "Suitable moisturisers attract water, soften skin or form a protective barrier.",
+        "Short lukewarm showers, gentle drying and breathable clothing reduce irritation.",
+        "Scratching can worsen inflammation, so patting or a wet compress is preferable.",
+        "Severe eczema, hives or persistent unexplained itching warrant medical advice."
+      ]
+    }
+  ]
+}

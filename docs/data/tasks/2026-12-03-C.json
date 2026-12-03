@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-03",
+  "article_id": "C",
+  "article_title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+  "article_url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo",
+  "article_level": "C",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level C; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "C-1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What constitutional question is the Supreme Court considering in this case?",
+      "difficulty": "C",
+      "options": [
+        "Whether state and local bans on AR-15-style assault rifles violate the Second Amendment",
+        "Whether Congress may require every adult to own a rifle",
+        "Whether handguns may be carried into every private building",
+        "Whether the 1994 federal assault-weapons ban is still in force"
+      ],
+      "correct_answer": "Whether state and local bans on AR-15-style assault rifles violate the Second Amendment",
+      "explanation_hebrew": "בית המשפט בוחן אם איסורים מדינתיים ומקומיים על רובים בסגנון AR-15 עומדים בהגנת התיקון השני."
+    },
+    {
+      "id": "C-2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Which governments' bans are directly at issue in the case?",
+      "difficulty": "C",
+      "options": [
+        "Texas and Nevada",
+        "Connecticut and Cook County, Illinois",
+        "Hawaii and the District of Columbia",
+        "California and New York City"
+      ],
+      "correct_answer": "Connecticut and Cook County, Illinois",
+      "explanation_hebrew": "אליזבת פרלוגר ייצגה את קונטיקט ואת מחוז קוק באילינוי, שהאיסורים שלהם עומדים לדיון."
+    },
+    {
+      "id": "C-3",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "In the Heller framework discussed in the article, what is the contrast between weapons in “common use” and those that are “dangerous and unusual”?",
+      "difficulty": "C",
+      "options": [
+        "Common-use weapons may be taxed, while unusual weapons must be free",
+        "Common-use weapons are limited to police, while unusual weapons are for civilians",
+        "Common-use weapons receive stronger protection from categorical bans, while dangerous and unusual weapons may be prohibited",
+        "The two phrases were treated as exact synonyms by both sides"
+      ],
+      "correct_answer": "Common-use weapons receive stronger protection from categorical bans, while dangerous and unusual weapons may be prohibited",
+      "explanation_hebrew": "שני הצדדים הסתמכו על הלר: נשק בשימוש נפוץ עשוי להיות מוגן מאיסור כולל, ואילו נשק מסוכן וחריג עשוי להיאסר."
+    },
+    {
+      "id": "C-4",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why did Justice Barrett compare AR-15s with semi-automatic handguns?",
+      "difficulty": "C",
+      "options": [
+        "To argue that every semi-automatic weapon is a machine gun",
+        "To show that handguns are more powerful than rifles at long range",
+        "To claim that Heller never addressed handguns",
+        "To test whether the government's dangerousness arguments would also justify banning handguns that Heller protects"
+      ],
+      "correct_answer": "To test whether the government's dangerousness arguments would also justify banning handguns that Heller protects",
+      "explanation_hebrew": "בארט בחנה אם ההיגיון שמצדיק איסור AR-15 יחול גם על אקדחים חצי־אוטומטיים שכבר זכו להגנה בפסק דין הלר."
+    },
+    {
+      "id": "C-5",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What historical example did Justice Gorsuch use to challenge the dangerousness argument?",
+      "difficulty": "C",
+      "options": [
+        "The invention of the stun gun",
+        "The Colt revolver's reputation as a revolutionary and deadlier weapon",
+        "The expiration of the federal ban in 2004",
+        "The use of knives in medieval Europe"
+      ],
+      "correct_answer": "The Colt revolver's reputation as a revolutionary and deadlier weapon",
+      "explanation_hebrew": "גורסץ' ציין שגם אקדח הקולט נחשב בזמנו לחידוש יעיל וקטלני במיוחד."
+    },
+    {
+      "id": "C-6",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "What “in-between solution” did the article suggest Justice Barrett might support?",
+      "difficulty": "C",
+      "options": [
+        "A nationwide requirement to confiscate all semi-automatic weapons",
+        "No regulation of assault rifles under any circumstances",
+        "Striking down categorical bans while allowing strong restrictions and taxes",
+        "Restoring the expired 1994 ban without a court ruling"
+      ],
+      "correct_answer": "Striking down categorical bans while allowing strong restrictions and taxes",
+      "explanation_hebrew": "האפשרות האמצעית היא לקבוע שאיסור מוחלט מרחיק לכת מדי, אך לאפשר מגבלות ומסים משמעותיים."
+    },
+    {
+      "id": "C-7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Summarise the main factual arguments Connecticut and Cook County offered about the rifles' dangerousness.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לציין טווח, חדירת קירות ומיגון משטרתי, נזק של קליעים מהירים והשימוש בירי המוני.",
+      "expected_points": [
+        "The rifles can hit targets at significant range.",
+        "Their rounds can penetrate walls and police body armour.",
+        "High-velocity bullets can cause catastrophic bodily damage.",
+        "AR-15-style rifles have been used in many recent mass shootings."
+      ]
+    },
+    {
+      "id": "C-8",
+      "category": "inference",
+      "type": "short_answer",
+      "prompt": "Explain why the number of AR-15-style rifles in circulation matters differently to the two sides.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש להסביר שהעותרים רואים בעלות של עשרות מיליונים כהוכחה לשימוש נפוץ וחוקי, בעוד תומכי האיסור טוענים שפופולריות אינה מבטלת מסוכנות ותקדימים היסטוריים להסדרה.",
+      "expected_points": [
+        "The challengers cite tens of millions of owners to show the rifles are in common lawful use.",
+        "Under their reading of Heller, common use weighs against a categorical ban.",
+        "The governments argue prevalence should not override the weapons' lethal characteristics.",
+        "They cite historical regulation of dangerous weapons even when those weapons were popular."
+      ]
+    },
+    {
+      "id": "C-9",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Write 4–5 sentences comparing AR-15-style rifles with handguns and machine guns in the justices' analysis.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש להתייחס להגנת הלר על אקדחים, לאיסור המעשי על מקלעים, ולשאלה לאיזו קטגוריה דומים יותר רובי AR-15.",
+      "expected_points": [
+        "Heller protects private handgun ownership for self-defence.",
+        "Automatic machine guns are effectively prohibited for private ownership.",
+        "The justices are deciding which analogy better fits AR-15-style rifles.",
+        "Barrett noted that dangerousness arguments may also apply to protected semi-automatic handguns.",
+        "The rifles' supporters emphasize common ownership, while the governments emphasize lethal capability."
+      ]
+    },
+    {
+      "id": "C-10",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise the case, the competing legal tests and the possible consequences of the ruling in 5–6 sentences.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לכלול את האיסורים הנידונים, טיעוני שימוש נפוץ מול מסוכן וחריג, הלר, אפשרות להסדרה ביניים והשלכות על איסורים נוספים.",
+      "expected_points": [
+        "The Court is reviewing bans in Connecticut and Cook County on AR-15-style rifles.",
+        "Challengers argue that widely owned arms used lawfully cannot be categorically banned.",
+        "The governments emphasize the rifles' exceptional lethality and a historical tradition of regulating dangerous weapons.",
+        "The 2008 Heller decision protects handguns but also refers to dangerous and unusual weapons.",
+        "Some justices considered allowing regulation even if categorical bans fail.",
+        "The ruling could affect state, local and future federal bans, as well as restrictions on magazines, machine guns, stun guns and ghost guns."
+      ]
+    }
+  ]
+}

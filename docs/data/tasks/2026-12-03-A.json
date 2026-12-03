@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-03",
+  "article_id": "A",
+  "article_title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+  "article_url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo",
+  "article_level": "A",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level A; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "A-1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the main point of the article?",
+      "difficulty": "A",
+      "options": [
+        "Petrol had its biggest monthly price fall in the RAC's records, but fuel still costs more than before the conflict with Iran",
+        "Diesel prices rose by 16p during November",
+        "The RAC stopped recording fuel prices after 2000",
+        "All UK petrol stations now charge the same price"
+      ],
+      "correct_answer": "Petrol had its biggest monthly price fall in the RAC's records, but fuel still costs more than before the conflict with Iran",
+      "explanation_hebrew": "הכתבה מדגישה ירידה חודשית שיא במחיר הבנזין, אך גם מבהירה שהמחירים עדיין גבוהים מרמתם לפני העימות עם איראן."
+    },
+    {
+      "id": "A-2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How much did the average petrol price fall during November?",
+      "difficulty": "A",
+      "options": [
+        "About 10p per litre",
+        "16p per litre",
+        "20p per litre",
+        "40p per litre"
+      ],
+      "correct_answer": "16p per litre",
+      "explanation_hebrew": "מחיר הבנזין הממוצע ירד ב־16 פני לליטר במהלך נובמבר."
+    },
+    {
+      "id": "A-3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What was the average unleaded price at the end of November?",
+      "difficulty": "A",
+      "options": [
+        "132.83p per litre",
+        "142.38p per litre",
+        "155.69p per litre",
+        "171.89p per litre"
+      ],
+      "correct_answer": "155.69p per litre",
+      "explanation_hebrew": "בתחילת החודש המחיר היה 171.89 פני, ובסופו ירד ל־155.69 פני לליטר."
+    },
+    {
+      "id": "A-4",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "In the article, what does “prices spiralling” mean?",
+      "difficulty": "A",
+      "options": [
+        "Prices became identical everywhere",
+        "Prices were measured incorrectly",
+        "Prices fell slowly over many years",
+        "Prices rose sharply and rapidly"
+      ],
+      "correct_answer": "Prices rose sharply and rapidly",
+      "explanation_hebrew": "הביטוי מתאר עלייה חדה ומהירה במחירי הדלק בעקבות הזינוק במחירי הנפט."
+    },
+    {
+      "id": "A-5",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How did diesel prices change in November?",
+      "difficulty": "A",
+      "options": [
+        "They stayed at 198.61p throughout the month",
+        "They fell by about 10p, from 198.61p to 188.60p",
+        "They fell by 40p to about £1.50",
+        "They rose by 13p to nearly £2"
+      ],
+      "correct_answer": "They fell by about 10p, from 198.61p to 188.60p",
+      "explanation_hebrew": "מחיר הדיזל ירד בכ־10 פני, מ־198.61 ל־188.60 פני לליטר."
+    },
+    {
+      "id": "A-6",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why does the RAC advise drivers to shop around and use apps or government data?",
+      "difficulty": "A",
+      "options": [
+        "Fuel is available only through mobile apps",
+        "Government data fixes one national price",
+        "Prices differ by region and drivers may save money at a cheaper forecourt",
+        "The RAC expects every station to stop selling diesel"
+      ],
+      "correct_answer": "Prices differ by region and drivers may save money at a cheaper forecourt",
+      "explanation_hebrew": "ה־RAC מציין שיש הבדלים אזוריים, ולכן השוואת מחירים יכולה להוביל לחיסכון משמעותי."
+    },
+    {
+      "id": "A-7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Compare petrol prices at the start and end of November.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לציין את שני המחירים ואת גודל הירידה בקירוב.",
+      "expected_points": [
+        "Unleaded averaged 171.89p per litre at the start of November.",
+        "It averaged 155.69p per litre at the end of November.",
+        "The decline was about 16p per litre."
+      ]
+    },
+    {
+      "id": "A-8",
+      "category": "inference",
+      "type": "short_answer",
+      "prompt": "Explain why the November fall does not mean fuel has returned to its pre-conflict price.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש להשוות למחירי 28 בפברואר ולהסביר שנהגים עדיין משלמים יותר למכל בגלל העימות המתמשך.",
+      "expected_points": [
+        "On 28 February petrol cost 132.83p and diesel 142.38p per litre.",
+        "End-of-November prices remained well above those levels.",
+        "The RAC estimates an extra £12.57 per petrol tank and £25.42 per diesel tank."
+      ]
+    },
+    {
+      "id": "A-9",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Write 3–4 sentences explaining the RAC's forecast and advice for drivers.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לכלול את תחזית המחיר לבנזין ולדיזל ואת ההמלצה להשוות תחנות באמצעות אפליקציות ונתוני ממשלה.",
+      "expected_points": [
+        "The RAC expects retailers to continue cutting prices.",
+        "Petrol may fall below £1.50 per litre.",
+        "Diesel may reach about £1.80 per litre.",
+        "Drivers should compare local prices using apps and government data."
+      ]
+    },
+    {
+      "id": "A-10",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise the November fuel-price change and its wider context in 4–5 sentences.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לכלול את ירידת השיא, השינוי בבנזין ובדיזל, ההשוואה למחירים לפני העימות והתחזית להמשך.",
+      "expected_points": [
+        "Petrol fell by 16p per litre, the largest monthly fall in RAC records since 2000.",
+        "Diesel fell by about 10p per litre.",
+        "Both fuels remain more expensive than before the US-Israel conflict with Iran.",
+        "Fuel prices have fluctuated sharply since the pandemic.",
+        "The RAC expects further reductions but recommends shopping around."
+      ]
+    }
+  ]
+}
