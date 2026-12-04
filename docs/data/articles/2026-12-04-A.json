@@ -1,0 +1,600 @@
+{
+  "date": "2026-12-04",
+  "id": "A",
+  "level": "A",
+  "level_label": "A — Easier English",
+  "title": "New York City to ban fast e-bikes after fatal crashes",
+  "source": "BBC",
+  "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o",
+  "published_at": "2026-12-04T00:19:25+00:00",
+  "age_hours_at_selection": 1.89,
+  "word_count": 486,
+  "generated_at": "2026-12-04T02:12:52.003140+00:00",
+  "difficulty_reason": "Short, direct report with clear sentences on a single news event; mostly B1/B2 vocabulary and little background knowledge needed.",
+  "settings": {
+    "source_mode": "BBC-only",
+    "freshness_limit_hours": 12.0,
+    "history_exclusion": true,
+    "vocabulary_count": 25,
+    "quiz_enabled": true
+  },
+  "words": [
+    {
+      "word": "restrict",
+      "lemma": "restrict",
+      "level": "B2",
+      "hebrew": "לְהַגְבִּיל",
+      "explanation_hebrew": "לְמָנוֹעַ אוֹ לְצַמְצֵם שִׁמּוּשׁ בְּמַשֶּׁהוּ",
+      "pronunciation_hebrew": "רִיסְטְרִיקְט",
+      "example": "The city voted to restrict fast e-bikes."
+    },
+    {
+      "word": "legislation",
+      "lemma": "legislation",
+      "level": "B2",
+      "hebrew": "חֲקִיקָה",
+      "explanation_hebrew": "חֻקִּים שֶׁנֶּחְקָקִים עַל יְדֵי הָרָשׁוּת",
+      "pronunciation_hebrew": "לֶגִ'יסְלֵיישְׁן",
+      "example": "The new legislation bans high-speed bikes."
+    },
+    {
+      "word": "distribution",
+      "lemma": "distribution",
+      "level": "B2",
+      "hebrew": "הֲפָצָה",
+      "explanation_hebrew": "חֲלוּקָה אוֹ מְכִירָה שֶׁל מוּצָר",
+      "pronunciation_hebrew": "דִיסְטְרִיבְּיוּשְׁן",
+      "example": "The law bans the distribution of these devices."
+    },
+    {
+      "word": "capable",
+      "lemma": "capable",
+      "level": "B2",
+      "hebrew": "מְסֻגָּל",
+      "explanation_hebrew": "בַּעַל יְכֹלֶת לַעֲשׂוֹת מַשֶּׁהוּ",
+      "pronunciation_hebrew": "קֵייפַּבְּל",
+      "example": "These bikes are capable of reaching high speeds."
+    },
+    {
+      "word": "measures",
+      "lemma": "measure",
+      "level": "B2",
+      "hebrew": "צְעָדִים",
+      "explanation_hebrew": "פְּעֻלּוֹת שֶׁנִּנְקָטוֹת כְּדֵי לְהַשִּׂיג מַטָּרָה",
+      "pronunciation_hebrew": "מֶזֶ'רְז",
+      "example": "The new measures will increase safety."
+    },
+    {
+      "word": "threaten",
+      "lemma": "threaten",
+      "level": "B2",
+      "hebrew": "לְאַיֵּם",
+      "explanation_hebrew": "לִיצֹר סַכָּנָה לְמַשֶּׁהוּ",
+      "pronunciation_hebrew": "תְרֶטְן",
+      "example": "The rules could threaten delivery jobs."
+    },
+    {
+      "word": "livelihoods",
+      "lemma": "livelihood",
+      "level": "C1",
+      "hebrew": "פַּרְנָסָה",
+      "explanation_hebrew": "הַדֶּרֶךְ שֶׁבָּהּ אָדָם מַרְוִיחַ כֶּסֶף לְחַיָּיו",
+      "pronunciation_hebrew": "לַייבְלִיהוּדְז",
+      "example": "Drivers fear for their livelihoods."
+    },
+    {
+      "word": "tighten",
+      "lemma": "tighten",
+      "level": "B2",
+      "hebrew": "לְהַחְמִיר",
+      "explanation_hebrew": "לַעֲשׂוֹת חֹק אוֹ כְּלָל מַחְמִיר יוֹתֵר",
+      "pronunciation_hebrew": "טַייטְן",
+      "example": "Cities are moving to tighten the rules."
+    },
+    {
+      "word": "restrictions",
+      "lemma": "restriction",
+      "level": "B2",
+      "hebrew": "הַגְבָּלוֹת",
+      "explanation_hebrew": "כְּלָלִים שֶׁמּוֹנְעִים אוֹ מְצַמְצְמִים מַשֶּׁהוּ",
+      "pronunciation_hebrew": "רִיסְטְרִיקְשְׁנְז",
+      "example": "The city will consider further restrictions."
+    },
+    {
+      "word": "preferred",
+      "lemma": "preferred",
+      "level": "B2",
+      "hebrew": "מֻעְדָּף",
+      "explanation_hebrew": "הַנִּבְחָר יוֹתֵר מֵאֲחֵרִים",
+      "pronunciation_hebrew": "פְּרִיפֶרְד",
+      "example": "E-bikes became their preferred mode of transit."
+    },
+    {
+      "word": "transit",
+      "lemma": "transit",
+      "level": "B2",
+      "hebrew": "תַּחְבּוּרָה",
+      "explanation_hebrew": "מַעֲרֶכֶת שֶׁל הַסָּעַת אֲנָשִׁים מִמָּקוֹם לְמָקוֹם",
+      "pronunciation_hebrew": "טְרַנְזִיט",
+      "example": "Many people use public transit daily."
+    },
+    {
+      "word": "collided",
+      "lemma": "collide",
+      "level": "B2",
+      "hebrew": "הִתְנַגֵּשׁ",
+      "explanation_hebrew": "פָּגַע בְּחֹזֶק בְּמַשֶּׁהוּ אַחֵר",
+      "pronunciation_hebrew": "קוֹלַיידֶד",
+      "example": "A jogger collided with an e-bike."
+    },
+    {
+      "word": "collisions",
+      "lemma": "collision",
+      "level": "B2",
+      "hebrew": "הִתְנַגְּשֻׁיּוֹת",
+      "explanation_hebrew": "מִקְרִים שֶׁל פְּגִיעָה בֵּין שְׁנֵי גּוּפִים",
+      "pronunciation_hebrew": "קוֹלִיזְ'נְז",
+      "example": "There were many collisions this year."
+    },
+    {
+      "word": "rental",
+      "lemma": "rental",
+      "level": "B2",
+      "hebrew": "הַשְׂכָּרָה",
+      "explanation_hebrew": "נְתִינָה לְשִׁמּוּשׁ תְּמוּרַת תַּשְׁלוּם",
+      "pronunciation_hebrew": "רֶנְטַל",
+      "example": "The law bans the rental of fast bikes."
+    },
+    {
+      "word": "entirely",
+      "lemma": "entirely",
+      "level": "B2",
+      "hebrew": "לְגַמְרֵי",
+      "explanation_hebrew": "בְּאֹפֶן מָלֵא וּשְׁלֵם",
+      "pronunciation_hebrew": "אִנְטַיירְלִי",
+      "example": "They will phase them out entirely."
+    },
+    {
+      "word": "introduce",
+      "lemma": "introduce",
+      "level": "B1",
+      "hebrew": "לְהַנְהִיג",
+      "explanation_hebrew": "לְהַתְחִיל מַשֶּׁהוּ חָדָשׁ",
+      "pronunciation_hebrew": "אִינְטְרוֹדְיוּס",
+      "example": "They will introduce a trade-in programme."
+    },
+    {
+      "word": "protested",
+      "lemma": "protest",
+      "level": "B2",
+      "hebrew": "מִחוּ",
+      "explanation_hebrew": "הִבִּיעוּ הִתְנַגְּדוּת בְּפֻמְבֵּי",
+      "pronunciation_hebrew": "פְּרוֹטֶסְטֶד",
+      "example": "Delivery workers protested against the law."
+    },
+    {
+      "word": "province",
+      "lemma": "province",
+      "level": "B2",
+      "hebrew": "מָחוֹז",
+      "explanation_hebrew": "אֵזוֹר מִנְהָלִי בְּתוֹךְ מְדִינָה",
+      "pronunciation_hebrew": "פְּרוֹבִינְס",
+      "example": "The province set a new speed limit."
+    },
+    {
+      "word": "registration",
+      "lemma": "registration",
+      "level": "B2",
+      "hebrew": "רִשּׁוּם",
+      "explanation_hebrew": "תַּהֲלִיךְ שֶׁל רִשּׁוּם רִשְׁמִי",
+      "pronunciation_hebrew": "רֶגְ'יסְטְרֵיישְׁן",
+      "example": "Riders need vehicle registration."
+    },
+    {
+      "word": "insurance",
+      "lemma": "insurance",
+      "level": "B2",
+      "hebrew": "בִּטּוּחַ",
+      "explanation_hebrew": "הֶסְכֵּם שֶׁמֵּגֵן מִפְּנֵי נֵזֶק כַּסְפִּי",
+      "pronunciation_hebrew": "אִינְשׁוּרַנְס",
+      "example": "Faster bikes also require insurance."
+    },
+    {
+      "word": "functional",
+      "lemma": "functional",
+      "level": "B2",
+      "hebrew": "תַּפְקוּדִי",
+      "explanation_hebrew": "עוֹבֵד וּמְתַפְקֵד כָּרָאוּי",
+      "pronunciation_hebrew": "פַנְקְשְׁנַל",
+      "example": "The bikes must have functional components."
+    },
+    {
+      "word": "pedestrians",
+      "lemma": "pedestrian",
+      "level": "B2",
+      "hebrew": "הוֹלְכֵי רֶגֶל",
+      "explanation_hebrew": "אֲנָשִׁים שֶׁהוֹלְכִים בָּרֶגֶל בָּרְחוֹב",
+      "pronunciation_hebrew": "פֶּדֶסְטְרִיאַנְז",
+      "example": "Fast bikes pose risks for pedestrians."
+    },
+    {
+      "word": "cyclists",
+      "lemma": "cyclist",
+      "level": "B2",
+      "hebrew": "רוֹכְבֵי אוֹפַנַּיִם",
+      "explanation_hebrew": "אֲנָשִׁים שֶׁרוֹכְבִים עַל אוֹפַנַּיִם",
+      "pronunciation_hebrew": "סַייקְלִיסְטְס",
+      "example": "The road is shared by cyclists and drivers."
+    },
+    {
+      "word": "mandates",
+      "lemma": "mandate",
+      "level": "C1",
+      "hebrew": "מְחַיֵּב",
+      "explanation_hebrew": "דּוֹרֵשׁ מַשֶּׁהוּ עַל פִּי חֹק",
+      "pronunciation_hebrew": "מַנְדֵייטְס",
+      "example": "The law mandates registration for all bikes."
+    },
+    {
+      "word": "impose",
+      "lemma": "impose",
+      "level": "C1",
+      "hebrew": "לְהַטִּיל",
+      "explanation_hebrew": "לִקְבֹּעַ חֹק אוֹ כְּלָל בְּכֹחַ",
+      "pronunciation_hebrew": "אִימְפּוֹז",
+      "example": "The city voted to impose a speed limit."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "A-q1",
+      "word": "restrict",
+      "type": "english_to_hebrew",
+      "question": "What does “restrict” mean?",
+      "options": [
+        "מְסֻגָּל",
+        "הֲפָצָה",
+        "לְהַגְבִּיל",
+        "חֲקִיקָה"
+      ],
+      "correct_answer": "לְהַגְבִּיל",
+      "explanation_hebrew": "“restrict” פירושו לְהַגְבִּיל. לְמָנוֹעַ אוֹ לְצַמְצֵם שִׁמּוּשׁ בְּמַשֶּׁהוּ."
+    },
+    {
+      "id": "A-q2",
+      "word": "legislation",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “חֲקִיקָה”?",
+      "options": [
+        "distribution",
+        "capable",
+        "legislation",
+        "measures"
+      ],
+      "correct_answer": "legislation",
+      "explanation_hebrew": "המילה “legislation” פירושה חֲקִיקָה. חֻקִּים שֶׁנֶּחְקָקִים עַל יְדֵי הָרָשׁוּת."
+    },
+    {
+      "id": "A-q3",
+      "word": "distribution",
+      "type": "english_to_hebrew",
+      "question": "What does “distribution” mean?",
+      "options": [
+        "לְאַיֵּם",
+        "מְסֻגָּל",
+        "הֲפָצָה",
+        "צְעָדִים"
+      ],
+      "correct_answer": "הֲפָצָה",
+      "explanation_hebrew": "“distribution” פירושו הֲפָצָה. חֲלוּקָה אוֹ מְכִירָה שֶׁל מוּצָר."
+    },
+    {
+      "id": "A-q4",
+      "word": "capable",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מְסֻגָּל”?",
+      "options": [
+        "capable",
+        "livelihoods",
+        "threaten",
+        "measures"
+      ],
+      "correct_answer": "capable",
+      "explanation_hebrew": "המילה “capable” פירושה מְסֻגָּל. בַּעַל יְכֹלֶת לַעֲשׂוֹת מַשֶּׁהוּ."
+    },
+    {
+      "id": "A-q5",
+      "word": "measures",
+      "type": "english_to_hebrew",
+      "question": "What does “measures” mean?",
+      "options": [
+        "צְעָדִים",
+        "לְאַיֵּם",
+        "לְהַחְמִיר",
+        "פַּרְנָסָה"
+      ],
+      "correct_answer": "צְעָדִים",
+      "explanation_hebrew": "“measures” פירושו צְעָדִים. פְּעֻלּוֹת שֶׁנִּנְקָטוֹת כְּדֵי לְהַשִּׂיג מַטָּרָה."
+    },
+    {
+      "id": "A-q6",
+      "word": "threaten",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “לְאַיֵּם”?",
+      "options": [
+        "livelihoods",
+        "threaten",
+        "tighten",
+        "restrictions"
+      ],
+      "correct_answer": "threaten",
+      "explanation_hebrew": "המילה “threaten” פירושה לְאַיֵּם. לִיצֹר סַכָּנָה לְמַשֶּׁהוּ."
+    },
+    {
+      "id": "A-q7",
+      "word": "livelihoods",
+      "type": "english_to_hebrew",
+      "question": "What does “livelihoods” mean?",
+      "options": [
+        "לְהַחְמִיר",
+        "הַגְבָּלוֹת",
+        "פַּרְנָסָה",
+        "מֻעְדָּף"
+      ],
+      "correct_answer": "פַּרְנָסָה",
+      "explanation_hebrew": "“livelihoods” פירושו פַּרְנָסָה. הַדֶּרֶךְ שֶׁבָּהּ אָדָם מַרְוִיחַ כֶּסֶף לְחַיָּיו."
+    },
+    {
+      "id": "A-q8",
+      "word": "tighten",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “לְהַחְמִיר”?",
+      "options": [
+        "preferred",
+        "restrictions",
+        "transit",
+        "tighten"
+      ],
+      "correct_answer": "tighten",
+      "explanation_hebrew": "המילה “tighten” פירושה לְהַחְמִיר. לַעֲשׂוֹת חֹק אוֹ כְּלָל מַחְמִיר יוֹתֵר."
+    },
+    {
+      "id": "A-q9",
+      "word": "restrictions",
+      "type": "english_to_hebrew",
+      "question": "What does “restrictions” mean?",
+      "options": [
+        "הַגְבָּלוֹת",
+        "הִתְנַגֵּשׁ",
+        "מֻעְדָּף",
+        "תַּחְבּוּרָה"
+      ],
+      "correct_answer": "הַגְבָּלוֹת",
+      "explanation_hebrew": "“restrictions” פירושו הַגְבָּלוֹת. כְּלָלִים שֶׁמּוֹנְעִים אוֹ מְצַמְצְמִים מַשֶּׁהוּ."
+    },
+    {
+      "id": "A-q10",
+      "word": "preferred",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מֻעְדָּף”?",
+      "options": [
+        "preferred",
+        "transit",
+        "collided",
+        "collisions"
+      ],
+      "correct_answer": "preferred",
+      "explanation_hebrew": "המילה “preferred” פירושה מֻעְדָּף. הַנִּבְחָר יוֹתֵר מֵאֲחֵרִים."
+    },
+    {
+      "id": "A-q11",
+      "word": "transit",
+      "type": "english_to_hebrew",
+      "question": "What does “transit” mean?",
+      "options": [
+        "הִתְנַגֵּשׁ",
+        "הִתְנַגְּשֻׁיּוֹת",
+        "תַּחְבּוּרָה",
+        "הַשְׂכָּרָה"
+      ],
+      "correct_answer": "תַּחְבּוּרָה",
+      "explanation_hebrew": "“transit” פירושו תַּחְבּוּרָה. מַעֲרֶכֶת שֶׁל הַסָּעַת אֲנָשִׁים מִמָּקוֹם לְמָקוֹם."
+    },
+    {
+      "id": "A-q12",
+      "word": "collided",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “הִתְנַגֵּשׁ”?",
+      "options": [
+        "rental",
+        "collisions",
+        "entirely",
+        "collided"
+      ],
+      "correct_answer": "collided",
+      "explanation_hebrew": "המילה “collided” פירושה הִתְנַגֵּשׁ. פָּגַע בְּחֹזֶק בְּמַשֶּׁהוּ אַחֵר."
+    },
+    {
+      "id": "A-q13",
+      "word": "collisions",
+      "type": "english_to_hebrew",
+      "question": "What does “collisions” mean?",
+      "options": [
+        "הַשְׂכָּרָה",
+        "הִתְנַגְּשֻׁיּוֹת",
+        "לְהַנְהִיג",
+        "לְגַמְרֵי"
+      ],
+      "correct_answer": "הִתְנַגְּשֻׁיּוֹת",
+      "explanation_hebrew": "“collisions” פירושו הִתְנַגְּשֻׁיּוֹת. מִקְרִים שֶׁל פְּגִיעָה בֵּין שְׁנֵי גּוּפִים."
+    },
+    {
+      "id": "A-q14",
+      "word": "rental",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “הַשְׂכָּרָה”?",
+      "options": [
+        "rental",
+        "protested",
+        "entirely",
+        "introduce"
+      ],
+      "correct_answer": "rental",
+      "explanation_hebrew": "המילה “rental” פירושה הַשְׂכָּרָה. נְתִינָה לְשִׁמּוּשׁ תְּמוּרַת תַּשְׁלוּם."
+    },
+    {
+      "id": "A-q15",
+      "word": "entirely",
+      "type": "english_to_hebrew",
+      "question": "What does “entirely” mean?",
+      "options": [
+        "מָחוֹז",
+        "לְגַמְרֵי",
+        "מִחוּ",
+        "לְהַנְהִיג"
+      ],
+      "correct_answer": "לְגַמְרֵי",
+      "explanation_hebrew": "“entirely” פירושו לְגַמְרֵי. בְּאֹפֶן מָלֵא וּשְׁלֵם."
+    },
+    {
+      "id": "A-q16",
+      "word": "introduce",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “לְהַנְהִיג”?",
+      "options": [
+        "protested",
+        "introduce",
+        "registration",
+        "province"
+      ],
+      "correct_answer": "introduce",
+      "explanation_hebrew": "המילה “introduce” פירושה לְהַנְהִיג. לְהַתְחִיל מַשֶּׁהוּ חָדָשׁ."
+    },
+    {
+      "id": "A-q17",
+      "word": "protested",
+      "type": "english_to_hebrew",
+      "question": "What does “protested” mean?",
+      "options": [
+        "מָחוֹז",
+        "מִחוּ",
+        "בִּטּוּחַ",
+        "רִשּׁוּם"
+      ],
+      "correct_answer": "מִחוּ",
+      "explanation_hebrew": "“protested” פירושו מִחוּ. הִבִּיעוּ הִתְנַגְּדוּת בְּפֻמְבֵּי."
+    },
+    {
+      "id": "A-q18",
+      "word": "province",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מָחוֹז”?",
+      "options": [
+        "insurance",
+        "province",
+        "registration",
+        "functional"
+      ],
+      "correct_answer": "province",
+      "explanation_hebrew": "המילה “province” פירושה מָחוֹז. אֵזוֹר מִנְהָלִי בְּתוֹךְ מְדִינָה."
+    },
+    {
+      "id": "A-q19",
+      "word": "registration",
+      "type": "english_to_hebrew",
+      "question": "What does “registration” mean?",
+      "options": [
+        "רִשּׁוּם",
+        "הוֹלְכֵי רֶגֶל",
+        "תַּפְקוּדִי",
+        "בִּטּוּחַ"
+      ],
+      "correct_answer": "רִשּׁוּם",
+      "explanation_hebrew": "“registration” פירושו רִשּׁוּם. תַּהֲלִיךְ שֶׁל רִשּׁוּם רִשְׁמִי."
+    },
+    {
+      "id": "A-q20",
+      "word": "insurance",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “בִּטּוּחַ”?",
+      "options": [
+        "functional",
+        "cyclists",
+        "insurance",
+        "pedestrians"
+      ],
+      "correct_answer": "insurance",
+      "explanation_hebrew": "המילה “insurance” פירושה בִּטּוּחַ. הֶסְכֵּם שֶׁמֵּגֵן מִפְּנֵי נֵזֶק כַּסְפִּי."
+    },
+    {
+      "id": "A-q21",
+      "word": "functional",
+      "type": "english_to_hebrew",
+      "question": "What does “functional” mean?",
+      "options": [
+        "מְחַיֵּב",
+        "רוֹכְבֵי אוֹפַנַּיִם",
+        "תַּפְקוּדִי",
+        "הוֹלְכֵי רֶגֶל"
+      ],
+      "correct_answer": "תַּפְקוּדִי",
+      "explanation_hebrew": "“functional” פירושו תַּפְקוּדִי. עוֹבֵד וּמְתַפְקֵד כָּרָאוּי."
+    },
+    {
+      "id": "A-q22",
+      "word": "pedestrians",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “הוֹלְכֵי רֶגֶל”?",
+      "options": [
+        "mandates",
+        "impose",
+        "pedestrians",
+        "cyclists"
+      ],
+      "correct_answer": "pedestrians",
+      "explanation_hebrew": "המילה “pedestrians” פירושה הוֹלְכֵי רֶגֶל. אֲנָשִׁים שֶׁהוֹלְכִים בָּרֶגֶל בָּרְחוֹב."
+    },
+    {
+      "id": "A-q23",
+      "word": "cyclists",
+      "type": "english_to_hebrew",
+      "question": "What does “cyclists” mean?",
+      "options": [
+        "לְהַטִּיל",
+        "רוֹכְבֵי אוֹפַנַּיִם",
+        "לְהַגְבִּיל",
+        "מְחַיֵּב"
+      ],
+      "correct_answer": "רוֹכְבֵי אוֹפַנַּיִם",
+      "explanation_hebrew": "“cyclists” פירושו רוֹכְבֵי אוֹפַנַּיִם. אֲנָשִׁים שֶׁרוֹכְבִים עַל אוֹפַנַּיִם."
+    },
+    {
+      "id": "A-q24",
+      "word": "mandates",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מְחַיֵּב”?",
+      "options": [
+        "legislation",
+        "mandates",
+        "impose",
+        "restrict"
+      ],
+      "correct_answer": "mandates",
+      "explanation_hebrew": "המילה “mandates” פירושה מְחַיֵּב. דּוֹרֵשׁ מַשֶּׁהוּ עַל פִּי חֹק."
+    },
+    {
+      "id": "A-q25",
+      "word": "impose",
+      "type": "english_to_hebrew",
+      "question": "What does “impose” mean?",
+      "options": [
+        "לְהַגְבִּיל",
+        "לְהַטִּיל",
+        "חֲקִיקָה",
+        "הֲפָצָה"
+      ],
+      "correct_answer": "לְהַטִּיל",
+      "explanation_hebrew": "“impose” פירושו לְהַטִּיל. לִקְבֹּעַ חֹק אוֹ כְּלָל בְּכֹחַ."
+    }
+  ]
+}

@@ -1,0 +1,600 @@
+{
+  "date": "2026-12-04",
+  "id": "C",
+  "level": "C",
+  "level_label": "C — Advanced English",
+  "title": "Why two people can see totally different social media comments",
+  "source": "BBC",
+  "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo",
+  "published_at": "2026-12-04T00:14:54+00:00",
+  "age_hours_at_selection": 1.97,
+  "word_count": 1148,
+  "generated_at": "2026-12-04T02:12:52.003140+00:00",
+  "difficulty_reason": "Longer analytical piece on algorithms with abstract ideas, several expert voices and denser B2/C1/C2 vocabulary.",
+  "settings": {
+    "source_mode": "BBC-only",
+    "freshness_limit_hours": 12.0,
+    "history_exclusion": true,
+    "vocabulary_count": 25,
+    "quiz_enabled": true
+  },
+  "words": [
+    {
+      "word": "supportive",
+      "lemma": "supportive",
+      "level": "B2",
+      "hebrew": "תּוֹמֵךְ",
+      "explanation_hebrew": "מַרְאֶה עִדּוּד וְאַהֲדָה",
+      "pronunciation_hebrew": "סַפּוֹרְטִיב",
+      "example": "The comments she saw were supportive and kind."
+    },
+    {
+      "word": "discrepancy",
+      "lemma": "discrepancy",
+      "level": "C1",
+      "hebrew": "אִי הַתְאָמָה",
+      "explanation_hebrew": "הֶבְדֵּל אוֹ פַּעַר בֵּין שְׁנֵי דְּבָרִים",
+      "pronunciation_hebrew": "דִיסְקְרֶפַּנְסִי",
+      "example": "The discrepancy in comments shocked her."
+    },
+    {
+      "word": "ranked",
+      "lemma": "rank",
+      "level": "B2",
+      "hebrew": "מְדֹרָג",
+      "explanation_hebrew": "מְסֻדָּר לְפִי סֵדֶר חֲשִׁיבוּת",
+      "pronunciation_hebrew": "רַנְקְד",
+      "example": "Comments are ranked for each user."
+    },
+    {
+      "word": "realities",
+      "lemma": "reality",
+      "level": "B2",
+      "hebrew": "מְצִיאֻיּוֹת",
+      "explanation_hebrew": "מַצָּבִים אוֹ עוֹלָמוֹת אֲמִתִּיִּים שׁוֹנִים",
+      "pronunciation_hebrew": "רִיאַלִיטִיז",
+      "example": "The two feeds showed different realities."
+    },
+    {
+      "word": "relevant",
+      "lemma": "relevant",
+      "level": "B2",
+      "hebrew": "רֶלֶוַנְטִי",
+      "explanation_hebrew": "קָשׁוּר וְחָשׁוּב לְמַצָּב מְסֻיָּם",
+      "pronunciation_hebrew": "רֶלֶבַנְט",
+      "example": "The site shows what it thinks is relevant."
+    },
+    {
+      "word": "effectively",
+      "lemma": "effectively",
+      "level": "C1",
+      "hebrew": "לְמַעֲשֶׂה",
+      "explanation_hebrew": "בְּאֹפֶן מַמָּשִׁי אוֹ בְּפֹעַל",
+      "pronunciation_hebrew": "אִפֶקְטִיבְלִי",
+      "example": "Two people effectively see different posts."
+    },
+    {
+      "word": "principle",
+      "lemma": "principle",
+      "level": "B2",
+      "hebrew": "עִקָּרוֹן",
+      "explanation_hebrew": "כְּלָל יְסוֹדִי שֶׁעוֹמֵד בַּבָּסִיס",
+      "pronunciation_hebrew": "פְּרִינְסִיפְּל",
+      "example": "The broader principle is quite common."
+    },
+    {
+      "word": "personalised",
+      "lemma": "personalise",
+      "level": "C1",
+      "hebrew": "מֻתְאָם אִישִׁית",
+      "explanation_hebrew": "מְעֻצָּב לְפִי הָאָדָם הַסְּפֵצִיפִי",
+      "pronunciation_hebrew": "פֶּרְסוֹנַלַייזְד",
+      "example": "Our feeds are personalised for us."
+    },
+    {
+      "word": "neutral",
+      "lemma": "neutral",
+      "level": "B2",
+      "hebrew": "נֵיטְרָלִי",
+      "explanation_hebrew": "לֹא נוֹטֶה לְצַד מְסֻיָּם",
+      "pronunciation_hebrew": "נְיוּטְרַל",
+      "example": "It looks like a neutral snapshot of opinion."
+    },
+    {
+      "word": "snapshot",
+      "lemma": "snapshot",
+      "level": "C1",
+      "hebrew": "תְּמוּנַת מַצָּב",
+      "explanation_hebrew": "תֵּאוּר קָצָר שֶׁל מַצָּב בְּרֶגַע נָתוּן",
+      "pronunciation_hebrew": "סְנַפְּשׁוֹט",
+      "example": "The comments seem a neutral snapshot."
+    },
+    {
+      "word": "relevance",
+      "lemma": "relevance",
+      "level": "B2",
+      "hebrew": "רֶלֶוַנְטִיּוּת",
+      "explanation_hebrew": "מִדַּת הַקֶּשֶׁר וְהַחֲשִׁיבוּת לְמַשֶּׁהוּ",
+      "pronunciation_hebrew": "רֶלֶבַנְס",
+      "example": "Comments appear in an order of relevance."
+    },
+    {
+      "word": "predicting",
+      "lemma": "predict",
+      "level": "B2",
+      "hebrew": "חוֹזֶה",
+      "explanation_hebrew": "מְנַבֵּא מַה יִּקְרֶה מֵרֹאשׁ",
+      "pronunciation_hebrew": "פְּרִידִיקְטִינְג",
+      "example": "The system is predicting what you like."
+    },
+    {
+      "word": "popularity",
+      "lemma": "popularity",
+      "level": "B2",
+      "hebrew": "פּוֹפּוּלָרִיּוּת",
+      "explanation_hebrew": "מִדַּת הָאַהֲדָה אוֹ הַהַצְלָחָה בְּקֶרֶב רַבִּים",
+      "pronunciation_hebrew": "פּוֹפְּיוּלַרִיטִי",
+      "example": "Ranking depends on the popularity of comments."
+    },
+    {
+      "word": "customise",
+      "lemma": "customise",
+      "level": "C1",
+      "hebrew": "לְהַתְאִים אִישִׁית",
+      "explanation_hebrew": "לְשַׁנּוֹת מַשֶּׁהוּ לְפִי הַהַעֲדָפוֹת",
+      "pronunciation_hebrew": "קַסְטוֹמַייז",
+      "example": "Users can customise what they see."
+    },
+    {
+      "word": "stark",
+      "lemma": "stark",
+      "level": "C1",
+      "hebrew": "חַד וּבּוֹלֵט",
+      "explanation_hebrew": "בָּרוּר וְחָרִיף מְאֹד",
+      "pronunciation_hebrew": "סְטַארְק",
+      "example": "She noticed stark differences in comments."
+    },
+    {
+      "word": "suspicions",
+      "lemma": "suspicion",
+      "level": "C1",
+      "hebrew": "חֲשָׁדוֹת",
+      "explanation_hebrew": "תְּחוּשׁוֹת שֶׁמַּשֶּׁהוּ אֵינוֹ כְּשׁוּרָה",
+      "pronunciation_hebrew": "סַסְפִּישְׁנְז",
+      "example": "She experimented to confirm her suspicions."
+    },
+    {
+      "word": "experimented",
+      "lemma": "experiment",
+      "level": "B2",
+      "hebrew": "עָרַךְ נִסּוּי",
+      "explanation_hebrew": "בָּדַק מַשֶּׁהוּ בְּצוּרָה מְבֻקֶּרֶת",
+      "pronunciation_hebrew": "אִקְסְפֶּרִימֶנְטֶד",
+      "example": "She experimented with two accounts."
+    },
+    {
+      "word": "showcasing",
+      "lemma": "showcase",
+      "level": "C1",
+      "hebrew": "מַצִּיג",
+      "explanation_hebrew": "מַרְאֶה אוֹ מַבְלִיט מַשֶּׁהוּ",
+      "pronunciation_hebrew": "שׁוֹוקֵייסִינְג",
+      "example": "Platforms are showcasing different comments."
+    },
+    {
+      "word": "chronological",
+      "lemma": "chronological",
+      "level": "C1",
+      "hebrew": "כְּרוֹנוֹלוֹגִי",
+      "explanation_hebrew": "מְסֻדָּר לְפִי סֵדֶר הַזְּמַן",
+      "pronunciation_hebrew": "קְרוֹנוֹלוֹגִיקַל",
+      "example": "There was a move away from chronological order."
+    },
+    {
+      "word": "polarising",
+      "lemma": "polarise",
+      "level": "C1",
+      "hebrew": "מְקַטֵּב",
+      "explanation_hebrew": "יוֹצֵר דֵּעוֹת מְנֻגָּדוֹת חֲרִיפוֹת",
+      "pronunciation_hebrew": "פּוֹלַרַייזִינְג",
+      "example": "Political posts often have polarising comments."
+    },
+    {
+      "word": "intent",
+      "lemma": "intent",
+      "level": "B2",
+      "hebrew": "כַּוָּנָה",
+      "explanation_hebrew": "הַמַּטָּרָה שֶׁמֵּאֲחוֹרֵי פְּעֻלָּה",
+      "pronunciation_hebrew": "אִינְטֶנְט",
+      "example": "He assumes a negative intent behind it."
+    },
+    {
+      "word": "credible",
+      "lemma": "credible",
+      "level": "C1",
+      "hebrew": "אֲמִין",
+      "explanation_hebrew": "שֶׁאֶפְשָׁר לְהַאֲמִין לוֹ",
+      "pronunciation_hebrew": "קְרֶדִיבְּל",
+      "example": "People judge if something is credible."
+    },
+    {
+      "word": "sinister",
+      "lemma": "sinister",
+      "level": "C1",
+      "hebrew": "מְאַיֵּם",
+      "explanation_hebrew": "שֶׁמַּרְגִּישׁ רַע אוֹ מְסֻכָּן",
+      "pronunciation_hebrew": "סִינִיסְטֶר",
+      "example": "To her it feels sinister and manipulative."
+    },
+    {
+      "word": "manipulative",
+      "lemma": "manipulative",
+      "level": "C1",
+      "hebrew": "מָנִיפּוּלָטִיבִי",
+      "explanation_hebrew": "מְנַסֶּה לְהַשְׁפִּיעַ בְּצוּרָה לֹא הוֹגֶנֶת",
+      "pronunciation_hebrew": "מַנִיפְּיוּלַטִיב",
+      "example": "The practice can feel manipulative."
+    },
+    {
+      "word": "skewed",
+      "lemma": "skew",
+      "level": "C1",
+      "hebrew": "מֻטֶּה",
+      "explanation_hebrew": "לֹא מְאֻזָּן, נוֹטֶה לְכִוּוּן אֶחָד",
+      "pronunciation_hebrew": "סְקְיוּד",
+      "example": "The comments we see are being skewed."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "C-q1",
+      "word": "supportive",
+      "type": "english_to_hebrew",
+      "question": "What does “supportive” mean?",
+      "options": [
+        "תּוֹמֵךְ",
+        "מְצִיאֻיּוֹת",
+        "אִי הַתְאָמָה",
+        "מְדֹרָג"
+      ],
+      "correct_answer": "תּוֹמֵךְ",
+      "explanation_hebrew": "“supportive” פירושו תּוֹמֵךְ. מַרְאֶה עִדּוּד וְאַהֲדָה."
+    },
+    {
+      "id": "C-q2",
+      "word": "discrepancy",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “אִי הַתְאָמָה”?",
+      "options": [
+        "ranked",
+        "discrepancy",
+        "relevant",
+        "realities"
+      ],
+      "correct_answer": "discrepancy",
+      "explanation_hebrew": "המילה “discrepancy” פירושה אִי הַתְאָמָה. הֶבְדֵּל אוֹ פַּעַר בֵּין שְׁנֵי דְּבָרִים."
+    },
+    {
+      "id": "C-q3",
+      "word": "ranked",
+      "type": "english_to_hebrew",
+      "question": "What does “ranked” mean?",
+      "options": [
+        "לְמַעֲשֶׂה",
+        "מְדֹרָג",
+        "מְצִיאֻיּוֹת",
+        "רֶלֶוַנְטִי"
+      ],
+      "correct_answer": "מְדֹרָג",
+      "explanation_hebrew": "“ranked” פירושו מְדֹרָג. מְסֻדָּר לְפִי סֵדֶר חֲשִׁיבוּת."
+    },
+    {
+      "id": "C-q4",
+      "word": "realities",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מְצִיאֻיּוֹת”?",
+      "options": [
+        "principle",
+        "realities",
+        "relevant",
+        "effectively"
+      ],
+      "correct_answer": "realities",
+      "explanation_hebrew": "המילה “realities” פירושה מְצִיאֻיּוֹת. מַצָּבִים אוֹ עוֹלָמוֹת אֲמִתִּיִּים שׁוֹנִים."
+    },
+    {
+      "id": "C-q5",
+      "word": "relevant",
+      "type": "english_to_hebrew",
+      "question": "What does “relevant” mean?",
+      "options": [
+        "מֻתְאָם אִישִׁית",
+        "עִקָּרוֹן",
+        "רֶלֶוַנְטִי",
+        "לְמַעֲשֶׂה"
+      ],
+      "correct_answer": "רֶלֶוַנְטִי",
+      "explanation_hebrew": "“relevant” פירושו רֶלֶוַנְטִי. קָשׁוּר וְחָשׁוּב לְמַצָּב מְסֻיָּם."
+    },
+    {
+      "id": "C-q6",
+      "word": "effectively",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “לְמַעֲשֶׂה”?",
+      "options": [
+        "neutral",
+        "principle",
+        "personalised",
+        "effectively"
+      ],
+      "correct_answer": "effectively",
+      "explanation_hebrew": "המילה “effectively” פירושה לְמַעֲשֶׂה. בְּאֹפֶן מַמָּשִׁי אוֹ בְּפֹעַל."
+    },
+    {
+      "id": "C-q7",
+      "word": "principle",
+      "type": "english_to_hebrew",
+      "question": "What does “principle” mean?",
+      "options": [
+        "עִקָּרוֹן",
+        "מֻתְאָם אִישִׁית",
+        "תְּמוּנַת מַצָּב",
+        "נֵיטְרָלִי"
+      ],
+      "correct_answer": "עִקָּרוֹן",
+      "explanation_hebrew": "“principle” פירושו עִקָּרוֹן. כְּלָל יְסוֹדִי שֶׁעוֹמֵד בַּבָּסִיס."
+    },
+    {
+      "id": "C-q8",
+      "word": "personalised",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מֻתְאָם אִישִׁית”?",
+      "options": [
+        "relevance",
+        "snapshot",
+        "neutral",
+        "personalised"
+      ],
+      "correct_answer": "personalised",
+      "explanation_hebrew": "המילה “personalised” פירושה מֻתְאָם אִישִׁית. מְעֻצָּב לְפִי הָאָדָם הַסְּפֵצִיפִי."
+    },
+    {
+      "id": "C-q9",
+      "word": "neutral",
+      "type": "english_to_hebrew",
+      "question": "What does “neutral” mean?",
+      "options": [
+        "נֵיטְרָלִי",
+        "חוֹזֶה",
+        "רֶלֶוַנְטִיּוּת",
+        "תְּמוּנַת מַצָּב"
+      ],
+      "correct_answer": "נֵיטְרָלִי",
+      "explanation_hebrew": "“neutral” פירושו נֵיטְרָלִי. לֹא נוֹטֶה לְצַד מְסֻיָּם."
+    },
+    {
+      "id": "C-q10",
+      "word": "snapshot",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “תְּמוּנַת מַצָּב”?",
+      "options": [
+        "predicting",
+        "relevance",
+        "snapshot",
+        "popularity"
+      ],
+      "correct_answer": "snapshot",
+      "explanation_hebrew": "המילה “snapshot” פירושה תְּמוּנַת מַצָּב. תֵּאוּר קָצָר שֶׁל מַצָּב בְּרֶגַע נָתוּן."
+    },
+    {
+      "id": "C-q11",
+      "word": "relevance",
+      "type": "english_to_hebrew",
+      "question": "What does “relevance” mean?",
+      "options": [
+        "חוֹזֶה",
+        "לְהַתְאִים אִישִׁית",
+        "פּוֹפּוּלָרִיּוּת",
+        "רֶלֶוַנְטִיּוּת"
+      ],
+      "correct_answer": "רֶלֶוַנְטִיּוּת",
+      "explanation_hebrew": "“relevance” פירושו רֶלֶוַנְטִיּוּת. מִדַּת הַקֶּשֶׁר וְהַחֲשִׁיבוּת לְמַשֶּׁהוּ."
+    },
+    {
+      "id": "C-q12",
+      "word": "predicting",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “חוֹזֶה”?",
+      "options": [
+        "popularity",
+        "stark",
+        "customise",
+        "predicting"
+      ],
+      "correct_answer": "predicting",
+      "explanation_hebrew": "המילה “predicting” פירושה חוֹזֶה. מְנַבֵּא מַה יִּקְרֶה מֵרֹאשׁ."
+    },
+    {
+      "id": "C-q13",
+      "word": "popularity",
+      "type": "english_to_hebrew",
+      "question": "What does “popularity” mean?",
+      "options": [
+        "חֲשָׁדוֹת",
+        "פּוֹפּוּלָרִיּוּת",
+        "חַד וּבּוֹלֵט",
+        "לְהַתְאִים אִישִׁית"
+      ],
+      "correct_answer": "פּוֹפּוּלָרִיּוּת",
+      "explanation_hebrew": "“popularity” פירושו פּוֹפּוּלָרִיּוּת. מִדַּת הָאַהֲדָה אוֹ הַהַצְלָחָה בְּקֶרֶב רַבִּים."
+    },
+    {
+      "id": "C-q14",
+      "word": "customise",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “לְהַתְאִים אִישִׁית”?",
+      "options": [
+        "stark",
+        "experimented",
+        "suspicions",
+        "customise"
+      ],
+      "correct_answer": "customise",
+      "explanation_hebrew": "המילה “customise” פירושה לְהַתְאִים אִישִׁית. לְשַׁנּוֹת מַשֶּׁהוּ לְפִי הַהַעֲדָפוֹת."
+    },
+    {
+      "id": "C-q15",
+      "word": "stark",
+      "type": "english_to_hebrew",
+      "question": "What does “stark” mean?",
+      "options": [
+        "חַד וּבּוֹלֵט",
+        "מַצִּיג",
+        "עָרַךְ נִסּוּי",
+        "חֲשָׁדוֹת"
+      ],
+      "correct_answer": "חַד וּבּוֹלֵט",
+      "explanation_hebrew": "“stark” פירושו חַד וּבּוֹלֵט. בָּרוּר וְחָרִיף מְאֹד."
+    },
+    {
+      "id": "C-q16",
+      "word": "suspicions",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “חֲשָׁדוֹת”?",
+      "options": [
+        "suspicions",
+        "showcasing",
+        "chronological",
+        "experimented"
+      ],
+      "correct_answer": "suspicions",
+      "explanation_hebrew": "המילה “suspicions” פירושה חֲשָׁדוֹת. תְּחוּשׁוֹת שֶׁמַּשֶּׁהוּ אֵינוֹ כְּשׁוּרָה."
+    },
+    {
+      "id": "C-q17",
+      "word": "experimented",
+      "type": "english_to_hebrew",
+      "question": "What does “experimented” mean?",
+      "options": [
+        "מַצִּיג",
+        "כְּרוֹנוֹלוֹגִי",
+        "מְקַטֵּב",
+        "עָרַךְ נִסּוּי"
+      ],
+      "correct_answer": "עָרַךְ נִסּוּי",
+      "explanation_hebrew": "“experimented” פירושו עָרַךְ נִסּוּי. בָּדַק מַשֶּׁהוּ בְּצוּרָה מְבֻקֶּרֶת."
+    },
+    {
+      "id": "C-q18",
+      "word": "showcasing",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מַצִּיג”?",
+      "options": [
+        "intent",
+        "chronological",
+        "showcasing",
+        "polarising"
+      ],
+      "correct_answer": "showcasing",
+      "explanation_hebrew": "המילה “showcasing” פירושה מַצִּיג. מַרְאֶה אוֹ מַבְלִיט מַשֶּׁהוּ."
+    },
+    {
+      "id": "C-q19",
+      "word": "chronological",
+      "type": "english_to_hebrew",
+      "question": "What does “chronological” mean?",
+      "options": [
+        "אֲמִין",
+        "מְקַטֵּב",
+        "כַּוָּנָה",
+        "כְּרוֹנוֹלוֹגִי"
+      ],
+      "correct_answer": "כְּרוֹנוֹלוֹגִי",
+      "explanation_hebrew": "“chronological” פירושו כְּרוֹנוֹלוֹגִי. מְסֻדָּר לְפִי סֵדֶר הַזְּמַן."
+    },
+    {
+      "id": "C-q20",
+      "word": "polarising",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מְקַטֵּב”?",
+      "options": [
+        "credible",
+        "polarising",
+        "sinister",
+        "intent"
+      ],
+      "correct_answer": "polarising",
+      "explanation_hebrew": "המילה “polarising” פירושה מְקַטֵּב. יוֹצֵר דֵּעוֹת מְנֻגָּדוֹת חֲרִיפוֹת."
+    },
+    {
+      "id": "C-q21",
+      "word": "intent",
+      "type": "english_to_hebrew",
+      "question": "What does “intent” mean?",
+      "options": [
+        "אֲמִין",
+        "מָנִיפּוּלָטִיבִי",
+        "מְאַיֵּם",
+        "כַּוָּנָה"
+      ],
+      "correct_answer": "כַּוָּנָה",
+      "explanation_hebrew": "“intent” פירושו כַּוָּנָה. הַמַּטָּרָה שֶׁמֵּאֲחוֹרֵי פְּעֻלָּה."
+    },
+    {
+      "id": "C-q22",
+      "word": "credible",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “אֲמִין”?",
+      "options": [
+        "skewed",
+        "manipulative",
+        "sinister",
+        "credible"
+      ],
+      "correct_answer": "credible",
+      "explanation_hebrew": "המילה “credible” פירושה אֲמִין. שֶׁאֶפְשָׁר לְהַאֲמִין לוֹ."
+    },
+    {
+      "id": "C-q23",
+      "word": "sinister",
+      "type": "english_to_hebrew",
+      "question": "What does “sinister” mean?",
+      "options": [
+        "תּוֹמֵךְ",
+        "מָנִיפּוּלָטִיבִי",
+        "מְאַיֵּם",
+        "מֻטֶּה"
+      ],
+      "correct_answer": "מְאַיֵּם",
+      "explanation_hebrew": "“sinister” פירושו מְאַיֵּם. שֶׁמַּרְגִּישׁ רַע אוֹ מְסֻכָּן."
+    },
+    {
+      "id": "C-q24",
+      "word": "manipulative",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מָנִיפּוּלָטִיבִי”?",
+      "options": [
+        "skewed",
+        "discrepancy",
+        "manipulative",
+        "supportive"
+      ],
+      "correct_answer": "manipulative",
+      "explanation_hebrew": "המילה “manipulative” פירושה מָנִיפּוּלָטִיבִי. מְנַסֶּה לְהַשְׁפִּיעַ בְּצוּרָה לֹא הוֹגֶנֶת."
+    },
+    {
+      "id": "C-q25",
+      "word": "skewed",
+      "type": "english_to_hebrew",
+      "question": "What does “skewed” mean?",
+      "options": [
+        "מֻטֶּה",
+        "מְדֹרָג",
+        "תּוֹמֵךְ",
+        "אִי הַתְאָמָה"
+      ],
+      "correct_answer": "מֻטֶּה",
+      "explanation_hebrew": "“skewed” פירושו מֻטֶּה. לֹא מְאֻזָּן, נוֹטֶה לְכִוּוּן אֶחָד."
+    }
+  ]
+}

@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "id": "B",
   "level": "B",
   "level_label": "B — Intermediate English",
-  "title": "Got the winter itch? Here's why - and how to treat it",
+  "title": "Farming: How raising cows taught Belfast kids about their food",
   "source": "BBC",
-  "url": "https://www.bbc.co.uk/news/articles/cv5y12pelzkro",
-  "published_at": "2026-12-03T00:57:45+00:00",
-  "age_hours_at_selection": 1.27,
-  "word_count": 805,
-  "generated_at": "2026-12-03T02:14:04.440413+00:00",
-  "difficulty_reason": "Medium-length health explainer with clear structure but denser, more technical vocabulary (B1/B2/C1) and some everyday science background.",
+  "url": "https://www.bbc.co.uk/news/articles/ck0j0llv83nno",
+  "published_at": "2026-12-04T00:00:08+00:00",
+  "age_hours_at_selection": 2.21,
+  "word_count": 681,
+  "generated_at": "2026-12-04T02:12:52.003140+00:00",
+  "difficulty_reason": "A feature story with quotes and some topic-specific farming vocabulary; moderate sentence complexity and B1/B2/C1 words.",
   "settings": {
     "source_mode": "BBC-only",
     "freshness_limit_hours": 12.0,
@@ -20,581 +20,581 @@
   },
   "words": [
     {
-      "word": "ailment",
-      "lemma": "ailment",
+      "word": "raising",
+      "lemma": "raise",
+      "level": "B2",
+      "hebrew": "גִּדּוּל",
+      "explanation_hebrew": "טִפּוּחַ וּגְדִילָה שֶׁל בַּעֲלֵי חַיִּים אוֹ יְלָדִים",
+      "pronunciation_hebrew": "רֵייזִינְג",
+      "example": "Raising calves taught them about food."
+    },
+    {
+      "word": "calves",
+      "lemma": "calf",
+      "level": "B2",
+      "hebrew": "עֲגָלִים",
+      "explanation_hebrew": "פָּרוֹת צְעִירוֹת",
+      "pronunciation_hebrew": "קַאבְז",
+      "example": "The students fed the young calves."
+    },
+    {
+      "word": "literally",
+      "lemma": "literally",
+      "level": "B2",
+      "hebrew": "מַמָּשׁ",
+      "explanation_hebrew": "בְּאֹפֶן מְדֻיָּק וּמִלּוּלִי",
+      "pronunciation_hebrew": "לִיטְרַלִי",
+      "example": "The project was literally going big."
+    },
+    {
+      "word": "abattoir",
+      "lemma": "abattoir",
       "level": "C1",
-      "hebrew": "מיחוש",
-      "explanation_hebrew": "מחלה קלה או בעיה בריאותית לא חמורה",
-      "pronunciation_hebrew": "אֵיילְמֶנְט",
-      "example": "A cold is a common winter ailment."
+      "hebrew": "בֵּית מִטְבָּחַיִם",
+      "explanation_hebrew": "מָקוֹם שֶׁבּוֹ שׁוֹחֲטִים בַּעֲלֵי חַיִּים לְמַאֲכָל",
+      "pronunciation_hebrew": "אַבַּטְווָאר",
+      "example": "They took the cows to the abattoir."
     },
     {
-      "word": "underrated",
-      "lemma": "underrate",
-      "level": "C1",
-      "hebrew": "מוערך בחסר",
-      "explanation_hebrew": "שלא מקבלים את ההערכה שמגיעה לו",
-      "pronunciation_hebrew": "אַנְדֶרְרֵייטֶד",
-      "example": "Sleep is an underrated part of good health."
-    },
-    {
-      "word": "symptom",
-      "lemma": "symptom",
-      "level": "B2",
-      "hebrew": "תסמין",
-      "explanation_hebrew": "סימן המעיד על מחלה או בעיה",
-      "pronunciation_hebrew": "סִימְפְּטוֹם",
-      "example": "A high fever is a symptom of many illnesses."
-    },
-    {
-      "word": "conditions",
-      "lemma": "condition",
-      "level": "B1",
-      "hebrew": "מצבים רפואיים",
-      "explanation_hebrew": "מחלות או מצבים בריאותיים",
-      "pronunciation_hebrew": "קוֹנְדִישֶנְז",
-      "example": "Some skin conditions get worse in winter."
-    },
-    {
-      "word": "dryness",
-      "lemma": "dryness",
-      "level": "B2",
-      "hebrew": "יובש",
-      "explanation_hebrew": "מצב שבו משהו חסר לחות",
-      "pronunciation_hebrew": "דְּרַייְנֶס",
-      "example": "Dryness can make the skin itch."
-    },
-    {
-      "word": "significant",
-      "lemma": "significant",
-      "level": "B2",
-      "hebrew": "משמעותי",
-      "explanation_hebrew": "גדול או חשוב מספיק כדי להשפיע",
-      "pronunciation_hebrew": "סִיגְנִיפִיקַנְט",
-      "example": "The change had a significant effect on her skin."
-    },
-    {
-      "word": "moisture",
-      "lemma": "moisture",
-      "level": "B2",
-      "hebrew": "לחות",
-      "explanation_hebrew": "כמות קטנה של מים בתוך משהו",
-      "pronunciation_hebrew": "מוֹיסְצֶ'ר",
-      "example": "The cream locks in moisture."
-    },
-    {
-      "word": "humidity",
-      "lemma": "humidity",
-      "level": "B2",
-      "hebrew": "לחות באוויר",
-      "explanation_hebrew": "כמות המים הנמצאת באוויר",
-      "pronunciation_hebrew": "הְיוּמִידִיטִי",
-      "example": "Low humidity can dry out your skin."
-    },
-    {
-      "word": "flaky",
-      "lemma": "flaky",
-      "level": "C1",
-      "hebrew": "מתקלף",
-      "explanation_hebrew": "נושר בפתיתים קטנים",
-      "pronunciation_hebrew": "פְלֵייקִי",
-      "example": "Her dry skin became flaky in the cold."
-    },
-    {
-      "word": "irritation",
-      "lemma": "irritation",
-      "level": "B2",
-      "hebrew": "גירוי",
-      "explanation_hebrew": "תחושת אי-נוחות או גירוד בעור",
-      "pronunciation_hebrew": "אִירִיטֵיישֶן",
-      "example": "Rough fabric can cause skin irritation."
-    },
-    {
-      "word": "combination",
-      "lemma": "combination",
-      "level": "B1",
-      "hebrew": "שילוב",
-      "explanation_hebrew": "חיבור של כמה דברים יחד",
-      "pronunciation_hebrew": "קוֹמְבִּינֵיישֶן",
-      "example": "A combination of cold and wind dries the skin."
-    },
-    {
-      "word": "challenging",
+      "word": "challenge",
       "lemma": "challenge",
-      "level": "B2",
-      "hebrew": "מאתגר",
-      "explanation_hebrew": "קשה אך לא בלתי אפשרי",
-      "pronunciation_hebrew": "צַ'אלֶנְגִ'ינְג",
-      "example": "Winter is challenging for sensitive skin."
-    },
-    {
-      "word": "ingredients",
-      "lemma": "ingredient",
       "level": "B1",
-      "hebrew": "מרכיבים",
-      "explanation_hebrew": "החומרים שמהם עשוי מוצר",
-      "pronunciation_hebrew": "אִינְגְרִידִיאֶנְטְס",
-      "example": "Look for creams with gentle ingredients."
+      "hebrew": "אֶתְגָּר",
+      "explanation_hebrew": "מְשִׂימָה קָשָׁה שֶׁדּוֹרֶשֶׁת מַאֲמָץ",
+      "pronunciation_hebrew": "צַ'לֶנְג'",
+      "example": "They entered an agri-food challenge."
     },
     {
-      "word": "attract",
-      "lemma": "attract",
+      "word": "opportunity",
+      "lemma": "opportunity",
       "level": "B1",
-      "hebrew": "למשוך",
-      "explanation_hebrew": "לגרום למשהו להתקרב או להיאחז",
-      "pronunciation_hebrew": "אַטְרַקְט",
-      "example": "These ingredients attract water to the skin."
+      "hebrew": "הִזְדַּמְּנוּת",
+      "explanation_hebrew": "מַצָּב נוֹחַ לַעֲשׂוֹת מַשֶּׁהוּ",
+      "pronunciation_hebrew": "אוֹפּוֹרְטְיוּנִיטִי",
+      "example": "They had the opportunity to learn."
     },
     {
-      "word": "barrier",
-      "lemma": "barrier",
-      "level": "B2",
-      "hebrew": "מחסום",
-      "explanation_hebrew": "משהו שחוסם או מגן מפני מעבר",
-      "pronunciation_hebrew": "בַּארְיֶר",
-      "example": "The cream forms a protective barrier."
-    },
-    {
-      "word": "fragrance",
-      "lemma": "fragrance",
-      "level": "B2",
-      "hebrew": "בושם",
-      "explanation_hebrew": "ריח נעים שמוסיפים למוצר",
-      "pronunciation_hebrew": "פְרֵייגְרַנְס",
-      "example": "Choose soap without added fragrance."
-    },
-    {
-      "word": "excessive",
-      "lemma": "excessive",
-      "level": "C1",
-      "hebrew": "מופרז",
-      "explanation_hebrew": "יותר מדי, מעבר למה שצריך",
-      "pronunciation_hebrew": "אִיקְסֶסִיב",
-      "example": "Avoid excessive use of hot water."
-    },
-    {
-      "word": "coarse",
-      "lemma": "coarse",
-      "level": "C1",
-      "hebrew": "גס במרקם",
-      "explanation_hebrew": "בעל מרקם מחוספס ולא חלק",
-      "pronunciation_hebrew": "קוֹרְס",
-      "example": "Wool fibres can feel coarse against the skin."
-    },
-    {
-      "word": "friction",
-      "lemma": "friction",
-      "level": "B2",
-      "hebrew": "חיכוך",
-      "explanation_hebrew": "השפשוף שנוצר כשמשהו נע על משטח",
-      "pronunciation_hebrew": "פְרִיקְשֶן",
-      "example": "Friction from clothing can irritate the skin."
-    },
-    {
-      "word": "breathable",
-      "lemma": "breathable",
-      "level": "B2",
-      "hebrew": "נושם (בד)",
-      "explanation_hebrew": "בד שמאפשר לאוויר לעבור דרכו",
-      "pronunciation_hebrew": "בְּרִידַבֶּל",
-      "example": "Cotton is a soft, breathable fabric."
-    },
-    {
-      "word": "resist",
-      "lemma": "resist",
-      "level": "B2",
-      "hebrew": "לעמוד בפני",
-      "explanation_hebrew": "להימנע מלעשות משהו מפתה",
-      "pronunciation_hebrew": "רִיזִיסְט",
-      "example": "It is hard to resist scratching an itch."
-    },
-    {
-      "word": "temporary",
-      "lemma": "temporary",
+      "word": "produced",
+      "lemma": "produce",
       "level": "B1",
-      "hebrew": "זמני",
-      "explanation_hebrew": "נמשך לזמן קצר בלבד",
-      "pronunciation_hebrew": "טֶמְפּוֹרֶרִי",
-      "example": "Scratching gives only temporary relief."
+      "hebrew": "מְיֻצָּר",
+      "explanation_hebrew": "נַעֲשֶׂה אוֹ נוֹצָר",
+      "pronunciation_hebrew": "פְּרוֹדְיוּסְט",
+      "example": "They learned how food is produced."
     },
     {
-      "word": "vicious",
-      "lemma": "vicious",
+      "word": "personality",
+      "lemma": "personality",
+      "level": "B1",
+      "hebrew": "אִישִׁיּוּת",
+      "explanation_hebrew": "הַתְּכוּנוֹת שֶׁמְּאַפְיְנוֹת מִישֶׁהוּ",
+      "pronunciation_hebrew": "פֶּרְסוֹנָלִיטִי",
+      "example": "The cows had a lot of personality."
+    },
+    {
+      "word": "released",
+      "lemma": "release",
+      "level": "B1",
+      "hebrew": "שֻׁחְרְרוּ",
+      "explanation_hebrew": "הֻחְזְרוּ לַחֹפֶשׁ אוֹ נֻתְּנוּ לָלֶכֶת",
+      "pronunciation_hebrew": "רִילִיסְד",
+      "example": "The cows were released into the field."
+    },
+    {
+      "word": "realised",
+      "lemma": "realise",
+      "level": "B1",
+      "hebrew": "הֵבִין",
+      "explanation_hebrew": "הִגִּיעַ לְהֲבָנָה פִּתְאוֹמִית",
+      "pronunciation_hebrew": "רִיאַלַייזְד",
+      "example": "She realised cows have personalities."
+    },
+    {
+      "word": "pupils",
+      "lemma": "pupil",
+      "level": "B1",
+      "hebrew": "תַּלְמִידִים",
+      "explanation_hebrew": "יְלָדִים שֶׁלּוֹמְדִים בְּבֵית סֵפֶר",
+      "pronunciation_hebrew": "פְּיוּפִּלְז",
+      "example": "The pupils came from a city school."
+    },
+    {
+      "word": "podium",
+      "lemma": "podium",
       "level": "C1",
-      "hebrew": "אכזרי",
-      "explanation_hebrew": "חמור וקשה, כמו מעגל שקשה לצאת ממנו",
-      "pronunciation_hebrew": "וִישֶס",
-      "example": "Scratching starts a vicious cycle of itching."
+      "hebrew": "דּוּכָן זְכִיָּה",
+      "explanation_hebrew": "מָקוֹם שֶׁל מְנַצְּחִים בְּתַחֲרוּת",
+      "pronunciation_hebrew": "פּוֹדְיוּם",
+      "example": "They took a podium position."
     },
     {
-      "word": "inflammation",
-      "lemma": "inflammation",
+      "word": "annual",
+      "lemma": "annual",
       "level": "B2",
-      "hebrew": "דלקת",
-      "explanation_hebrew": "נפיחות ואדמומיות בעקבות גירוי או פציעה",
-      "pronunciation_hebrew": "אִינְפְלַמֵיישֶן",
-      "example": "Scratching increases inflammation of the skin."
+      "hebrew": "שְׁנָתִי",
+      "explanation_hebrew": "קוֹרֶה פַּעַם בְּשָׁנָה",
+      "pronunciation_hebrew": "אַנְיוּאַל",
+      "example": "It is an annual youth challenge."
     },
     {
-      "word": "persistent",
-      "lemma": "persistent",
+      "word": "secondary",
+      "lemma": "secondary",
       "level": "B2",
-      "hebrew": "מתמשך",
-      "explanation_hebrew": "שנמשך לאורך זמן ולא חולף",
-      "pronunciation_hebrew": "פֶּרְסִיסְטֶנְט",
-      "example": "Persistent itching may need a doctor's advice."
+      "hebrew": "עַל יְסוֹדִי",
+      "explanation_hebrew": "שַׁיָּךְ לְבֵית סֵפֶר תִּיכוֹן",
+      "pronunciation_hebrew": "סֶקַנְדֶרִי",
+      "example": "The challenge is for secondary pupils."
+    },
+    {
+      "word": "practical",
+      "lemma": "practical",
+      "level": "B2",
+      "hebrew": "מַעֲשִׂי",
+      "explanation_hebrew": "קָשׁוּר לַעֲשִׂיָּה בְּפֹעַל, לֹא רַק לִתְאוֹרְיָה",
+      "pronunciation_hebrew": "פְּרַקְטִיקַל",
+      "example": "They gained practical experience."
+    },
+    {
+      "word": "livestock",
+      "lemma": "livestock",
+      "level": "B2",
+      "hebrew": "בַּעֲלֵי חַיִּים חַקְלָאִיִּים",
+      "explanation_hebrew": "חַיּוֹת מֶשֶׁק כְּמוֹ פָּרוֹת וְכִבְשִׂים",
+      "pronunciation_hebrew": "לַייבְסְטוֹק",
+      "example": "She was nervous about rearing livestock."
+    },
+    {
+      "word": "rearing",
+      "lemma": "rear",
+      "level": "C1",
+      "hebrew": "גִּדּוּל",
+      "explanation_hebrew": "טִפּוּחַ בַּעֲלֵי חַיִּים עַד לִבְגִירָה",
+      "pronunciation_hebrew": "רִירִינְג",
+      "example": "The thought of rearing livestock was new."
+    },
+    {
+      "word": "nervous",
+      "lemma": "nervous",
+      "level": "B1",
+      "hebrew": "לָחוּץ",
+      "explanation_hebrew": "מֻדְאָג אוֹ מָתוּחַ",
+      "pronunciation_hebrew": "נֶרְבַס",
+      "example": "She felt nervous but excited."
+    },
+    {
+      "word": "considering",
+      "lemma": "consider",
+      "level": "B2",
+      "hebrew": "שׁוֹקֵל",
+      "explanation_hebrew": "חוֹשֵׁב בִּרְצִינוּת עַל אֶפְשָׁרוּת",
+      "pronunciation_hebrew": "קוֹנְסִידֶרִינְג",
+      "example": "They are now considering a career in farming."
+    },
+    {
+      "word": "agriculture",
+      "lemma": "agriculture",
+      "level": "B2",
+      "hebrew": "חַקְלָאוּת",
+      "explanation_hebrew": "עֲבוֹדַת הָאֲדָמָה וְגִדּוּל בַּעֲלֵי חַיִּים",
+      "pronunciation_hebrew": "אַגְרִיקַלְצֶ'ר",
+      "example": "He sees agriculture as a career option."
+    },
+    {
+      "word": "processed",
+      "lemma": "process",
+      "level": "B2",
+      "hebrew": "עֻבַּד",
+      "explanation_hebrew": "טֻפַּל אוֹ הֻכְנַס לְתַהֲלִיךְ",
+      "pronunciation_hebrew": "פְּרוֹסֶסְט",
+      "example": "They saw how the meat is processed."
+    },
+    {
+      "word": "perspective",
+      "lemma": "perspective",
+      "level": "B2",
+      "hebrew": "נְקֻדַּת מַבָּט",
+      "explanation_hebrew": "דֶּרֶךְ שֶׁבָּהּ מִישֶׁהוּ רוֹאֶה דָּבָר",
+      "pronunciation_hebrew": "פֶּרְסְפֶּקְטִיב",
+      "example": "The trip changed his perspective on meat."
+    },
+    {
+      "word": "proposal",
+      "lemma": "proposal",
+      "level": "B2",
+      "hebrew": "הַצָּעָה",
+      "explanation_hebrew": "רַעְיוֹן אוֹ תָּכְנִית שֶׁמֻּצָּגֶת",
+      "pronunciation_hebrew": "פְּרוֹפּוֹזַל",
+      "example": "The group made a proposal for a workshop."
+    },
+    {
+      "word": "workshop",
+      "lemma": "workshop",
+      "level": "B1",
+      "hebrew": "סַדְנָה",
+      "explanation_hebrew": "מִפְגָּשׁ לִמּוּדִי מַעֲשִׂי בְּקְבוּצָה",
+      "pronunciation_hebrew": "ווֹרְקְשׁוֹפּ",
+      "example": "They created a workshop for other pupils."
+    },
+    {
+      "word": "heritage",
+      "lemma": "heritage",
+      "level": "C1",
+      "hebrew": "מוֹרֶשֶׁת",
+      "explanation_hebrew": "מָסֹרֶת אוֹ רֶקַע שֶׁעוֹבֵר בֵּין דּוֹרוֹת",
+      "pronunciation_hebrew": "הֶרִיטֵיג'",
+      "example": "Farming is part of his family heritage."
     }
   ],
   "quiz": [
     {
       "id": "B-q1",
-      "word": "ailment",
+      "word": "raising",
       "type": "english_to_hebrew",
-      "question": "What does “ailment” mean?",
+      "question": "What does “raising” mean?",
       "options": [
-        "לחות באוויר",
-        "לעמוד בפני",
-        "מיחוש",
-        "מוערך בחסר"
+        "גִּדּוּל",
+        "מַמָּשׁ",
+        "עֲגָלִים",
+        "בֵּית מִטְבָּחַיִם"
       ],
-      "correct_answer": "מיחוש",
-      "explanation_hebrew": "“ailment” פירושו מיחוש."
+      "correct_answer": "גִּדּוּל",
+      "explanation_hebrew": "“raising” פירושו גִּדּוּל. טִפּוּחַ וּגְדִילָה שֶׁל בַּעֲלֵי חַיִּים אוֹ יְלָדִים."
     },
     {
       "id": "B-q2",
-      "word": "underrated",
+      "word": "calves",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “מוערך בחסר”?",
+      "question": "איזו מילה באנגלית פירושה “עֲגָלִים”?",
       "options": [
-        "underrated",
-        "barrier",
-        "challenging",
-        "flaky"
+        "abattoir",
+        "challenge",
+        "calves",
+        "literally"
       ],
-      "correct_answer": "underrated",
-      "explanation_hebrew": "המילה “underrated” פירושה מוערך בחסר."
+      "correct_answer": "calves",
+      "explanation_hebrew": "המילה “calves” פירושה עֲגָלִים. פָּרוֹת צְעִירוֹת."
     },
     {
       "id": "B-q3",
-      "word": "symptom",
+      "word": "literally",
       "type": "english_to_hebrew",
-      "question": "What does “symptom” mean?",
+      "question": "What does “literally” mean?",
       "options": [
-        "מצבים רפואיים",
-        "מופרז",
-        "תסמין",
-        "בושם"
+        "הִזְדַּמְּנוּת",
+        "מַמָּשׁ",
+        "בֵּית מִטְבָּחַיִם",
+        "אֶתְגָּר"
       ],
-      "correct_answer": "תסמין",
-      "explanation_hebrew": "“symptom” פירושו תסמין."
+      "correct_answer": "מַמָּשׁ",
+      "explanation_hebrew": "“literally” פירושו מַמָּשׁ. בְּאֹפֶן מְדֻיָּק וּמִלּוּלִי."
     },
     {
       "id": "B-q4",
-      "word": "conditions",
+      "word": "abattoir",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “מצבים רפואיים”?",
+      "question": "איזו מילה באנגלית פירושה “בֵּית מִטְבָּחַיִם”?",
       "options": [
-        "underrated",
-        "fragrance",
-        "moisture",
-        "conditions"
+        "abattoir",
+        "produced",
+        "challenge",
+        "opportunity"
       ],
-      "correct_answer": "conditions",
-      "explanation_hebrew": "המילה “conditions” פירושה מצבים רפואיים."
+      "correct_answer": "abattoir",
+      "explanation_hebrew": "המילה “abattoir” פירושה בֵּית מִטְבָּחַיִם. מָקוֹם שֶׁבּוֹ שׁוֹחֲטִים בַּעֲלֵי חַיִּים לְמַאֲכָל."
     },
     {
       "id": "B-q5",
-      "word": "dryness",
+      "word": "challenge",
       "type": "english_to_hebrew",
-      "question": "What does “dryness” mean?",
+      "question": "What does “challenge” mean?",
       "options": [
-        "יובש",
-        "לעמוד בפני",
-        "מאתגר",
-        "גירוי"
+        "אֶתְגָּר",
+        "אִישִׁיּוּת",
+        "הִזְדַּמְּנוּת",
+        "מְיֻצָּר"
       ],
-      "correct_answer": "יובש",
-      "explanation_hebrew": "“dryness” פירושו יובש."
+      "correct_answer": "אֶתְגָּר",
+      "explanation_hebrew": "“challenge” פירושו אֶתְגָּר. מְשִׂימָה קָשָׁה שֶׁדּוֹרֶשֶׁת מַאֲמָץ."
     },
     {
       "id": "B-q6",
-      "word": "significant",
+      "word": "opportunity",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “משמעותי”?",
+      "question": "איזו מילה באנגלית פירושה “הִזְדַּמְּנוּת”?",
       "options": [
-        "excessive",
-        "significant",
-        "moisture",
-        "flaky"
+        "opportunity",
+        "released",
+        "produced",
+        "personality"
       ],
-      "correct_answer": "significant",
-      "explanation_hebrew": "המילה “significant” פירושה משמעותי."
+      "correct_answer": "opportunity",
+      "explanation_hebrew": "המילה “opportunity” פירושה הִזְדַּמְּנוּת. מַצָּב נוֹחַ לַעֲשׂוֹת מַשֶּׁהוּ."
     },
     {
       "id": "B-q7",
-      "word": "moisture",
+      "word": "produced",
       "type": "english_to_hebrew",
-      "question": "What does “moisture” mean?",
+      "question": "What does “produced” mean?",
       "options": [
-        "מחסום",
-        "מופרז",
-        "אכזרי",
-        "לחות"
+        "הֵבִין",
+        "מְיֻצָּר",
+        "שֻׁחְרְרוּ",
+        "אִישִׁיּוּת"
       ],
-      "correct_answer": "לחות",
-      "explanation_hebrew": "“moisture” פירושו לחות."
+      "correct_answer": "מְיֻצָּר",
+      "explanation_hebrew": "“produced” פירושו מְיֻצָּר. נַעֲשֶׂה אוֹ נוֹצָר."
     },
     {
       "id": "B-q8",
-      "word": "humidity",
+      "word": "personality",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “לחות באוויר”?",
+      "question": "איזו מילה באנגלית פירושה “אִישִׁיּוּת”?",
       "options": [
-        "symptom",
-        "moisture",
-        "humidity",
-        "irritation"
+        "released",
+        "personality",
+        "realised",
+        "pupils"
       ],
-      "correct_answer": "humidity",
-      "explanation_hebrew": "המילה “humidity” פירושה לחות באוויר."
+      "correct_answer": "personality",
+      "explanation_hebrew": "המילה “personality” פירושה אִישִׁיּוּת. הַתְּכוּנוֹת שֶׁמְּאַפְיְנוֹת מִישֶׁהוּ."
     },
     {
       "id": "B-q9",
-      "word": "flaky",
+      "word": "released",
       "type": "english_to_hebrew",
-      "question": "What does “flaky” mean?",
+      "question": "What does “released” mean?",
       "options": [
-        "מיחוש",
-        "מופרז",
-        "בושם",
-        "מתקלף"
+        "דּוּכָן זְכִיָּה",
+        "שֻׁחְרְרוּ",
+        "הֵבִין",
+        "תַּלְמִידִים"
       ],
-      "correct_answer": "מתקלף",
-      "explanation_hebrew": "“flaky” פירושו מתקלף."
+      "correct_answer": "שֻׁחְרְרוּ",
+      "explanation_hebrew": "“released” פירושו שֻׁחְרְרוּ. הֻחְזְרוּ לַחֹפֶשׁ אוֹ נֻתְּנוּ לָלֶכֶת."
     },
     {
       "id": "B-q10",
-      "word": "irritation",
+      "word": "realised",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “גירוי”?",
+      "question": "איזו מילה באנגלית פירושה “הֵבִין”?",
       "options": [
-        "barrier",
-        "coarse",
-        "irritation",
-        "significant"
+        "podium",
+        "pupils",
+        "realised",
+        "annual"
       ],
-      "correct_answer": "irritation",
-      "explanation_hebrew": "המילה “irritation” פירושה גירוי."
+      "correct_answer": "realised",
+      "explanation_hebrew": "המילה “realised” פירושה הֵבִין. הִגִּיעַ לְהֲבָנָה פִּתְאוֹמִית."
     },
     {
       "id": "B-q11",
-      "word": "combination",
+      "word": "pupils",
       "type": "english_to_hebrew",
-      "question": "What does “combination” mean?",
+      "question": "What does “pupils” mean?",
       "options": [
-        "שילוב",
-        "לחות",
-        "לחות באוויר",
-        "משמעותי"
+        "עַל יְסוֹדִי",
+        "תַּלְמִידִים",
+        "דּוּכָן זְכִיָּה",
+        "שְׁנָתִי"
       ],
-      "correct_answer": "שילוב",
-      "explanation_hebrew": "“combination” פירושו שילוב."
+      "correct_answer": "תַּלְמִידִים",
+      "explanation_hebrew": "“pupils” פירושו תַּלְמִידִים. יְלָדִים שֶׁלּוֹמְדִים בְּבֵית סֵפֶר."
     },
     {
       "id": "B-q12",
-      "word": "challenging",
+      "word": "podium",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “מאתגר”?",
+      "question": "איזו מילה באנגלית פירושה “דּוּכָן זְכִיָּה”?",
       "options": [
-        "persistent",
-        "temporary",
-        "challenging",
-        "coarse"
+        "secondary",
+        "annual",
+        "practical",
+        "podium"
       ],
-      "correct_answer": "challenging",
-      "explanation_hebrew": "המילה “challenging” פירושה מאתגר."
+      "correct_answer": "podium",
+      "explanation_hebrew": "המילה “podium” פירושה דּוּכָן זְכִיָּה. מָקוֹם שֶׁל מְנַצְּחִים בְּתַחֲרוּת."
     },
     {
       "id": "B-q13",
-      "word": "ingredients",
+      "word": "annual",
       "type": "english_to_hebrew",
-      "question": "What does “ingredients” mean?",
+      "question": "What does “annual” mean?",
       "options": [
-        "מרכיבים",
-        "שילוב",
-        "נושם (בד)",
-        "יובש"
+        "עַל יְסוֹדִי",
+        "מַעֲשִׂי",
+        "שְׁנָתִי",
+        "בַּעֲלֵי חַיִּים חַקְלָאִיִּים"
       ],
-      "correct_answer": "מרכיבים",
-      "explanation_hebrew": "“ingredients” פירושו מרכיבים."
+      "correct_answer": "שְׁנָתִי",
+      "explanation_hebrew": "“annual” פירושו שְׁנָתִי. קוֹרֶה פַּעַם בְּשָׁנָה."
     },
     {
       "id": "B-q14",
-      "word": "attract",
+      "word": "secondary",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “למשוך”?",
+      "question": "איזו מילה באנגלית פירושה “עַל יְסוֹדִי”?",
       "options": [
-        "attract",
-        "dryness",
-        "excessive",
-        "inflammation"
+        "practical",
+        "livestock",
+        "rearing",
+        "secondary"
       ],
-      "correct_answer": "attract",
-      "explanation_hebrew": "המילה “attract” פירושה למשוך."
+      "correct_answer": "secondary",
+      "explanation_hebrew": "המילה “secondary” פירושה עַל יְסוֹדִי. שַׁיָּךְ לְבֵית סֵפֶר תִּיכוֹן."
     },
     {
       "id": "B-q15",
-      "word": "barrier",
+      "word": "practical",
       "type": "english_to_hebrew",
-      "question": "What does “barrier” mean?",
+      "question": "What does “practical” mean?",
       "options": [
-        "מחסום",
-        "מוערך בחסר",
-        "חיכוך",
-        "מתמשך"
+        "לָחוּץ",
+        "בַּעֲלֵי חַיִּים חַקְלָאִיִּים",
+        "מַעֲשִׂי",
+        "גִּדּוּל"
       ],
-      "correct_answer": "מחסום",
-      "explanation_hebrew": "“barrier” פירושו מחסום."
+      "correct_answer": "מַעֲשִׂי",
+      "explanation_hebrew": "“practical” פירושו מַעֲשִׂי. קָשׁוּר לַעֲשִׂיָּה בְּפֹעַל, לֹא רַק לִתְאוֹרְיָה."
     },
     {
       "id": "B-q16",
-      "word": "fragrance",
+      "word": "livestock",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “בושם”?",
+      "question": "איזו מילה באנגלית פירושה “בַּעֲלֵי חַיִּים חַקְלָאִיִּים”?",
       "options": [
-        "humidity",
-        "coarse",
-        "fragrance",
-        "ingredients"
+        "livestock",
+        "rearing",
+        "nervous",
+        "considering"
       ],
-      "correct_answer": "fragrance",
-      "explanation_hebrew": "המילה “fragrance” פירושה בושם."
+      "correct_answer": "livestock",
+      "explanation_hebrew": "המילה “livestock” פירושה בַּעֲלֵי חַיִּים חַקְלָאִיִּים. חַיּוֹת מֶשֶׁק כְּמוֹ פָּרוֹת וְכִבְשִׂים."
     },
     {
       "id": "B-q17",
-      "word": "excessive",
+      "word": "rearing",
       "type": "english_to_hebrew",
-      "question": "What does “excessive” mean?",
+      "question": "What does “rearing” mean?",
       "options": [
-        "מחסום",
-        "למשוך",
-        "מופרז",
-        "דלקת"
+        "שׁוֹקֵל",
+        "חַקְלָאוּת",
+        "לָחוּץ",
+        "גִּדּוּל"
       ],
-      "correct_answer": "מופרז",
-      "explanation_hebrew": "“excessive” פירושו מופרז."
+      "correct_answer": "גִּדּוּל",
+      "explanation_hebrew": "“rearing” פירושו גִּדּוּל. טִפּוּחַ בַּעֲלֵי חַיִּים עַד לִבְגִירָה."
     },
     {
       "id": "B-q18",
-      "word": "coarse",
+      "word": "nervous",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “גס במרקם”?",
+      "question": "איזו מילה באנגלית פירושה “לָחוּץ”?",
       "options": [
-        "excessive",
-        "coarse",
-        "temporary",
-        "inflammation"
+        "processed",
+        "nervous",
+        "considering",
+        "agriculture"
       ],
-      "correct_answer": "coarse",
-      "explanation_hebrew": "המילה “coarse” פירושה גס במרקם."
+      "correct_answer": "nervous",
+      "explanation_hebrew": "המילה “nervous” פירושה לָחוּץ. מֻדְאָג אוֹ מָתוּחַ."
     },
     {
       "id": "B-q19",
-      "word": "friction",
+      "word": "considering",
       "type": "english_to_hebrew",
-      "question": "What does “friction” mean?",
+      "question": "What does “considering” mean?",
       "options": [
-        "לחות",
-        "אכזרי",
-        "מוערך בחסר",
-        "חיכוך"
+        "שׁוֹקֵל",
+        "חַקְלָאוּת",
+        "נְקֻדַּת מַבָּט",
+        "עֻבַּד"
       ],
-      "correct_answer": "חיכוך",
-      "explanation_hebrew": "“friction” פירושו חיכוך."
+      "correct_answer": "שׁוֹקֵל",
+      "explanation_hebrew": "“considering” פירושו שׁוֹקֵל. חוֹשֵׁב בִּרְצִינוּת עַל אֶפְשָׁרוּת."
     },
     {
       "id": "B-q20",
-      "word": "breathable",
+      "word": "agriculture",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “נושם (בד)”?",
+      "question": "איזו מילה באנגלית פירושה “חַקְלָאוּת”?",
       "options": [
-        "breathable",
-        "inflammation",
-        "combination",
-        "dryness"
+        "perspective",
+        "proposal",
+        "processed",
+        "agriculture"
       ],
-      "correct_answer": "breathable",
-      "explanation_hebrew": "המילה “breathable” פירושה נושם (בד)."
+      "correct_answer": "agriculture",
+      "explanation_hebrew": "המילה “agriculture” פירושה חַקְלָאוּת. עֲבוֹדַת הָאֲדָמָה וְגִדּוּל בַּעֲלֵי חַיִּים."
     },
     {
       "id": "B-q21",
-      "word": "resist",
+      "word": "processed",
       "type": "english_to_hebrew",
-      "question": "What does “resist” mean?",
+      "question": "What does “processed” mean?",
       "options": [
-        "לחות באוויר",
-        "מחסום",
-        "מצבים רפואיים",
-        "לעמוד בפני"
+        "הַצָּעָה",
+        "סַדְנָה",
+        "עֻבַּד",
+        "נְקֻדַּת מַבָּט"
       ],
-      "correct_answer": "לעמוד בפני",
-      "explanation_hebrew": "“resist” פירושו לעמוד בפני."
+      "correct_answer": "עֻבַּד",
+      "explanation_hebrew": "“processed” פירושו עֻבַּד. טֻפַּל אוֹ הֻכְנַס לְתַהֲלִיךְ."
     },
     {
       "id": "B-q22",
-      "word": "temporary",
+      "word": "perspective",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “זמני”?",
+      "question": "איזו מילה באנגלית פירושה “נְקֻדַּת מַבָּט”?",
       "options": [
-        "friction",
-        "temporary",
-        "dryness",
-        "vicious"
+        "proposal",
+        "heritage",
+        "perspective",
+        "workshop"
       ],
-      "correct_answer": "temporary",
-      "explanation_hebrew": "המילה “temporary” פירושה זמני."
+      "correct_answer": "perspective",
+      "explanation_hebrew": "המילה “perspective” פירושה נְקֻדַּת מַבָּט. דֶּרֶךְ שֶׁבָּהּ מִישֶׁהוּ רוֹאֶה דָּבָר."
     },
     {
       "id": "B-q23",
-      "word": "vicious",
+      "word": "proposal",
       "type": "english_to_hebrew",
-      "question": "What does “vicious” mean?",
+      "question": "What does “proposal” mean?",
       "options": [
-        "לחות",
-        "משמעותי",
-        "אכזרי",
-        "גירוי"
+        "מוֹרֶשֶׁת",
+        "גִּדּוּל",
+        "הַצָּעָה",
+        "סַדְנָה"
       ],
-      "correct_answer": "אכזרי",
-      "explanation_hebrew": "“vicious” פירושו אכזרי."
+      "correct_answer": "הַצָּעָה",
+      "explanation_hebrew": "“proposal” פירושו הַצָּעָה. רַעְיוֹן אוֹ תָּכְנִית שֶׁמֻּצָּגֶת."
     },
     {
       "id": "B-q24",
-      "word": "inflammation",
+      "word": "workshop",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “דלקת”?",
+      "question": "איזו מילה באנגלית פירושה “סַדְנָה”?",
       "options": [
-        "inflammation",
-        "friction",
-        "ingredients",
-        "resist"
+        "workshop",
+        "raising",
+        "heritage",
+        "calves"
       ],
-      "correct_answer": "inflammation",
-      "explanation_hebrew": "המילה “inflammation” פירושה דלקת."
+      "correct_answer": "workshop",
+      "explanation_hebrew": "המילה “workshop” פירושה סַדְנָה. מִפְגָּשׁ לִמּוּדִי מַעֲשִׂי בְּקְבוּצָה."
     },
     {
       "id": "B-q25",
-      "word": "persistent",
+      "word": "heritage",
       "type": "english_to_hebrew",
-      "question": "What does “persistent” mean?",
+      "question": "What does “heritage” mean?",
       "options": [
-        "מתמשך",
-        "מחסום",
-        "זמני",
-        "גירוי"
+        "מַמָּשׁ",
+        "מוֹרֶשֶׁת",
+        "גִּדּוּל",
+        "עֲגָלִים"
       ],
-      "correct_answer": "מתמשך",
-      "explanation_hebrew": "“persistent” פירושו מתמשך."
+      "correct_answer": "מוֹרֶשֶׁת",
+      "explanation_hebrew": "“heritage” פירושו מוֹרֶשֶׁת. מָסֹרֶת אוֹ רֶקַע שֶׁעוֹבֵר בֵּין דּוֹרוֹת."
     }
   ]
 }
