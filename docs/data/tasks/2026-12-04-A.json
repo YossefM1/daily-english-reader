@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-04",
+  "article_id": "A",
+  "article_title": "New York City to ban fast e-bikes after fatal crashes",
+  "article_url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o",
+  "article_level": "A",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level A; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "A1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the main focus of the article?",
+      "difficulty": "A",
+      "options": [
+        "New York City approved restrictions on the fastest e-bikes after fatal crashes.",
+        "New York City plans to replace all delivery bicycles with scooters.",
+        "Ontario has ended every form of electric transport on public roads.",
+        "Salt Lake City has removed bicycles from all of its trails."
+      ],
+      "correct_answer": "New York City approved restrictions on the fastest e-bikes after fatal crashes.",
+      "explanation_hebrew": "הכתבה מתמקדת בהצבעת מועצת העיר ניו יורק להגבלת אופניים חשמליים מהירים בעקבות תאונות קטלניות."
+    },
+    {
+      "id": "A2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How many e-bike collisions did New York police record through the end of November this year?",
+      "difficulty": "A",
+      "options": [
+        "867",
+        "1,023",
+        "19",
+        "3,000"
+      ],
+      "correct_answer": "1,023",
+      "explanation_hebrew": "לפי הכתבה, המשטרה דיווחה על 1,023 התנגשויות עד סוף נובמבר; 867 הוא הנתון לתקופה המקבילה ב־2025."
+    },
+    {
+      "id": "A3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What timetable does the New York legislation set for Class 3 e-bikes?",
+      "difficulty": "A",
+      "options": [
+        "They will be banned from sale immediately and from use after one month.",
+        "They will remain legal if riders wear helmets for five years.",
+        "Sales and rentals will be banned after one year, followed by a three-year phase-out.",
+        "They will be limited only on natural-surface trails beginning in May."
+      ],
+      "correct_answer": "Sales and rentals will be banned after one year, followed by a three-year phase-out.",
+      "explanation_hebrew": "החוק אוסר מכירה והשכרה לאחר שנה ומתכנן להוציא את הדגמים האלה משימוש לחלוטין בתוך שלוש שנים."
+    },
+    {
+      "id": "A4",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why does the legislation include a trade-in programme for delivery workers?",
+      "difficulty": "A",
+      "options": [
+        "To encourage workers to change from cars to buses.",
+        "To reward workers who report traffic collisions.",
+        "To provide free insurance for every type of bicycle.",
+        "To help workers replace affected fast e-bikes while reducing harm to their livelihoods."
+      ],
+      "correct_answer": "To help workers replace affected fast e-bikes while reducing harm to their livelihoods.",
+      "explanation_hebrew": "תוכנית ההחלפה נועדה לסייע לשליחים להחליף כלי שייפגע מהאיסור, וכך לצמצם את הפגיעה בפרנסתם."
+    },
+    {
+      "id": "A5",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "In the sentence saying New York will “phase them out entirely over three years”, what does “phase out” mean?",
+      "difficulty": "A",
+      "options": [
+        "Repair in several stages",
+        "Gradually stop allowing or using",
+        "Test at increasingly high speeds",
+        "Move from roads to bicycle shops"
+      ],
+      "correct_answer": "Gradually stop allowing or using",
+      "explanation_hebrew": "בהקשר זה phase out פירושו להפסיק בהדרגה את השימוש או ההיתר לאורך תקופה."
+    },
+    {
+      "id": "A6",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Under Ontario's new rules, what may riders of faster e-bikes need?",
+      "difficulty": "A",
+      "options": [
+        "A driving licence, vehicle registration and insurance",
+        "Permission from New York's city council",
+        "A trade-in voucher from an employer",
+        "A minimum age of 21 and a trail permit"
+      ],
+      "correct_answer": "A driving licence, vehicle registration and insurance",
+      "explanation_hebrew": "באונטריו, כלי שעובר את מגבלת המהירות עשוי לחייב רישיון נהיגה, רישום כלי וביטוח."
+    },
+    {
+      "id": "A7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Compare the collision figures for this year and the same period in 2025. What change do they show?",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לציין את שני המספרים ולהסביר שהנתון עלה.",
+      "expected_points": [
+        "1,023 collisions through the end of November this year",
+        "867 collisions in the same period in 2025",
+        "An increase of 156 collisions"
+      ]
+    },
+    {
+      "id": "A8",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise the conflict between the council's safety goal and delivery workers' concern in two or three sentences.",
+      "difficulty": "A",
+      "rubric_hebrew": "תשובה טובה תציג בקצרה את נימוקי הבטיחות ואת החשש לפרנסה, בלי להוסיף עובדות שלא הופיעו בכתבה.",
+      "expected_points": [
+        "The council links the restrictions to deaths and rising collision numbers",
+        "Delivery workers say the rules may threaten their livelihoods",
+        "The trade-in programme is intended to ease the transition"
+      ]
+    },
+    {
+      "id": "A9",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Give one way New Jersey's e-bike rules differ from Salt Lake City's rules.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לתת הבדל קונקרטי אחד בין דרישות המדינה לבין מגבלות השבילים בעיר.",
+      "expected_points": [
+        "New Jersey requires registration and licensing for all e-bikes",
+        "Faster New Jersey models also require insurance",
+        "Salt Lake City focuses on banning high-speed e-bikes on natural trails and limiting speed on paved trails"
+      ]
+    },
+    {
+      "id": "A10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Do you think the three-year phase-out balances safety and workers' needs? Give a reason based on the article.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש להביע עמדה ברורה ולבסס אותה לפחות בעובדה אחת מן הכתבה.",
+      "expected_points": [
+        "A clear opinion",
+        "Reference to a reported safety fact or workers' livelihood concern",
+        "A logical explanation connecting the evidence to the opinion"
+      ]
+    }
+  ]
+}

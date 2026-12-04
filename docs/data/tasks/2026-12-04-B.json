@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-04",
+  "article_id": "B",
+  "article_title": "Farming: How raising cows taught Belfast kids about their food",
+  "article_url": "https://www.bbc.co.uk/news/articles/ck0j0llv83nno",
+  "article_level": "B",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level B; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "B1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the article mainly about?",
+      "difficulty": "B",
+      "options": [
+        "A Belfast school replacing classroom lessons with full-time farm work.",
+        "Four city teenagers learning about food and careers by raising calves for an agricultural challenge.",
+        "A County Down farmer opening a supermarket run entirely by pupils.",
+        "A competition that asked teenagers to design machinery for dairy farms."
+      ],
+      "correct_answer": "Four city teenagers learning about food and careers by raising calves for an agricultural challenge.",
+      "explanation_hebrew": "הכתבה מתארת כיצד ארבעה תלמידים עירוניים גידלו עגלים, למדו על ייצור מזון וגילו אפשרויות קריירה בחקלאות."
+    },
+    {
+      "id": "B2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What result did the Blessed Trinity College team achieve in the ABP Angus Youth Challenge?",
+      "difficulty": "B",
+      "options": [
+        "They won first place overall.",
+        "They withdrew before the final stage.",
+        "They finished as runners-up.",
+        "They received only a certificate for attendance."
+      ],
+      "correct_answer": "They finished as runners-up.",
+      "explanation_hebrew": "הקבוצה סיימה במקום השני והייתה לבית הספר העירוני הראשון שהגיע למקום על הפודיום בתחרות."
+    },
+    {
+      "id": "B3",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What does “take a podium position” mean in this article?",
+      "difficulty": "B",
+      "options": [
+        "Speak to the audience from a raised stage",
+        "Build a display for the school open night",
+        "Become the event's main organiser",
+        "Finish in one of the leading prize-winning places"
+      ],
+      "correct_answer": "Finish in one of the leading prize-winning places",
+      "explanation_hebrew": "הביטוי מתייחס לסיום באחד המקומות המובילים שמקבלים פרס; במקרה זה התלמידים היו סגנים."
+    },
+    {
+      "id": "B4",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why did the students decide not to name the calves?",
+      "difficulty": "B",
+      "options": [
+        "They wanted to avoid becoming too emotionally attached before the animals went to the abattoir.",
+        "The competition rules prohibited names for farm animals.",
+        "They could not tell the five calves apart.",
+        "Their teacher planned to choose names after the final."
+      ],
+      "correct_answer": "They wanted to avoid becoming too emotionally attached before the animals went to the abattoir.",
+      "explanation_hebrew": "קאלום הסביר שלא רצה ליצור קשר רגשי כזה, במיוחד משום שהתלמידים ליוו את התהליך עד לבית המטבחיים."
+    },
+    {
+      "id": "B5",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What was the students' “Farm to Fork” proposal?",
+      "difficulty": "B",
+      "options": [
+        "To sell meat from the calves at their school",
+        "To create an app that graded meat automatically",
+        "To deliver workshops explaining food production to other city children",
+        "To move their school to the teacher's family farm"
+      ],
+      "correct_answer": "To deliver workshops explaining food production to other city children",
+      "explanation_hebrew": "הרעיון היה ליצור סדנה לתלמידים אחרים ולילדים עירוניים על הדרך שבה מזון מיוצר."
+    },
+    {
+      "id": "B6",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "What broader effect did the project have on all four students?",
+      "difficulty": "B",
+      "options": [
+        "It convinced them that university was unnecessary for every job.",
+        "It made them consider careers or further study connected with agriculture.",
+        "It caused them to stop eating meat completely.",
+        "It persuaded them to leave Belfast and work on the farm immediately."
+      ],
+      "correct_answer": "It made them consider careers or further study connected with agriculture.",
+      "explanation_hebrew": "לאחר ההתנסות כל הארבעה שקלו אפשרויות חדשות בחקלאות, בבעלי חיים או בלימודים הקשורים לתחום."
+    },
+    {
+      "id": "B7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Name two practical experiences the students had during the project.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לציין שתי פעילויות ממשיות שנזכרו בכתבה.",
+      "expected_points": [
+        "Helping to rear five Aberdeen Angus calves",
+        "Taking the calves to a school open night",
+        "Travelling to the abattoir and learning how meat is processed and graded",
+        "Joining agricultural study trips"
+      ]
+    },
+    {
+      "id": "B8",
+      "category": "inference",
+      "type": "short_answer",
+      "prompt": "How did raising the calves change Brooke's understanding of supermarket food?",
+      "difficulty": "B",
+      "rubric_hebrew": "יש להסביר את השינוי מתפיסה שמזון פשוט מופיע בחנות להבנת העבודה והשלבים שמאחוריו.",
+      "expected_points": [
+        "She had previously thought food simply appeared on supermarket shelves",
+        "She learned that many steps and substantial work are required",
+        "She gained a clearer idea of where food comes from"
+      ]
+    },
+    {
+      "id": "B9",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise how the challenge connected farming, education and possible careers for the four students.",
+      "difficulty": "B",
+      "rubric_hebrew": "תשובה טובה תשלב את ההתנסות המעשית, הלמידה על ייצור מזון וההשפעה על תוכניות הקריירה.",
+      "expected_points": [
+        "Hands-on work with calves on the teacher's family farm",
+        "Learning about food production and the agri-food industry",
+        "Exposure to jobs, a vet and agricultural colleges",
+        "New interest in agricultural careers or study"
+      ]
+    },
+    {
+      "id": "B10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Would a similar “Farm to Fork” project be useful for other city schools? Support your answer with evidence from the article.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש להביע עמדה ולתמוך בה בשתי ראיות רלוונטיות מן הכתבה.",
+      "expected_points": [
+        "A clear position",
+        "At least one article-based benefit such as understanding food production",
+        "A second relevant example such as practical skills, career awareness or peer workshops",
+        "A coherent explanation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-04",
+  "article_id": "C",
+  "article_title": "Why two people can see totally different social media comments",
+  "article_url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo",
+  "article_level": "C",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level C; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "C1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What central issue does the article examine?",
+      "difficulty": "C",
+      "options": [
+        "Why social-media users increasingly prefer videos to written posts.",
+        "How businesses delete unwanted comments from every platform.",
+        "How platforms can personalise comment rankings so users perceive different conversations under the same post.",
+        "Why chronological feeds always create political arguments."
+      ],
+      "correct_answer": "How platforms can personalise comment rankings so users perceive different conversations under the same post.",
+      "explanation_hebrew": "הכתבה בוחנת כיצד דירוג אישי של תגובות יכול להציג לאנשים שיחות בעלות טון ומשמעות שונים תחת אותו פוסט."
+    },
+    {
+      "id": "C2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "According to Meta, which factors help determine the order of comments?",
+      "difficulty": "C",
+      "options": [
+        "General relevance and popularity, plus a user's recent activity",
+        "Only the time each comment was posted",
+        "The commenter's location and verified status alone",
+        "A random daily order shared by every user"
+      ],
+      "correct_answer": "General relevance and popularity, plus a user's recent activity",
+      "explanation_hebrew": "מטא מסרה שהמערכת מתחשבת ברלוונטיות ובפופולריות כללית וגם בפעילות האחרונה של המשתמש."
+    },
+    {
+      "id": "C3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What did Nika Kotláriková's experiment show?",
+      "difficulty": "C",
+      "options": [
+        "Both accounts displayed exactly the same top comments after every action.",
+        "Political likes changed posts but never changed comment ranking.",
+        "Only comments from verified users were visible on either account.",
+        "Accounts trained on opposing political preferences ranked comments on the same posts differently."
+      ],
+      "correct_answer": "Accounts trained on opposing political preferences ranked comments on the same posts differently.",
+      "explanation_hebrew": "בניסוי שלה, פעילות שונה בשני חשבונות הובילה לדירוג שונה של אותן תגובות תחת אותם פוסטים."
+    },
+    {
+      "id": "C4",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What does Matt Navarra mean when he calls comments a form of “social proof”?",
+      "difficulty": "C",
+      "options": [
+        "They provide legal evidence that a post is true.",
+        "People use them to judge how others view a post, person or issue.",
+        "They prove that every user sees the same public opinion.",
+        "They reveal the source code behind recommendation systems."
+      ],
+      "correct_answer": "People use them to judge how others view a post, person or issue.",
+      "explanation_hebrew": "תגובות משמשות אנשים להערכת מה אחרים חושבים—אם דבר פופולרי, אמין, שנוי במחלוקת או פוגעני."
+    },
+    {
+      "id": "C5",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "In this context, what does it mean for comments to be “curated for the individual”?",
+      "difficulty": "C",
+      "options": [
+        "Selected and ordered to suit a particular user",
+        "Translated into the user's preferred language",
+        "Checked by a human editor for factual accuracy",
+        "Hidden permanently from advertisers"
+      ],
+      "correct_answer": "Selected and ordered to suit a particular user",
+      "explanation_hebrew": "curated for the individual פירושו שהתגובות נבחרות ומסודרות באופן מותאם למשתמש מסוים."
+    },
+    {
+      "id": "C6",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How do many businesses typically view comments on Meta platforms?",
+      "difficulty": "C",
+      "options": [
+        "Through the same personalised order seen by individual customers",
+        "Only after comments have been approved by advertisers",
+        "Through management tools that gather comments, usually in time order",
+        "By opening separate private accounts for every employee"
+      ],
+      "correct_answer": "Through management tools that gather comments, usually in time order",
+      "explanation_hebrew": "עסקים רבים משתמשים בכלי ניהול שמרכזים את כלל התגובות, בדרך כלל לפי סדר זמן."
+    },
+    {
+      "id": "C7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Describe two controls Meta says users can apply to comment sections.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לציין שתי אפשרויות שליטה קונקרטיות שמטא תיארה.",
+      "expected_points": [
+        "Choose “most recent”",
+        "Filter comments",
+        "Show comments only from subscribers",
+        "Prioritise comments from Meta Verified users"
+      ]
+    },
+    {
+      "id": "C8",
+      "category": "inference",
+      "type": "short_answer",
+      "prompt": "Why might personalised comment rankings be especially important on political or controversial posts?",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לקשור בין דירוג התגובות לבין תפיסת דעת הקהל והטון של הדיון.",
+      "expected_points": [
+        "Comments influence users' sense of what other people think",
+        "Different rankings can make the same post seem supportive, hostile or controversial",
+        "Users may leave with different impressions of public opinion",
+        "The effect matters more around politics, news and polarising issues"
+      ]
+    },
+    {
+      "id": "C9",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise the article's explanation of how personalised comments work and why they matter.",
+      "difficulty": "C",
+      "rubric_hebrew": "תשובה טובה תסביר את מנגנון הדירוג, את מניע המעורבות ואת ההשפעה האפשרית על תפיסת המציאות.",
+      "expected_points": [
+        "Platforms rank comments using relevance, popularity and user activity",
+        "Two users may see different comments or a different order under the same post",
+        "Ranking may increase engagement and time on the platform",
+        "The resulting view can distort perceptions of tone or public opinion"
+      ]
+    },
+    {
+      "id": "C10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Should platforms label comment sections as personalised? Evaluate the proposal using evidence from at least two voices in the article.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש להציג עמדה מנומקת ולהתייחס לפחות לשתי דמויות או טענות מן הכתבה.",
+      "expected_points": [
+        "A clear position on labelling",
+        "Reference to Hilda Burke's transparency argument",
+        "Reference to Navarra's concern about which voices are heard loudest or social proof",
+        "Consideration of Meta's user controls or relevance explanation",
+        "A balanced, coherent conclusion"
+      ]
+    }
+  ]
+}
