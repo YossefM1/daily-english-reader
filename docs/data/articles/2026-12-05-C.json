@@ -1,0 +1,600 @@
+{
+  "date": "2026-12-05",
+  "id": "C",
+  "level": "C",
+  "level_label": "C — Advanced English",
+  "title": "Trump's total backing for Nvidia boss Jensen Huang comes with stark political risk",
+  "source": "BBC",
+  "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo",
+  "published_at": "2026-12-04T20:03:12+00:00",
+  "age_hours_at_selection": 6.14,
+  "word_count": 1006,
+  "generated_at": "2026-12-05T02:11:53.391097+00:00",
+  "difficulty_reason": "Dense political analysis with long, layered sentences and C1/C2 vocabulary; assumes background on US politics and institutions.",
+  "settings": {
+    "source_mode": "BBC-only",
+    "freshness_limit_hours": 12.0,
+    "history_exclusion": true,
+    "vocabulary_count": 25,
+    "quiz_enabled": true
+  },
+  "words": [
+    {
+      "word": "contentious",
+      "lemma": "contentious",
+      "level": "C1",
+      "hebrew": "שנוי במחלוקת",
+      "explanation_hebrew": "מעורר ויכוח ומחלוקת",
+      "pronunciation_hebrew": "קוֹנְטֶנְשֶׁס",
+      "example": "It was a contentious hearing."
+    },
+    {
+      "word": "testimony",
+      "lemma": "testimony",
+      "level": "C1",
+      "hebrew": "עדות",
+      "explanation_hebrew": "הצהרה רשמית בפני גוף חוקר",
+      "pronunciation_hebrew": "טֶסְטִימוֹנִי",
+      "example": "His testimony lasted hours."
+    },
+    {
+      "word": "shattered",
+      "lemma": "shatter",
+      "level": "C1",
+      "hebrew": "ניפץ",
+      "explanation_hebrew": "שבר לחלוטין",
+      "pronunciation_hebrew": "שַׁאטֶרְד",
+      "example": "The news shattered the old trend."
+    },
+    {
+      "word": "portend",
+      "lemma": "portend",
+      "level": "C2",
+      "hebrew": "לבשר",
+      "explanation_hebrew": "להיות סימן לבאות",
+      "pronunciation_hebrew": "פּוֹרְטֶנְד",
+      "example": "The results may portend trouble."
+    },
+    {
+      "word": "essential",
+      "lemma": "essential",
+      "level": "B2",
+      "hebrew": "חיוני",
+      "explanation_hebrew": "הכרחי לחלוטין",
+      "pronunciation_hebrew": "אֶסֶנְשֶׁל",
+      "example": "He is essential to the company."
+    },
+    {
+      "word": "legacy",
+      "lemma": "legacy",
+      "level": "C1",
+      "hebrew": "מורשת",
+      "explanation_hebrew": "מה שנשאר אחרי אדם או תקופה",
+      "pronunciation_hebrew": "לֶגַסִי",
+      "example": "He worries about his legacy."
+    },
+    {
+      "word": "lambasting",
+      "lemma": "lambast",
+      "level": "C2",
+      "hebrew": "מותח ביקורת חריפה",
+      "explanation_hebrew": "תוקף במילים בחריפות",
+      "pronunciation_hebrew": "לַמְבַּאסְטִינְג",
+      "example": "They were lambasting the executive."
+    },
+    {
+      "word": "reinstated",
+      "lemma": "reinstate",
+      "level": "C1",
+      "hebrew": "הוחזר לתפקיד",
+      "explanation_hebrew": "הושב למעמדו הקודם",
+      "pronunciation_hebrew": "רִיאִינְסְטֵייטֶד",
+      "example": "He was reinstated as CEO."
+    },
+    {
+      "word": "revelations",
+      "lemma": "revelation",
+      "level": "C1",
+      "hebrew": "חשיפות",
+      "explanation_hebrew": "מידע חדש ומפתיע שנחשף",
+      "pronunciation_hebrew": "רֶבֶלֵישְׁנְס",
+      "example": "New revelations changed his mind."
+    },
+    {
+      "word": "fiery",
+      "lemma": "fiery",
+      "level": "C1",
+      "hebrew": "לוהט / נרגש",
+      "explanation_hebrew": "מלא רגש ועוצמה",
+      "pronunciation_hebrew": "פַאיֶרִי",
+      "example": "It was a fiery debate."
+    },
+    {
+      "word": "resolution",
+      "lemma": "resolution",
+      "level": "B2",
+      "hebrew": "פתרון / הכרעה",
+      "explanation_hebrew": "סיום של בעיה או סכסוך",
+      "pronunciation_hebrew": "רֶזוֹלוּשְׁן",
+      "example": "A quick resolution seems unlikely."
+    },
+    {
+      "word": "subpoenas",
+      "lemma": "subpoena",
+      "level": "C2",
+      "hebrew": "זימונים לבית משפט",
+      "explanation_hebrew": "צווים רשמיים להעיד",
+      "pronunciation_hebrew": "סַבְּפִּינַס",
+      "example": "The committee issued subpoenas."
+    },
+    {
+      "word": "testify",
+      "lemma": "testify",
+      "level": "C1",
+      "hebrew": "להעיד",
+      "explanation_hebrew": "למסור עדות רשמית",
+      "pronunciation_hebrew": "טֶסְטִיפַאי",
+      "example": "They were forced to testify."
+    },
+    {
+      "word": "robust",
+      "lemma": "robust",
+      "level": "C1",
+      "hebrew": "נחוש / חזק",
+      "explanation_hebrew": "חזק ותקיף",
+      "pronunciation_hebrew": "רוֹבַּאסְט",
+      "example": "They promised robust oversight."
+    },
+    {
+      "word": "oversight",
+      "lemma": "oversight",
+      "level": "C1",
+      "hebrew": "פיקוח",
+      "explanation_hebrew": "מעקב ובקרה על פעילות",
+      "pronunciation_hebrew": "אוֹבֶרְסַייט",
+      "example": "Congress demanded oversight."
+    },
+    {
+      "word": "bipartisan",
+      "lemma": "bipartisan",
+      "level": "C1",
+      "hebrew": "דו-מפלגתי",
+      "explanation_hebrew": "בהסכמת שתי המפלגות",
+      "pronunciation_hebrew": "בַּייפַּארְטִיזַן",
+      "example": "They sought bipartisan support."
+    },
+    {
+      "word": "scepticism",
+      "lemma": "scepticism",
+      "level": "C1",
+      "hebrew": "ספקנות",
+      "explanation_hebrew": "יחס של חוסר אמון",
+      "pronunciation_hebrew": "סְקֶפְּטִיסִיזְם",
+      "example": "He faced bipartisan scepticism."
+    },
+    {
+      "word": "collapse",
+      "lemma": "collapse",
+      "level": "B2",
+      "hebrew": "קריסה",
+      "explanation_hebrew": "התמוטטות מוחלטת",
+      "pronunciation_hebrew": "קוֹלַאפְּס",
+      "example": "He feared a financial collapse."
+    },
+    {
+      "word": "indicators",
+      "lemma": "indicator",
+      "level": "C1",
+      "hebrew": "מדדים",
+      "explanation_hebrew": "נתונים שמראים מצב או מגמה",
+      "pronunciation_hebrew": "אִינְדִיקֵייטֶרְס",
+      "example": "Stocks are key economic indicators."
+    },
+    {
+      "word": "advocacy",
+      "lemma": "advocacy",
+      "level": "C1",
+      "hebrew": "תמיכה פעילה",
+      "explanation_hebrew": "פעולה למען רעיון או עמדה",
+      "pronunciation_hebrew": "אַדְבוֹקַסִי",
+      "example": "He stepped up his advocacy."
+    },
+    {
+      "word": "admonished",
+      "lemma": "admonish",
+      "level": "C2",
+      "hebrew": "נזף",
+      "explanation_hebrew": "העיר בחומרה",
+      "pronunciation_hebrew": "אַדְמוֹנִישְׁט",
+      "example": "He admonished the critics."
+    },
+    {
+      "word": "embattled",
+      "lemma": "embattled",
+      "level": "C2",
+      "hebrew": "נתון במצור ביקורת",
+      "explanation_hebrew": "שנמצא תחת לחץ והתקפות",
+      "pronunciation_hebrew": "אֶמְבַּאטֶלְד",
+      "example": "The embattled firm lost value."
+    },
+    {
+      "word": "insulated",
+      "lemma": "insulate",
+      "level": "C1",
+      "hebrew": "מוגן",
+      "explanation_hebrew": "מבודד ומוגן מהשפעות",
+      "pronunciation_hebrew": "אִינְסוּלֵייטֶד",
+      "example": "He is insulated from pressure."
+    },
+    {
+      "word": "prosperity",
+      "lemma": "prosperity",
+      "level": "C1",
+      "hebrew": "שגשוג",
+      "explanation_hebrew": "מצב של הצלחה כלכלית",
+      "pronunciation_hebrew": "פְּרוֹסְפֶּרִיטִי",
+      "example": "AI could bring prosperity."
+    },
+    {
+      "word": "turmoil",
+      "lemma": "turmoil",
+      "level": "C1",
+      "hebrew": "מהומה / תוהו",
+      "explanation_hebrew": "מצב של אי-סדר ומתח",
+      "pronunciation_hebrew": "טֶרְמוֹיְל",
+      "example": "They feared social turmoil."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "C-q1",
+      "word": "contentious",
+      "type": "english_to_hebrew",
+      "question": "What does “contentious” mean?",
+      "options": [
+        "ניפץ",
+        "לבשר",
+        "עדות",
+        "שנוי במחלוקת"
+      ],
+      "correct_answer": "שנוי במחלוקת",
+      "explanation_hebrew": "contentious = שנוי במחלוקת. מעורר ויכוח ומחלוקת"
+    },
+    {
+      "id": "C-q2",
+      "word": "testimony",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “עדות”?",
+      "options": [
+        "testimony",
+        "portend",
+        "essential",
+        "shattered"
+      ],
+      "correct_answer": "testimony",
+      "explanation_hebrew": "עדות = testimony. הצהרה רשמית בפני גוף חוקר"
+    },
+    {
+      "id": "C-q3",
+      "word": "shattered",
+      "type": "english_to_hebrew",
+      "question": "What does “shattered” mean?",
+      "options": [
+        "מורשת",
+        "לבשר",
+        "ניפץ",
+        "חיוני"
+      ],
+      "correct_answer": "ניפץ",
+      "explanation_hebrew": "shattered = ניפץ. שבר לחלוטין"
+    },
+    {
+      "id": "C-q4",
+      "word": "portend",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “לבשר”?",
+      "options": [
+        "portend",
+        "lambasting",
+        "legacy",
+        "essential"
+      ],
+      "correct_answer": "portend",
+      "explanation_hebrew": "לבשר = portend. להיות סימן לבאות"
+    },
+    {
+      "id": "C-q5",
+      "word": "essential",
+      "type": "english_to_hebrew",
+      "question": "What does “essential” mean?",
+      "options": [
+        "מורשת",
+        "חיוני",
+        "מותח ביקורת חריפה",
+        "הוחזר לתפקיד"
+      ],
+      "correct_answer": "חיוני",
+      "explanation_hebrew": "essential = חיוני. הכרחי לחלוטין"
+    },
+    {
+      "id": "C-q6",
+      "word": "legacy",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “מורשת”?",
+      "options": [
+        "lambasting",
+        "legacy",
+        "reinstated",
+        "revelations"
+      ],
+      "correct_answer": "legacy",
+      "explanation_hebrew": "מורשת = legacy. מה שנשאר אחרי אדם או תקופה"
+    },
+    {
+      "id": "C-q7",
+      "word": "lambasting",
+      "type": "english_to_hebrew",
+      "question": "What does “lambasting” mean?",
+      "options": [
+        "חשיפות",
+        "לוהט / נרגש",
+        "מותח ביקורת חריפה",
+        "הוחזר לתפקיד"
+      ],
+      "correct_answer": "מותח ביקורת חריפה",
+      "explanation_hebrew": "lambasting = מותח ביקורת חריפה. תוקף במילים בחריפות"
+    },
+    {
+      "id": "C-q8",
+      "word": "reinstated",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “הוחזר לתפקיד”?",
+      "options": [
+        "resolution",
+        "reinstated",
+        "fiery",
+        "revelations"
+      ],
+      "correct_answer": "reinstated",
+      "explanation_hebrew": "הוחזר לתפקיד = reinstated. הושב למעמדו הקודם"
+    },
+    {
+      "id": "C-q9",
+      "word": "revelations",
+      "type": "english_to_hebrew",
+      "question": "What does “revelations” mean?",
+      "options": [
+        "לוהט / נרגש",
+        "זימונים לבית משפט",
+        "חשיפות",
+        "פתרון / הכרעה"
+      ],
+      "correct_answer": "חשיפות",
+      "explanation_hebrew": "revelations = חשיפות. מידע חדש ומפתיע שנחשף"
+    },
+    {
+      "id": "C-q10",
+      "word": "fiery",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “לוהט / נרגש”?",
+      "options": [
+        "subpoenas",
+        "resolution",
+        "fiery",
+        "testify"
+      ],
+      "correct_answer": "fiery",
+      "explanation_hebrew": "לוהט / נרגש = fiery. מלא רגש ועוצמה"
+    },
+    {
+      "id": "C-q11",
+      "word": "resolution",
+      "type": "english_to_hebrew",
+      "question": "What does “resolution” mean?",
+      "options": [
+        "להעיד",
+        "פתרון / הכרעה",
+        "נחוש / חזק",
+        "זימונים לבית משפט"
+      ],
+      "correct_answer": "פתרון / הכרעה",
+      "explanation_hebrew": "resolution = פתרון / הכרעה. סיום של בעיה או סכסוך"
+    },
+    {
+      "id": "C-q12",
+      "word": "subpoenas",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “זימונים לבית משפט”?",
+      "options": [
+        "testify",
+        "subpoenas",
+        "robust",
+        "oversight"
+      ],
+      "correct_answer": "subpoenas",
+      "explanation_hebrew": "זימונים לבית משפט = subpoenas. צווים רשמיים להעיד"
+    },
+    {
+      "id": "C-q13",
+      "word": "testify",
+      "type": "english_to_hebrew",
+      "question": "What does “testify” mean?",
+      "options": [
+        "להעיד",
+        "נחוש / חזק",
+        "דו-מפלגתי",
+        "פיקוח"
+      ],
+      "correct_answer": "להעיד",
+      "explanation_hebrew": "testify = להעיד. למסור עדות רשמית"
+    },
+    {
+      "id": "C-q14",
+      "word": "robust",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “נחוש / חזק”?",
+      "options": [
+        "oversight",
+        "robust",
+        "scepticism",
+        "bipartisan"
+      ],
+      "correct_answer": "robust",
+      "explanation_hebrew": "נחוש / חזק = robust. חזק ותקיף"
+    },
+    {
+      "id": "C-q15",
+      "word": "oversight",
+      "type": "english_to_hebrew",
+      "question": "What does “oversight” mean?",
+      "options": [
+        "דו-מפלגתי",
+        "קריסה",
+        "פיקוח",
+        "ספקנות"
+      ],
+      "correct_answer": "פיקוח",
+      "explanation_hebrew": "oversight = פיקוח. מעקב ובקרה על פעילות"
+    },
+    {
+      "id": "C-q16",
+      "word": "bipartisan",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “דו-מפלגתי”?",
+      "options": [
+        "scepticism",
+        "collapse",
+        "bipartisan",
+        "indicators"
+      ],
+      "correct_answer": "bipartisan",
+      "explanation_hebrew": "דו-מפלגתי = bipartisan. בהסכמת שתי המפלגות"
+    },
+    {
+      "id": "C-q17",
+      "word": "scepticism",
+      "type": "english_to_hebrew",
+      "question": "What does “scepticism” mean?",
+      "options": [
+        "קריסה",
+        "מדדים",
+        "תמיכה פעילה",
+        "ספקנות"
+      ],
+      "correct_answer": "ספקנות",
+      "explanation_hebrew": "scepticism = ספקנות. יחס של חוסר אמון"
+    },
+    {
+      "id": "C-q18",
+      "word": "collapse",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “קריסה”?",
+      "options": [
+        "admonished",
+        "advocacy",
+        "collapse",
+        "indicators"
+      ],
+      "correct_answer": "collapse",
+      "explanation_hebrew": "קריסה = collapse. התמוטטות מוחלטת"
+    },
+    {
+      "id": "C-q19",
+      "word": "indicators",
+      "type": "english_to_hebrew",
+      "question": "What does “indicators” mean?",
+      "options": [
+        "מדדים",
+        "נתון במצור ביקורת",
+        "נזף",
+        "תמיכה פעילה"
+      ],
+      "correct_answer": "מדדים",
+      "explanation_hebrew": "indicators = מדדים. נתונים שמראים מצב או מגמה"
+    },
+    {
+      "id": "C-q20",
+      "word": "advocacy",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “תמיכה פעילה”?",
+      "options": [
+        "insulated",
+        "admonished",
+        "embattled",
+        "advocacy"
+      ],
+      "correct_answer": "advocacy",
+      "explanation_hebrew": "תמיכה פעילה = advocacy. פעולה למען רעיון או עמדה"
+    },
+    {
+      "id": "C-q21",
+      "word": "admonished",
+      "type": "english_to_hebrew",
+      "question": "What does “admonished” mean?",
+      "options": [
+        "נתון במצור ביקורת",
+        "שגשוג",
+        "מוגן",
+        "נזף"
+      ],
+      "correct_answer": "נזף",
+      "explanation_hebrew": "admonished = נזף. העיר בחומרה"
+    },
+    {
+      "id": "C-q22",
+      "word": "embattled",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “נתון במצור ביקורת”?",
+      "options": [
+        "insulated",
+        "turmoil",
+        "prosperity",
+        "embattled"
+      ],
+      "correct_answer": "embattled",
+      "explanation_hebrew": "נתון במצור ביקורת = embattled. שנמצא תחת לחץ והתקפות"
+    },
+    {
+      "id": "C-q23",
+      "word": "insulated",
+      "type": "english_to_hebrew",
+      "question": "What does “insulated” mean?",
+      "options": [
+        "מהומה / תוהו",
+        "מוגן",
+        "שגשוג",
+        "שנוי במחלוקת"
+      ],
+      "correct_answer": "מוגן",
+      "explanation_hebrew": "insulated = מוגן. מבודד ומוגן מהשפעות"
+    },
+    {
+      "id": "C-q24",
+      "word": "prosperity",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “שגשוג”?",
+      "options": [
+        "prosperity",
+        "contentious",
+        "turmoil",
+        "testimony"
+      ],
+      "correct_answer": "prosperity",
+      "explanation_hebrew": "שגשוג = prosperity. מצב של הצלחה כלכלית"
+    },
+    {
+      "id": "C-q25",
+      "word": "turmoil",
+      "type": "english_to_hebrew",
+      "question": "What does “turmoil” mean?",
+      "options": [
+        "עדות",
+        "ניפץ",
+        "שנוי במחלוקת",
+        "מהומה / תוהו"
+      ],
+      "correct_answer": "מהומה / תוהו",
+      "explanation_hebrew": "turmoil = מהומה / תוהו. מצב של אי-סדר ומתח"
+    }
+  ]
+}

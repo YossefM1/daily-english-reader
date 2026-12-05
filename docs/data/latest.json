@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "id": "B",
   "level": "B",
   "level_label": "B — Intermediate English",
-  "title": "Farming: How raising cows taught Belfast kids about their food",
+  "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
   "source": "BBC",
-  "url": "https://www.bbc.co.uk/news/articles/ck0j0llv83nno",
-  "published_at": "2026-12-04T00:00:08+00:00",
-  "age_hours_at_selection": 2.21,
-  "word_count": 681,
-  "generated_at": "2026-12-04T02:12:52.003140+00:00",
-  "difficulty_reason": "A feature story with quotes and some topic-specific farming vocabulary; moderate sentence complexity and B1/B2/C1 words.",
+  "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o",
+  "published_at": "2026-12-05T01:32:28+00:00",
+  "age_hours_at_selection": 0.66,
+  "word_count": 830,
+  "generated_at": "2026-12-05T02:11:53.391097+00:00",
+  "difficulty_reason": "Clear explanatory feature with moderate sentence length and useful B1/B2/C1 finance vocabulary; some everyday investing background helps.",
   "settings": {
     "source_mode": "BBC-only",
     "freshness_limit_hours": 12.0,
@@ -20,581 +20,581 @@
   },
   "words": [
     {
-      "word": "raising",
-      "lemma": "raise",
-      "level": "B2",
-      "hebrew": "גִּדּוּל",
-      "explanation_hebrew": "טִפּוּחַ וּגְדִילָה שֶׁל בַּעֲלֵי חַיִּים אוֹ יְלָדִים",
-      "pronunciation_hebrew": "רֵייזִינְג",
-      "example": "Raising calves taught them about food."
+      "word": "stewardship",
+      "lemma": "stewardship",
+      "level": "C2",
+      "hebrew": "ניהול אחראי",
+      "explanation_hebrew": "ניהול או טיפול אחראי במשהו",
+      "pronunciation_hebrew": "סְטְיוּאַרְדְשִׁיפ",
+      "example": "Under his stewardship the firm grew."
     },
     {
-      "word": "calves",
-      "lemma": "calf",
-      "level": "B2",
-      "hebrew": "עֲגָלִים",
-      "explanation_hebrew": "פָּרוֹת צְעִירוֹת",
-      "pronunciation_hebrew": "קַאבְז",
-      "example": "The students fed the young calves."
-    },
-    {
-      "word": "literally",
-      "lemma": "literally",
-      "level": "B2",
-      "hebrew": "מַמָּשׁ",
-      "explanation_hebrew": "בְּאֹפֶן מְדֻיָּק וּמִלּוּלִי",
-      "pronunciation_hebrew": "לִיטְרַלִי",
-      "example": "The project was literally going big."
-    },
-    {
-      "word": "abattoir",
-      "lemma": "abattoir",
+      "word": "conglomerate",
+      "lemma": "conglomerate",
       "level": "C1",
-      "hebrew": "בֵּית מִטְבָּחַיִם",
-      "explanation_hebrew": "מָקוֹם שֶׁבּוֹ שׁוֹחֲטִים בַּעֲלֵי חַיִּים לְמַאֲכָל",
-      "pronunciation_hebrew": "אַבַּטְווָאר",
-      "example": "They took the cows to the abattoir."
+      "hebrew": "תאגיד ענק",
+      "explanation_hebrew": "חברה גדולה המורכבת מעסקים רבים",
+      "pronunciation_hebrew": "קוֹנְגְלוֹמֶרֶט",
+      "example": "He led a huge business conglomerate."
     },
     {
-      "word": "challenge",
-      "lemma": "challenge",
-      "level": "B1",
-      "hebrew": "אֶתְגָּר",
-      "explanation_hebrew": "מְשִׂימָה קָשָׁה שֶׁדּוֹרֶשֶׁת מַאֲמָץ",
-      "pronunciation_hebrew": "צַ'לֶנְג'",
-      "example": "They entered an agri-food challenge."
-    },
-    {
-      "word": "opportunity",
-      "lemma": "opportunity",
-      "level": "B1",
-      "hebrew": "הִזְדַּמְּנוּת",
-      "explanation_hebrew": "מַצָּב נוֹחַ לַעֲשׂוֹת מַשֶּׁהוּ",
-      "pronunciation_hebrew": "אוֹפּוֹרְטְיוּנִיטִי",
-      "example": "They had the opportunity to learn."
-    },
-    {
-      "word": "produced",
-      "lemma": "produce",
-      "level": "B1",
-      "hebrew": "מְיֻצָּר",
-      "explanation_hebrew": "נַעֲשֶׂה אוֹ נוֹצָר",
-      "pronunciation_hebrew": "פְּרוֹדְיוּסְט",
-      "example": "They learned how food is produced."
-    },
-    {
-      "word": "personality",
-      "lemma": "personality",
-      "level": "B1",
-      "hebrew": "אִישִׁיּוּת",
-      "explanation_hebrew": "הַתְּכוּנוֹת שֶׁמְּאַפְיְנוֹת מִישֶׁהוּ",
-      "pronunciation_hebrew": "פֶּרְסוֹנָלִיטִי",
-      "example": "The cows had a lot of personality."
-    },
-    {
-      "word": "released",
-      "lemma": "release",
-      "level": "B1",
-      "hebrew": "שֻׁחְרְרוּ",
-      "explanation_hebrew": "הֻחְזְרוּ לַחֹפֶשׁ אוֹ נֻתְּנוּ לָלֶכֶת",
-      "pronunciation_hebrew": "רִילִיסְד",
-      "example": "The cows were released into the field."
-    },
-    {
-      "word": "realised",
-      "lemma": "realise",
-      "level": "B1",
-      "hebrew": "הֵבִין",
-      "explanation_hebrew": "הִגִּיעַ לְהֲבָנָה פִּתְאוֹמִית",
-      "pronunciation_hebrew": "רִיאַלַייזְד",
-      "example": "She realised cows have personalities."
-    },
-    {
-      "word": "pupils",
-      "lemma": "pupil",
-      "level": "B1",
-      "hebrew": "תַּלְמִידִים",
-      "explanation_hebrew": "יְלָדִים שֶׁלּוֹמְדִים בְּבֵית סֵפֶר",
-      "pronunciation_hebrew": "פְּיוּפִּלְז",
-      "example": "The pupils came from a city school."
-    },
-    {
-      "word": "podium",
-      "lemma": "podium",
+      "word": "jargon",
+      "lemma": "jargon",
       "level": "C1",
-      "hebrew": "דּוּכָן זְכִיָּה",
-      "explanation_hebrew": "מָקוֹם שֶׁל מְנַצְּחִים בְּתַחֲרוּת",
-      "pronunciation_hebrew": "פּוֹדְיוּם",
-      "example": "They took a podium position."
+      "hebrew": "ז'רגון",
+      "explanation_hebrew": "מילים מקצועיות שקשה להבין",
+      "pronunciation_hebrew": "ג'ַארְגוֹן",
+      "example": "He avoided technical jargon."
     },
     {
-      "word": "annual",
-      "lemma": "annual",
+      "word": "content",
+      "lemma": "content",
       "level": "B2",
-      "hebrew": "שְׁנָתִי",
-      "explanation_hebrew": "קוֹרֶה פַּעַם בְּשָׁנָה",
-      "pronunciation_hebrew": "אַנְיוּאַל",
-      "example": "It is an annual youth challenge."
+      "hebrew": "מרוצה",
+      "explanation_hebrew": "שבע רצון ושמח במצב",
+      "pronunciation_hebrew": "קוֹנְטֶנְט",
+      "example": "She felt content with her choice."
     },
     {
-      "word": "secondary",
-      "lemma": "secondary",
+      "word": "legendary",
+      "lemma": "legendary",
       "level": "B2",
-      "hebrew": "עַל יְסוֹדִי",
-      "explanation_hebrew": "שַׁיָּךְ לְבֵית סֵפֶר תִּיכוֹן",
-      "pronunciation_hebrew": "סֶקַנְדֶרִי",
-      "example": "The challenge is for secondary pupils."
+      "hebrew": "אגדי",
+      "explanation_hebrew": "מפורסם מאוד ונערץ",
+      "pronunciation_hebrew": "לֶגֶנְדֶרִי",
+      "example": "He was a legendary investor."
     },
     {
-      "word": "practical",
-      "lemma": "practical",
+      "word": "potential",
+      "lemma": "potential",
       "level": "B2",
-      "hebrew": "מַעֲשִׂי",
-      "explanation_hebrew": "קָשׁוּר לַעֲשִׂיָּה בְּפֹעַל, לֹא רַק לִתְאוֹרְיָה",
-      "pronunciation_hebrew": "פְּרַקְטִיקַל",
-      "example": "They gained practical experience."
+      "hebrew": "פוטנציאלי",
+      "explanation_hebrew": "אפשרי בעתיד",
+      "pronunciation_hebrew": "פּוֹטֶנְשֶׁל",
+      "example": "They studied the potential deal."
     },
     {
-      "word": "livestock",
-      "lemma": "livestock",
-      "level": "B2",
-      "hebrew": "בַּעֲלֵי חַיִּים חַקְלָאִיִּים",
-      "explanation_hebrew": "חַיּוֹת מֶשֶׁק כְּמוֹ פָּרוֹת וְכִבְשִׂים",
-      "pronunciation_hebrew": "לַייבְסְטוֹק",
-      "example": "She was nervous about rearing livestock."
-    },
-    {
-      "word": "rearing",
-      "lemma": "rear",
-      "level": "C1",
-      "hebrew": "גִּדּוּל",
-      "explanation_hebrew": "טִפּוּחַ בַּעֲלֵי חַיִּים עַד לִבְגִירָה",
-      "pronunciation_hebrew": "רִירִינְג",
-      "example": "The thought of rearing livestock was new."
-    },
-    {
-      "word": "nervous",
-      "lemma": "nervous",
+      "word": "patient",
+      "lemma": "patient",
       "level": "B1",
-      "hebrew": "לָחוּץ",
-      "explanation_hebrew": "מֻדְאָג אוֹ מָתוּחַ",
-      "pronunciation_hebrew": "נֶרְבַס",
-      "example": "She felt nervous but excited."
+      "hebrew": "סבלני",
+      "explanation_hebrew": "מסוגל לחכות ברוגע",
+      "pronunciation_hebrew": "פֵּיישֶׁנְט",
+      "example": "Good investors are patient."
     },
     {
-      "word": "considering",
-      "lemma": "consider",
+      "word": "resist",
+      "lemma": "resist",
       "level": "B2",
-      "hebrew": "שׁוֹקֵל",
-      "explanation_hebrew": "חוֹשֵׁב בִּרְצִינוּת עַל אֶפְשָׁרוּת",
-      "pronunciation_hebrew": "קוֹנְסִידֶרִינְג",
-      "example": "They are now considering a career in farming."
+      "hebrew": "להתנגד / להתאפק",
+      "explanation_hebrew": "לעמוד בפני פיתוי",
+      "pronunciation_hebrew": "רִיזִיסְט",
+      "example": "Try to resist the temptation to sell."
     },
     {
-      "word": "agriculture",
-      "lemma": "agriculture",
+      "word": "temptation",
+      "lemma": "temptation",
       "level": "B2",
-      "hebrew": "חַקְלָאוּת",
-      "explanation_hebrew": "עֲבוֹדַת הָאֲדָמָה וְגִדּוּל בַּעֲלֵי חַיִּים",
-      "pronunciation_hebrew": "אַגְרִיקַלְצֶ'ר",
-      "example": "He sees agriculture as a career option."
+      "hebrew": "פיתוי",
+      "explanation_hebrew": "רצון חזק לעשות משהו",
+      "pronunciation_hebrew": "טֶמְפְּטֵישְׁן",
+      "example": "He gave in to temptation."
     },
     {
-      "word": "processed",
-      "lemma": "process",
-      "level": "B2",
-      "hebrew": "עֻבַּד",
-      "explanation_hebrew": "טֻפַּל אוֹ הֻכְנַס לְתַהֲלִיךְ",
-      "pronunciation_hebrew": "פְּרוֹסֶסְט",
-      "example": "They saw how the meat is processed."
-    },
-    {
-      "word": "perspective",
-      "lemma": "perspective",
-      "level": "B2",
-      "hebrew": "נְקֻדַּת מַבָּט",
-      "explanation_hebrew": "דֶּרֶךְ שֶׁבָּהּ מִישֶׁהוּ רוֹאֶה דָּבָר",
-      "pronunciation_hebrew": "פֶּרְסְפֶּקְטִיב",
-      "example": "The trip changed his perspective on meat."
-    },
-    {
-      "word": "proposal",
-      "lemma": "proposal",
-      "level": "B2",
-      "hebrew": "הַצָּעָה",
-      "explanation_hebrew": "רַעְיוֹן אוֹ תָּכְנִית שֶׁמֻּצָּגֶת",
-      "pronunciation_hebrew": "פְּרוֹפּוֹזַל",
-      "example": "The group made a proposal for a workshop."
-    },
-    {
-      "word": "workshop",
-      "lemma": "workshop",
-      "level": "B1",
-      "hebrew": "סַדְנָה",
-      "explanation_hebrew": "מִפְגָּשׁ לִמּוּדִי מַעֲשִׂי בְּקְבוּצָה",
-      "pronunciation_hebrew": "ווֹרְקְשׁוֹפּ",
-      "example": "They created a workshop for other pupils."
-    },
-    {
-      "word": "heritage",
-      "lemma": "heritage",
+      "word": "compound",
+      "lemma": "compound",
       "level": "C1",
-      "hebrew": "מוֹרֶשֶׁת",
-      "explanation_hebrew": "מָסֹרֶת אוֹ רֶקַע שֶׁעוֹבֵר בֵּין דּוֹרוֹת",
-      "pronunciation_hebrew": "הֶרִיטֵיג'",
-      "example": "Farming is part of his family heritage."
+      "hebrew": "מצטבר",
+      "explanation_hebrew": "ריבית שמצטברת על ריבית",
+      "pronunciation_hebrew": "קוֹמְפַּאונְד",
+      "example": "Compound interest grows your money."
+    },
+    {
+      "word": "principal",
+      "lemma": "principal",
+      "level": "C1",
+      "hebrew": "קרן",
+      "explanation_hebrew": "סכום הכסף המקורי שהושקע",
+      "pronunciation_hebrew": "פְּרִינְסִיפַּל",
+      "example": "Interest is paid on the principal."
+    },
+    {
+      "word": "exponential",
+      "lemma": "exponential",
+      "level": "C1",
+      "hebrew": "מעריכי",
+      "explanation_hebrew": "גדל במהירות גוברת",
+      "pronunciation_hebrew": "אֶקְספּוֹנֶנְשֶׁל",
+      "example": "The growth was exponential."
+    },
+    {
+      "word": "assets",
+      "lemma": "asset",
+      "level": "B2",
+      "hebrew": "נכסים",
+      "explanation_hebrew": "דברים בעלי ערך שבבעלותך",
+      "pronunciation_hebrew": "אַסֶטְס",
+      "example": "Her assets grew over time."
+    },
+    {
+      "word": "extraordinary",
+      "lemma": "extraordinary",
+      "level": "B2",
+      "hebrew": "יוצא דופן",
+      "explanation_hebrew": "חריג ומרשים מאוד",
+      "pronunciation_hebrew": "אֶקְסְטְרוֹרְדִינֶרִי",
+      "example": "He had an extraordinary record."
+    },
+    {
+      "word": "spectacular",
+      "lemma": "spectacular",
+      "level": "B2",
+      "hebrew": "מרהיב",
+      "explanation_hebrew": "מרשים במיוחד",
+      "pronunciation_hebrew": "סְפֶּקְטַאקְיוּלַר",
+      "example": "It was a spectacular success."
+    },
+    {
+      "word": "track",
+      "lemma": "track",
+      "level": "B2",
+      "hebrew": "לעקוב אחר",
+      "explanation_hebrew": "לעקוב ולשקף מדד",
+      "pronunciation_hebrew": "טְרַאק",
+      "example": "Index funds track the market."
+    },
+    {
+      "word": "greedy",
+      "lemma": "greedy",
+      "level": "B2",
+      "hebrew": "חמדן",
+      "explanation_hebrew": "רוצה הרבה יותר מדי",
+      "pronunciation_hebrew": "גְרִידִי",
+      "example": "Don't be greedy with money."
+    },
+    {
+      "word": "fearful",
+      "lemma": "fearful",
+      "level": "B2",
+      "hebrew": "פחדן / חושש",
+      "explanation_hebrew": "מלא פחד או חשש",
+      "pronunciation_hebrew": "פִירְפוּל",
+      "example": "Be calm, not fearful."
+    },
+    {
+      "word": "excessive",
+      "lemma": "excessive",
+      "level": "B2",
+      "hebrew": "מופרז",
+      "explanation_hebrew": "יותר מדי, מעבר לסביר",
+      "pronunciation_hebrew": "אֶקְסֶסִיב",
+      "example": "Prices reached excessive levels."
+    },
+    {
+      "word": "valuations",
+      "lemma": "valuation",
+      "level": "C1",
+      "hebrew": "הערכות שווי",
+      "explanation_hebrew": "קביעת ערכו של נכס",
+      "pronunciation_hebrew": "וַואלְיוּאֵישְׁנְס",
+      "example": "Market valuations became too high."
+    },
+    {
+      "word": "detached",
+      "lemma": "detached",
+      "level": "C1",
+      "hebrew": "מנותק",
+      "explanation_hebrew": "לא קשור או רחוק מהמציאות",
+      "pronunciation_hebrew": "דִיטַאצ'ְט",
+      "example": "Prices seemed detached from reality."
+    },
+    {
+      "word": "panic",
+      "lemma": "panic",
+      "level": "B2",
+      "hebrew": "פאניקה",
+      "explanation_hebrew": "פחד פתאומי וחזק",
+      "pronunciation_hebrew": "פַּאנִיק",
+      "example": "Markets fell in panic."
+    },
+    {
+      "word": "indiscriminate",
+      "lemma": "indiscriminate",
+      "level": "C1",
+      "hebrew": "ללא הבחנה",
+      "explanation_hebrew": "נעשה בלי מחשבה או בחירה",
+      "pronunciation_hebrew": "אִינְדִיסְקְרִימִינֶט",
+      "example": "The selling was indiscriminate."
+    },
+    {
+      "word": "euphoria",
+      "lemma": "euphoria",
+      "level": "C1",
+      "hebrew": "אופוריה",
+      "explanation_hebrew": "תחושת שמחה והתלהבות קיצונית",
+      "pronunciation_hebrew": "יוּפוֹרְיָה",
+      "example": "A period of market euphoria followed."
+    },
+    {
+      "word": "caution",
+      "lemma": "caution",
+      "level": "B2",
+      "hebrew": "זהירות",
+      "explanation_hebrew": "גישה זהירה ושקולה",
+      "pronunciation_hebrew": "קוֹשְׁן",
+      "example": "He acted with caution."
     }
   ],
   "quiz": [
     {
       "id": "B-q1",
-      "word": "raising",
+      "word": "stewardship",
       "type": "english_to_hebrew",
-      "question": "What does “raising” mean?",
+      "question": "What does “stewardship” mean?",
       "options": [
-        "גִּדּוּל",
-        "מַמָּשׁ",
-        "עֲגָלִים",
-        "בֵּית מִטְבָּחַיִם"
+        "מרוצה",
+        "ניהול אחראי",
+        "תאגיד ענק",
+        "ז'רגון"
       ],
-      "correct_answer": "גִּדּוּל",
-      "explanation_hebrew": "“raising” פירושו גִּדּוּל. טִפּוּחַ וּגְדִילָה שֶׁל בַּעֲלֵי חַיִּים אוֹ יְלָדִים."
+      "correct_answer": "ניהול אחראי",
+      "explanation_hebrew": "stewardship = ניהול אחראי. ניהול או טיפול אחראי במשהו"
     },
     {
       "id": "B-q2",
-      "word": "calves",
+      "word": "conglomerate",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “עֲגָלִים”?",
+      "question": "איזו מילה באנגלית מתאימה ל: “תאגיד ענק”?",
       "options": [
-        "abattoir",
-        "challenge",
-        "calves",
-        "literally"
+        "jargon",
+        "content",
+        "legendary",
+        "conglomerate"
       ],
-      "correct_answer": "calves",
-      "explanation_hebrew": "המילה “calves” פירושה עֲגָלִים. פָּרוֹת צְעִירוֹת."
+      "correct_answer": "conglomerate",
+      "explanation_hebrew": "תאגיד ענק = conglomerate. חברה גדולה המורכבת מעסקים רבים"
     },
     {
       "id": "B-q3",
-      "word": "literally",
+      "word": "jargon",
       "type": "english_to_hebrew",
-      "question": "What does “literally” mean?",
+      "question": "What does “jargon” mean?",
       "options": [
-        "הִזְדַּמְּנוּת",
-        "מַמָּשׁ",
-        "בֵּית מִטְבָּחַיִם",
-        "אֶתְגָּר"
+        "מרוצה",
+        "פוטנציאלי",
+        "אגדי",
+        "ז'רגון"
       ],
-      "correct_answer": "מַמָּשׁ",
-      "explanation_hebrew": "“literally” פירושו מַמָּשׁ. בְּאֹפֶן מְדֻיָּק וּמִלּוּלִי."
+      "correct_answer": "ז'רגון",
+      "explanation_hebrew": "jargon = ז'רגון. מילים מקצועיות שקשה להבין"
     },
     {
       "id": "B-q4",
-      "word": "abattoir",
+      "word": "content",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “בֵּית מִטְבָּחַיִם”?",
+      "question": "איזו מילה באנגלית מתאימה ל: “מרוצה”?",
       "options": [
-        "abattoir",
-        "produced",
-        "challenge",
-        "opportunity"
+        "content",
+        "potential",
+        "legendary",
+        "patient"
       ],
-      "correct_answer": "abattoir",
-      "explanation_hebrew": "המילה “abattoir” פירושה בֵּית מִטְבָּחַיִם. מָקוֹם שֶׁבּוֹ שׁוֹחֲטִים בַּעֲלֵי חַיִּים לְמַאֲכָל."
+      "correct_answer": "content",
+      "explanation_hebrew": "מרוצה = content. שבע רצון ושמח במצב"
     },
     {
       "id": "B-q5",
-      "word": "challenge",
+      "word": "legendary",
       "type": "english_to_hebrew",
-      "question": "What does “challenge” mean?",
+      "question": "What does “legendary” mean?",
       "options": [
-        "אֶתְגָּר",
-        "אִישִׁיּוּת",
-        "הִזְדַּמְּנוּת",
-        "מְיֻצָּר"
+        "להתנגד / להתאפק",
+        "סבלני",
+        "אגדי",
+        "פוטנציאלי"
       ],
-      "correct_answer": "אֶתְגָּר",
-      "explanation_hebrew": "“challenge” פירושו אֶתְגָּר. מְשִׂימָה קָשָׁה שֶׁדּוֹרֶשֶׁת מַאֲמָץ."
+      "correct_answer": "אגדי",
+      "explanation_hebrew": "legendary = אגדי. מפורסם מאוד ונערץ"
     },
     {
       "id": "B-q6",
-      "word": "opportunity",
+      "word": "potential",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “הִזְדַּמְּנוּת”?",
+      "question": "איזו מילה באנגלית מתאימה ל: “פוטנציאלי”?",
       "options": [
-        "opportunity",
-        "released",
-        "produced",
-        "personality"
+        "temptation",
+        "resist",
+        "patient",
+        "potential"
       ],
-      "correct_answer": "opportunity",
-      "explanation_hebrew": "המילה “opportunity” פירושה הִזְדַּמְּנוּת. מַצָּב נוֹחַ לַעֲשׂוֹת מַשֶּׁהוּ."
+      "correct_answer": "potential",
+      "explanation_hebrew": "פוטנציאלי = potential. אפשרי בעתיד"
     },
     {
       "id": "B-q7",
-      "word": "produced",
+      "word": "patient",
       "type": "english_to_hebrew",
-      "question": "What does “produced” mean?",
+      "question": "What does “patient” mean?",
       "options": [
-        "הֵבִין",
-        "מְיֻצָּר",
-        "שֻׁחְרְרוּ",
-        "אִישִׁיּוּת"
+        "להתנגד / להתאפק",
+        "מצטבר",
+        "סבלני",
+        "פיתוי"
       ],
-      "correct_answer": "מְיֻצָּר",
-      "explanation_hebrew": "“produced” פירושו מְיֻצָּר. נַעֲשֶׂה אוֹ נוֹצָר."
+      "correct_answer": "סבלני",
+      "explanation_hebrew": "patient = סבלני. מסוגל לחכות ברוגע"
     },
     {
       "id": "B-q8",
-      "word": "personality",
+      "word": "resist",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “אִישִׁיּוּת”?",
+      "question": "איזו מילה באנגלית מתאימה ל: “להתנגד / להתאפק”?",
       "options": [
-        "released",
-        "personality",
-        "realised",
-        "pupils"
+        "compound",
+        "principal",
+        "temptation",
+        "resist"
       ],
-      "correct_answer": "personality",
-      "explanation_hebrew": "המילה “personality” פירושה אִישִׁיּוּת. הַתְּכוּנוֹת שֶׁמְּאַפְיְנוֹת מִישֶׁהוּ."
+      "correct_answer": "resist",
+      "explanation_hebrew": "להתנגד / להתאפק = resist. לעמוד בפני פיתוי"
     },
     {
       "id": "B-q9",
-      "word": "released",
+      "word": "temptation",
       "type": "english_to_hebrew",
-      "question": "What does “released” mean?",
+      "question": "What does “temptation” mean?",
       "options": [
-        "דּוּכָן זְכִיָּה",
-        "שֻׁחְרְרוּ",
-        "הֵבִין",
-        "תַּלְמִידִים"
+        "מצטבר",
+        "מעריכי",
+        "פיתוי",
+        "קרן"
       ],
-      "correct_answer": "שֻׁחְרְרוּ",
-      "explanation_hebrew": "“released” פירושו שֻׁחְרְרוּ. הֻחְזְרוּ לַחֹפֶשׁ אוֹ נֻתְּנוּ לָלֶכֶת."
+      "correct_answer": "פיתוי",
+      "explanation_hebrew": "temptation = פיתוי. רצון חזק לעשות משהו"
     },
     {
       "id": "B-q10",
-      "word": "realised",
+      "word": "compound",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “הֵבִין”?",
+      "question": "איזו מילה באנגלית מתאימה ל: “מצטבר”?",
       "options": [
-        "podium",
-        "pupils",
-        "realised",
-        "annual"
+        "principal",
+        "compound",
+        "exponential",
+        "assets"
       ],
-      "correct_answer": "realised",
-      "explanation_hebrew": "המילה “realised” פירושה הֵבִין. הִגִּיעַ לְהֲבָנָה פִּתְאוֹמִית."
+      "correct_answer": "compound",
+      "explanation_hebrew": "מצטבר = compound. ריבית שמצטברת על ריבית"
     },
     {
       "id": "B-q11",
-      "word": "pupils",
+      "word": "principal",
       "type": "english_to_hebrew",
-      "question": "What does “pupils” mean?",
+      "question": "What does “principal” mean?",
       "options": [
-        "עַל יְסוֹדִי",
-        "תַּלְמִידִים",
-        "דּוּכָן זְכִיָּה",
-        "שְׁנָתִי"
+        "קרן",
+        "מעריכי",
+        "יוצא דופן",
+        "נכסים"
       ],
-      "correct_answer": "תַּלְמִידִים",
-      "explanation_hebrew": "“pupils” פירושו תַּלְמִידִים. יְלָדִים שֶׁלּוֹמְדִים בְּבֵית סֵפֶר."
+      "correct_answer": "קרן",
+      "explanation_hebrew": "principal = קרן. סכום הכסף המקורי שהושקע"
     },
     {
       "id": "B-q12",
-      "word": "podium",
+      "word": "exponential",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “דּוּכָן זְכִיָּה”?",
+      "question": "איזו מילה באנגלית מתאימה ל: “מעריכי”?",
       "options": [
-        "secondary",
-        "annual",
-        "practical",
-        "podium"
+        "assets",
+        "spectacular",
+        "exponential",
+        "extraordinary"
       ],
-      "correct_answer": "podium",
-      "explanation_hebrew": "המילה “podium” פירושה דּוּכָן זְכִיָּה. מָקוֹם שֶׁל מְנַצְּחִים בְּתַחֲרוּת."
+      "correct_answer": "exponential",
+      "explanation_hebrew": "מעריכי = exponential. גדל במהירות גוברת"
     },
     {
       "id": "B-q13",
-      "word": "annual",
+      "word": "assets",
       "type": "english_to_hebrew",
-      "question": "What does “annual” mean?",
+      "question": "What does “assets” mean?",
       "options": [
-        "עַל יְסוֹדִי",
-        "מַעֲשִׂי",
-        "שְׁנָתִי",
-        "בַּעֲלֵי חַיִּים חַקְלָאִיִּים"
+        "לעקוב אחר",
+        "נכסים",
+        "מרהיב",
+        "יוצא דופן"
       ],
-      "correct_answer": "שְׁנָתִי",
-      "explanation_hebrew": "“annual” פירושו שְׁנָתִי. קוֹרֶה פַּעַם בְּשָׁנָה."
+      "correct_answer": "נכסים",
+      "explanation_hebrew": "assets = נכסים. דברים בעלי ערך שבבעלותך"
     },
     {
       "id": "B-q14",
-      "word": "secondary",
+      "word": "extraordinary",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “עַל יְסוֹדִי”?",
+      "question": "איזו מילה באנגלית מתאימה ל: “יוצא דופן”?",
       "options": [
-        "practical",
-        "livestock",
-        "rearing",
-        "secondary"
+        "track",
+        "extraordinary",
+        "spectacular",
+        "greedy"
       ],
-      "correct_answer": "secondary",
-      "explanation_hebrew": "המילה “secondary” פירושה עַל יְסוֹדִי. שַׁיָּךְ לְבֵית סֵפֶר תִּיכוֹן."
+      "correct_answer": "extraordinary",
+      "explanation_hebrew": "יוצא דופן = extraordinary. חריג ומרשים מאוד"
     },
     {
       "id": "B-q15",
-      "word": "practical",
+      "word": "spectacular",
       "type": "english_to_hebrew",
-      "question": "What does “practical” mean?",
+      "question": "What does “spectacular” mean?",
       "options": [
-        "לָחוּץ",
-        "בַּעֲלֵי חַיִּים חַקְלָאִיִּים",
-        "מַעֲשִׂי",
-        "גִּדּוּל"
+        "חמדן",
+        "מרהיב",
+        "לעקוב אחר",
+        "פחדן / חושש"
       ],
-      "correct_answer": "מַעֲשִׂי",
-      "explanation_hebrew": "“practical” פירושו מַעֲשִׂי. קָשׁוּר לַעֲשִׂיָּה בְּפֹעַל, לֹא רַק לִתְאוֹרְיָה."
+      "correct_answer": "מרהיב",
+      "explanation_hebrew": "spectacular = מרהיב. מרשים במיוחד"
     },
     {
       "id": "B-q16",
-      "word": "livestock",
+      "word": "track",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “בַּעֲלֵי חַיִּים חַקְלָאִיִּים”?",
+      "question": "איזו מילה באנגלית מתאימה ל: “לעקוב אחר”?",
       "options": [
-        "livestock",
-        "rearing",
-        "nervous",
-        "considering"
+        "fearful",
+        "greedy",
+        "excessive",
+        "track"
       ],
-      "correct_answer": "livestock",
-      "explanation_hebrew": "המילה “livestock” פירושה בַּעֲלֵי חַיִּים חַקְלָאִיִּים. חַיּוֹת מֶשֶׁק כְּמוֹ פָּרוֹת וְכִבְשִׂים."
+      "correct_answer": "track",
+      "explanation_hebrew": "לעקוב אחר = track. לעקוב ולשקף מדד"
     },
     {
       "id": "B-q17",
-      "word": "rearing",
+      "word": "greedy",
       "type": "english_to_hebrew",
-      "question": "What does “rearing” mean?",
+      "question": "What does “greedy” mean?",
       "options": [
-        "שׁוֹקֵל",
-        "חַקְלָאוּת",
-        "לָחוּץ",
-        "גִּדּוּל"
+        "חמדן",
+        "מופרז",
+        "פחדן / חושש",
+        "הערכות שווי"
       ],
-      "correct_answer": "גִּדּוּל",
-      "explanation_hebrew": "“rearing” פירושו גִּדּוּל. טִפּוּחַ בַּעֲלֵי חַיִּים עַד לִבְגִירָה."
+      "correct_answer": "חמדן",
+      "explanation_hebrew": "greedy = חמדן. רוצה הרבה יותר מדי"
     },
     {
       "id": "B-q18",
-      "word": "nervous",
+      "word": "fearful",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “לָחוּץ”?",
+      "question": "איזו מילה באנגלית מתאימה ל: “פחדן / חושש”?",
       "options": [
-        "processed",
-        "nervous",
-        "considering",
-        "agriculture"
+        "excessive",
+        "valuations",
+        "fearful",
+        "detached"
       ],
-      "correct_answer": "nervous",
-      "explanation_hebrew": "המילה “nervous” פירושה לָחוּץ. מֻדְאָג אוֹ מָתוּחַ."
+      "correct_answer": "fearful",
+      "explanation_hebrew": "פחדן / חושש = fearful. מלא פחד או חשש"
     },
     {
       "id": "B-q19",
-      "word": "considering",
+      "word": "excessive",
       "type": "english_to_hebrew",
-      "question": "What does “considering” mean?",
+      "question": "What does “excessive” mean?",
       "options": [
-        "שׁוֹקֵל",
-        "חַקְלָאוּת",
-        "נְקֻדַּת מַבָּט",
-        "עֻבַּד"
+        "פאניקה",
+        "מופרז",
+        "הערכות שווי",
+        "מנותק"
       ],
-      "correct_answer": "שׁוֹקֵל",
-      "explanation_hebrew": "“considering” פירושו שׁוֹקֵל. חוֹשֵׁב בִּרְצִינוּת עַל אֶפְשָׁרוּת."
+      "correct_answer": "מופרז",
+      "explanation_hebrew": "excessive = מופרז. יותר מדי, מעבר לסביר"
     },
     {
       "id": "B-q20",
-      "word": "agriculture",
+      "word": "valuations",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “חַקְלָאוּת”?",
+      "question": "איזו מילה באנגלית מתאימה ל: “הערכות שווי”?",
       "options": [
-        "perspective",
-        "proposal",
-        "processed",
-        "agriculture"
+        "indiscriminate",
+        "panic",
+        "valuations",
+        "detached"
       ],
-      "correct_answer": "agriculture",
-      "explanation_hebrew": "המילה “agriculture” פירושה חַקְלָאוּת. עֲבוֹדַת הָאֲדָמָה וְגִדּוּל בַּעֲלֵי חַיִּים."
+      "correct_answer": "valuations",
+      "explanation_hebrew": "הערכות שווי = valuations. קביעת ערכו של נכס"
     },
     {
       "id": "B-q21",
-      "word": "processed",
+      "word": "detached",
       "type": "english_to_hebrew",
-      "question": "What does “processed” mean?",
+      "question": "What does “detached” mean?",
       "options": [
-        "הַצָּעָה",
-        "סַדְנָה",
-        "עֻבַּד",
-        "נְקֻדַּת מַבָּט"
+        "אופוריה",
+        "ללא הבחנה",
+        "פאניקה",
+        "מנותק"
       ],
-      "correct_answer": "עֻבַּד",
-      "explanation_hebrew": "“processed” פירושו עֻבַּד. טֻפַּל אוֹ הֻכְנַס לְתַהֲלִיךְ."
+      "correct_answer": "מנותק",
+      "explanation_hebrew": "detached = מנותק. לא קשור או רחוק מהמציאות"
     },
     {
       "id": "B-q22",
-      "word": "perspective",
+      "word": "panic",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “נְקֻדַּת מַבָּט”?",
+      "question": "איזו מילה באנגלית מתאימה ל: “פאניקה”?",
       "options": [
-        "proposal",
-        "heritage",
-        "perspective",
-        "workshop"
+        "panic",
+        "indiscriminate",
+        "euphoria",
+        "caution"
       ],
-      "correct_answer": "perspective",
-      "explanation_hebrew": "המילה “perspective” פירושה נְקֻדַּת מַבָּט. דֶּרֶךְ שֶׁבָּהּ מִישֶׁהוּ רוֹאֶה דָּבָר."
+      "correct_answer": "panic",
+      "explanation_hebrew": "פאניקה = panic. פחד פתאומי וחזק"
     },
     {
       "id": "B-q23",
-      "word": "proposal",
+      "word": "indiscriminate",
       "type": "english_to_hebrew",
-      "question": "What does “proposal” mean?",
+      "question": "What does “indiscriminate” mean?",
       "options": [
-        "מוֹרֶשֶׁת",
-        "גִּדּוּל",
-        "הַצָּעָה",
-        "סַדְנָה"
+        "זהירות",
+        "ללא הבחנה",
+        "אופוריה",
+        "ניהול אחראי"
       ],
-      "correct_answer": "הַצָּעָה",
-      "explanation_hebrew": "“proposal” פירושו הַצָּעָה. רַעְיוֹן אוֹ תָּכְנִית שֶׁמֻּצָּגֶת."
+      "correct_answer": "ללא הבחנה",
+      "explanation_hebrew": "indiscriminate = ללא הבחנה. נעשה בלי מחשבה או בחירה"
     },
     {
       "id": "B-q24",
-      "word": "workshop",
+      "word": "euphoria",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “סַדְנָה”?",
+      "question": "איזו מילה באנגלית מתאימה ל: “אופוריה”?",
       "options": [
-        "workshop",
-        "raising",
-        "heritage",
-        "calves"
+        "conglomerate",
+        "stewardship",
+        "caution",
+        "euphoria"
       ],
-      "correct_answer": "workshop",
-      "explanation_hebrew": "המילה “workshop” פירושה סַדְנָה. מִפְגָּשׁ לִמּוּדִי מַעֲשִׂי בְּקְבוּצָה."
+      "correct_answer": "euphoria",
+      "explanation_hebrew": "אופוריה = euphoria. תחושת שמחה והתלהבות קיצונית"
     },
     {
       "id": "B-q25",
-      "word": "heritage",
+      "word": "caution",
       "type": "english_to_hebrew",
-      "question": "What does “heritage” mean?",
+      "question": "What does “caution” mean?",
       "options": [
-        "מַמָּשׁ",
-        "מוֹרֶשֶׁת",
-        "גִּדּוּל",
-        "עֲגָלִים"
+        "תאגיד ענק",
+        "ז'רגון",
+        "ניהול אחראי",
+        "זהירות"
       ],
-      "correct_answer": "מוֹרֶשֶׁת",
-      "explanation_hebrew": "“heritage” פירושו מוֹרֶשֶׁת. מָסֹרֶת אוֹ רֶקַע שֶׁעוֹבֵר בֵּין דּוֹרוֹת."
+      "correct_answer": "זהירות",
+      "explanation_hebrew": "caution = זהירות. גישה זהירה ושקולה"
     }
   ]
 }
