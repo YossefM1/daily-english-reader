@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-05",
+  "article_id": "B",
+  "article_title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+  "article_url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o",
+  "article_level": "B",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level B; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "B1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the article mainly trying to do?",
+      "difficulty": "B",
+      "options": [
+        "Rank Berkshire Hathaway's most profitable investments.",
+        "Explain six money lessons ordinary people can draw from Warren Buffett's approach.",
+        "Prove that every investment Buffett made was successful.",
+        "Recommend that beginners copy Buffett's largest individual stock purchases."
+      ],
+      "correct_answer": "Explain six money lessons ordinary people can draw from Warren Buffett's approach.",
+      "explanation_hebrew": "הכתבה מציגה שישה עקרונות מן הגישה של באפט שאנשים רגילים יכולים ליישם ביחסם לכסף ולהשקעות."
+    },
+    {
+      "id": "B2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What did Buffett mean when he said his firm's “favourite holding period is forever”?",
+      "difficulty": "B",
+      "options": [
+        "Investors should never examine a company after buying its shares.",
+        "Every losing investment will eventually recover.",
+        "He generally preferred patient, long-term ownership.",
+        "Berkshire Hathaway was forbidden to sell shares."
+      ],
+      "correct_answer": "He generally preferred patient, long-term ownership.",
+      "explanation_hebrew": "הציטוט מדגיש את העדפתו להשקעות ארוכות טווח ולסבלנות, אף שהכתבה מציינת שהוא גם מכר מניות."
+    },
+    {
+      "id": "B3",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What is compound interest as explained in the article?",
+      "difficulty": "B",
+      "options": [
+        "Interest charged only when an investment loses value",
+        "A fee paid for changing investments frequently",
+        "Interest paid only on the original amount",
+        "Interest earned on both the original money and previously earned interest"
+      ],
+      "correct_answer": "Interest earned on both the original money and previously earned interest",
+      "explanation_hebrew": "ריבית דריבית היא ריבית על הקרן המקורית וגם על הריבית שכבר הצטברה."
+    },
+    {
+      "id": "B4",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What simple investment did Buffett suggest for many other investors?",
+      "difficulty": "B",
+      "options": [
+        "Low-cost index funds that track major market indexes",
+        "A single large investment in Coca-Cola",
+        "Short-term trades in rapidly changing stocks",
+        "Loans to companies that do not publish financial statements"
+      ],
+      "correct_answer": "Low-cost index funds that track major market indexes",
+      "explanation_hebrew": "למשקיעים אחרים, במיוחד חסרי ניסיון, באפט הציע קרנות מדד זולות העוקבות אחר מדדים גדולים."
+    },
+    {
+      "id": "B5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "What does the advice “don't be driven by fear or greed” encourage investors to do?",
+      "difficulty": "B",
+      "options": [
+        "Buy every stock when markets reach record highs.",
+        "Follow other investors as quickly as possible.",
+        "Stay calm, examine fundamentals and resist herd behaviour.",
+        "Avoid all investment during periods of uncertainty."
+      ],
+      "correct_answer": "Stay calm, examine fundamentals and resist herd behaviour.",
+      "explanation_hebrew": "העיקרון מעודד להישאר שקולים, לבחון את יסודות העסק ולא לפעול מתוך פאניקה או אופוריה של ההמון."
+    },
+    {
+      "id": "B6",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "In the article, what does it mean to “live within your means”?",
+      "difficulty": "B",
+      "options": [
+        "Spend less than or no more than you can afford while saving regularly.",
+        "Choose a house that rises in value every year.",
+        "Use investment profits to increase everyday spending.",
+        "Avoid owning a car or eating outside the home."
+      ],
+      "correct_answer": "Spend less than or no more than you can afford while saving regularly.",
+      "explanation_hebrew": "הביטוי מתאר חיים במסגרת היכולת הכלכלית והפרשת כסף באופן קבוע, לא חיקוי של כל פרט באורח חייו של באפט."
+    },
+    {
+      "id": "B7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Use the article's $100 example to explain how compound interest changes the second year's interest.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לציין את הקרן, הריבית בשנה הראשונה והסכום שעליו מחושבת השנה השנייה.",
+      "expected_points": [
+        "$100 earns 10%, producing $10 in the first year",
+        "The second year begins with $110",
+        "Ten percent of $110 produces $11 in the second year"
+      ]
+    },
+    {
+      "id": "B8",
+      "category": "inference",
+      "type": "short_answer",
+      "prompt": "Why does the article warn readers not to copy Buffett's large Coca-Cola bet directly?",
+      "difficulty": "B",
+      "rubric_hebrew": "יש להסביר את ההבדל בין ניסיונו ומשאביו של באפט לבין מצבם של משקיעים רגילים.",
+      "expected_points": [
+        "Buffett already had decades of investing experience",
+        "He had substantial money available to invest",
+        "For less experienced investors he recommended diversified low-cost index funds"
+      ]
+    },
+    {
+      "id": "B9",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise four of Buffett's six money rules and explain the common attitude behind them.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לתאר ארבעה עקרונות ולזהות את הקו המשותף של משמעת, סבלנות ופשטות.",
+      "expected_points": [
+        "Invest only in things you understand",
+        "Be patient and think long term",
+        "Use compound interest",
+        "Keep investing simple",
+        "Resist fear, greed and herd behaviour",
+        "Live within your means and save",
+        "The rules favour disciplined, informed decisions over impulsive ones"
+      ]
+    },
+    {
+      "id": "B10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Which of Buffett's six rules is most useful for a young saver, and why? Use two article details in your answer.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לבחור עיקרון אחד, להסביר את הבחירה ולשלב שתי ראיות מדויקות מן הכתבה.",
+      "expected_points": [
+        "A clearly selected rule",
+        "Two relevant article details or examples",
+        "An explanation of why the rule suits a young saver",
+        "A coherent conclusion"
+      ]
+    }
+  ]
+}

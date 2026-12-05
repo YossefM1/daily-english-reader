@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-05",
+  "article_id": "C",
+  "article_title": "Trump's total backing for Nvidia boss Jensen Huang comes with stark political risk",
+  "article_url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo",
+  "article_level": "C",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level C; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "C1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the article's central argument?",
+      "difficulty": "C",
+      "options": [
+        "Congress has ended all investigations into Nvidia and its board.",
+        "Jensen Huang's testimony unified Republicans behind Trump.",
+        "Trump's defence of Huang exposes tension with Republicans and creates risks for his influence and legacy.",
+        "Nvidia's stock price no longer matters to the US economy."
+      ],
+      "correct_answer": "Trump's defence of Huang exposes tension with Republicans and creates risks for his influence and legacy.",
+      "explanation_hebrew": "הניתוח טוען שהגנת טראמפ על הואנג יוצרת עימות חריג עם רפובליקנים ומסכנת את השפעתו ואת מורשתו."
+    },
+    {
+      "id": "C2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How did some congressional Republicans react to Jensen Huang?",
+      "difficulty": "C",
+      "options": [
+        "They sharply criticised his conduct and possible blindness to chip exports reaching China.",
+        "They immediately accepted Trump's request to end the hearings.",
+        "They praised him as the “Babe Ruth” of American politics.",
+        "They voted to cancel interviews with Commerce Secretary Howard Lutnick."
+      ],
+      "correct_answer": "They sharply criticised his conduct and possible blindness to chip exports reaching China.",
+      "explanation_hebrew": "רפובליקנים כמו בריאן מאסט וג'ון קנדי מתחו ביקורת חריפה ולא יישרו קו עם הגנת טראמפ."
+    },
+    {
+      "id": "C3",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What does “full-throated defence” mean in the article?",
+      "difficulty": "C",
+      "options": [
+        "A carefully neutral statement",
+        "An enthusiastic and forceful public defence",
+        "A legal defence delivered under oath",
+        "A defence limited to economic statistics"
+      ],
+      "correct_answer": "An enthusiastic and forceful public defence",
+      "explanation_hebrew": "הביטוי full-throated מתאר הגנה נלהבת, ברורה ותקיפה, שממנה טראמפ התרחק לזמן קצר."
+    },
+    {
+      "id": "C4",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Why did Trump compare himself with President Herbert Hoover?",
+      "difficulty": "C",
+      "options": [
+        "He wanted Congress to build a monument to Hoover.",
+        "He believed Hoover had created the modern AI industry.",
+        "He planned to copy Hoover's approach to the stock market.",
+        "He said he did not want to preside over a financial collapse like the one associated with Hoover's era."
+      ],
+      "correct_answer": "He said he did not want to preside over a financial collapse like the one associated with Hoover's era.",
+      "explanation_hebrew": "טראמפ הזכיר את הובר כדי להדגיש שאינו רוצה להיות הנשיא המזוהה עם קריסה כלכלית."
+    },
+    {
+      "id": "C5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why does the article treat Republican criticism of Huang as politically significant?",
+      "difficulty": "C",
+      "options": [
+        "Republicans normally fall in line quickly after Trump takes a position.",
+        "Republicans will control Congress next month.",
+        "Huang previously served as a Republican senator.",
+        "The criticism guarantees Nvidia's stock will recover."
+      ],
+      "correct_answer": "Republicans normally fall in line quickly after Trump takes a position.",
+      "explanation_hebrew": "החריגה משמעותית משום שבדרך כלל המפלגה הרפובליקנית מתיישרת במהירות עם עמדות טראמפ."
+    },
+    {
+      "id": "C6",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "In the sentence “their silence is deafening”, what does the phrase suggest?",
+      "difficulty": "C",
+      "options": [
+        "Republicans could not hear questions during the hearing.",
+        "The hearing room's sound system failed.",
+        "The absence of the usual Republican defence of Trump is striking and meaningful.",
+        "Republicans privately agreed to remain silent until the stock market closed."
+      ],
+      "correct_answer": "The absence of the usual Republican defence of Trump is striking and meaningful.",
+      "explanation_hebrew": "הביטוי מדגיש שהיעדר ההגנה הרפובליקנית הרגילה על טראמפ בולט מאוד ובעל משמעות פוליטית."
+    },
+    {
+      "id": "C7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Give two reasons the article says Trump views Nvidia and Huang as essential.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לציין שתי סיבות מן הניתוח, לא השערות חיצוניות.",
+      "expected_points": [
+        "Trump sees AI as essential to long-term US economic expansion",
+        "He sees Nvidia as essential to the US AI industry",
+        "He sees Huang as essential to Nvidia",
+        "Nvidia's share price affects wider US stock indexes",
+        "Trump treats market performance as part of his political legacy"
+      ]
+    },
+    {
+      "id": "C8",
+      "category": "inference",
+      "type": "short_answer",
+      "prompt": "Why is a quick end to congressional scrutiny of Huang unlikely?",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לשלב צעדי פיקוח מתוכננים ואת האפשרות לשיתוף פעולה דו־מפלגתי.",
+      "expected_points": [
+        "The Senate Banking Committee plans to interview Commerce Secretary Howard Lutnick",
+        "The committee is considering subpoenas for Nvidia board members",
+        "Democrats taking control of Congress promise robust oversight",
+        "Some Republicans also appear willing to continue scrutiny"
+      ]
+    },
+    {
+      "id": "C9",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise the competing explanations for Trump's continued support of Huang and Nvidia.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש להציג הן את ההסבר שטראמפ עצמו נותן והן את טענות הדמוקרטים, תוך ציון ההכחשה.",
+      "expected_points": [
+        "Trump links Nvidia to AI leadership, economic growth and stock-market stability",
+        "He fears the political legacy of a financial collapse",
+        "Democrats point to Nvidia donations and Trump-family stock ownership",
+        "Trump and the White House deny any conflict of interest"
+      ]
+    },
+    {
+      "id": "C10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Evaluate the article's claim that Trump's support for Huang could weaken his final two years in office. Use at least three pieces of evidence.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש להציג הערכה מנומקת הנשענת על שלוש ראיות מן הכתבה ולשקול גם טיעון נגדי.",
+      "expected_points": [
+        "A clear evaluation of the claim",
+        "Evidence from Republican criticism or lack of defence",
+        "Evidence about continuing congressional oversight",
+        "Evidence about Trump's need for goodwill or bipartisan co-operation",
+        "Recognition of his insulation from another election or another counterpoint",
+        "A logical conclusion"
+      ]
+    }
+  ]
+}

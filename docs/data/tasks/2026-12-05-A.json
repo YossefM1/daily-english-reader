@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-05",
+  "article_id": "A",
+  "article_title": "Trump posthumously pardons jazz legend Billie Holiday",
+  "article_url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo",
+  "article_level": "A",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level A; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "A1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the main news reported in the article?",
+      "difficulty": "A",
+      "options": [
+        "Donald Trump granted Billie Holiday a posthumous pardon for her 1947 federal conviction.",
+        "Billie Holiday received a new Grammy Award for Strange Fruit.",
+        "New York City restored Billie Holiday's nightclub licence.",
+        "The Justice Department reopened Billie Holiday's 1947 trial."
+      ],
+      "correct_answer": "Donald Trump granted Billie Holiday a posthumous pardon for her 1947 federal conviction.",
+      "explanation_hebrew": "האירוע המרכזי הוא החנינה שלאחר המוות שהעניק טראמפ לבילי הולידיי בגין הרשעתה הפדרלית מ־1947."
+    },
+    {
+      "id": "A2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What sentence did Billie Holiday receive for the 1947 narcotics possession charge?",
+      "difficulty": "A",
+      "options": [
+        "Six months of community service",
+        "One year and one day in prison",
+        "A lifetime ban from recording music",
+        "Three years in a New York prison"
+      ],
+      "correct_answer": "One year and one day in prison",
+      "explanation_hebrew": "לפי הכתבה, ההרשעה הסתיימה בעונש של שנה ויום אחד בכלא."
+    },
+    {
+      "id": "A3",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What does “posthumous” mean in the phrase “posthumous pardon”?",
+      "difficulty": "A",
+      "options": [
+        "Granted after a new trial",
+        "Granted by a future president",
+        "Granted after the person has died",
+        "Granted only to famous musicians"
+      ],
+      "correct_answer": "Granted after the person has died",
+      "explanation_hebrew": "המילה posthumous פירושה דבר שניתן או מתרחש לאחר מותו של האדם."
+    },
+    {
+      "id": "A4",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why does the article describe Holiday's pardon as “mostly symbolic”?",
+      "difficulty": "A",
+      "options": [
+        "Her conviction was issued by a state rather than the federal government.",
+        "The pardon applies only to her music royalties.",
+        "The president does not have authority over federal convictions.",
+        "She died decades ago, so no remaining punishment can practically be ended."
+      ],
+      "correct_answer": "She died decades ago, so no remaining punishment can practically be ended.",
+      "explanation_hebrew": "החנינה מסמלת מחילה משפטית, אך הולידיי נפטרה ב־1959 ולכן אין עוד עונש מעשי שניתן להפסיק."
+    },
+    {
+      "id": "A5",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What happened to Holiday's career after her 1947 conviction?",
+      "difficulty": "A",
+      "options": [
+        "She became director of a New York nightclub.",
+        "She was barred from performing in New York City nightclubs.",
+        "She stopped recording music permanently.",
+        "She moved to West Virginia to teach jazz."
+      ],
+      "correct_answer": "She was barred from performing in New York City nightclubs.",
+      "explanation_hebrew": "הכתבה מציינת שלאחר ההרשעה נאסר עליה להופיע במועדוני הלילה של ניו יורק."
+    },
+    {
+      "id": "A6",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Why was Strange Fruit especially significant?",
+      "difficulty": "A",
+      "options": [
+        "It described racist lynching and became an influential protest song.",
+        "It was written to celebrate the end of racial segregation.",
+        "It was Holiday's first recording in the 1930s.",
+        "It persuaded radio stations to end their blacklists."
+      ],
+      "correct_answer": "It described racist lynching and became an influential protest song.",
+      "explanation_hebrew": "השיר תיאר לינץ' גזעני והפך לשיר מחאה משפיע בתקופת זכויות האזרח ומעבר לה."
+    },
+    {
+      "id": "A7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Give two achievements Billie Holiday received after her death.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לציין שני הישגים מפורשים מן הכתבה.",
+      "expected_points": [
+        "She won four Grammy Awards after her death",
+        "She was inducted into the Rock & Roll Hall of Fame",
+        "Time magazine named Strange Fruit the song of the century in 1999"
+      ]
+    },
+    {
+      "id": "A8",
+      "category": "inference",
+      "type": "short_answer",
+      "prompt": "How did the reaction to Strange Fruit show the racial tensions of its time?",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לקשור בין תוכן השיר, ההפרדה הגזעית והתגובות הציבוריות שנזכרו.",
+      "expected_points": [
+        "The song described a racist lynching",
+        "It was released during racial segregation in the United States",
+        "Several radio stations blacklisted it",
+        "Holiday faced hecklers at performances"
+      ]
+    },
+    {
+      "id": "A9",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise the connection between Holiday's 1947 conviction, its effect on her life, and Trump's 2026 pardon.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש להציג את רצף האירועים בקצרה וללא הוספת עובדות.",
+      "expected_points": [
+        "Holiday was convicted of possessing narcotics in 1947",
+        "She served one year and one day and was barred from New York City nightclubs",
+        "Trump granted a posthumous pardon nearly 70 years after her death",
+        "The pardon is largely symbolic"
+      ]
+    },
+    {
+      "id": "A10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Do symbolic posthumous pardons still have value? Support your view with evidence from Holiday's story.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש להביע עמדה ברורה ולבסס אותה לפחות בשתי עובדות מן הכתבה.",
+      "expected_points": [
+        "A clear opinion",
+        "Reference to the age and practical effect of the conviction or pardon",
+        "Reference to Holiday's cultural importance or the career consequences of the conviction",
+        "A logical explanation connecting evidence to the opinion"
+      ]
+    }
+  ]
+}
