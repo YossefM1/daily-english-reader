@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-06",
+  "article_id": "B",
+  "article_title": "Do you need a back-up bank account? Why millions of people already have one",
+  "article_url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo",
+  "article_level": "B",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level B; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "B1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the article mainly about?",
+      "difficulty": "B",
+      "options": [
+        "Why every UK adult is legally required to hold two current accounts.",
+        "How different people use multiple bank accounts for budgeting, independence and access during outages.",
+        "Why online banks are replacing every traditional High Street bank.",
+        "How cyber-attacks have already frozen half of all UK current accounts."
+      ],
+      "correct_answer": "How different people use multiple bank accounts for budgeting, independence and access during outages.",
+      "explanation_hebrew": "הכתבה בוחנת כיצד אנשים משתמשים בכמה חשבונות לצורכי תקציב, עצמאות וגיבוי בעת תקלה."
+    },
+    {
+      "id": "B2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "According to the Kroo Bank research, what proportion of UK adults aged 25 to 64 have more than one current account?",
+      "difficulty": "B",
+      "options": [
+        "About one quarter",
+        "Exactly one third",
+        "49%",
+        "Nearly three quarters"
+      ],
+      "correct_answer": "49%",
+      "explanation_hebrew": "המחקר המצוטט מצא של־49% מן המבוגרים בבריטניה בגילים 25–64 יש יותר מחשבון עו״ש אחד."
+    },
+    {
+      "id": "B3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How do Joe Wakelin and his wife divide their two joint accounts?",
+      "difficulty": "B",
+      "options": [
+        "One is for holidays and the other for investments.",
+        "One is for cyber insurance and the other for taxes.",
+        "One receives salaries and the other holds only emergency cash.",
+        "One covers fixed household costs and the other covers variable spending."
+      ],
+      "correct_answer": "One covers fixed household costs and the other covers variable spending.",
+      "explanation_hebrew": "חשבון משותף אחד מיועד להוצאות קבועות, והשני להוצאות משתנות כמו מזון, דלק ובילויים."
+    },
+    {
+      "id": "B4",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What does Joe mean when he says “every pound has a purpose”?",
+      "difficulty": "B",
+      "options": [
+        "Money is assigned to clear spending or saving categories",
+        "Every banknote must remain in the same account",
+        "All income should be spent before the month ends",
+        "Only joint accounts can be used for household purchases"
+      ],
+      "correct_answer": "Money is assigned to clear spending or saving categories",
+      "explanation_hebrew": "הכוונה היא שכל חלק מן הכסף משויך למטרה מוגדרת בתקציב, בחיסכון או בהוצאות."
+    },
+    {
+      "id": "B5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why does Kara Gammell say simply opening a second account is not enough for an outage?",
+      "difficulty": "B",
+      "options": [
+        "Second accounts cannot hold emergency money.",
+        "The account must be with the same bank as the first.",
+        "You need money in it and a practical way to spend that money.",
+        "Banks close unused accounts whenever an IT problem occurs."
+      ],
+      "correct_answer": "You need money in it and a practical way to spend that money.",
+      "explanation_hebrew": "חשבון גיבוי מועיל רק אם יש בו כסף ואמצעי שימוש, כגון כרטיס חיוב."
+    },
+    {
+      "id": "B6",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why does Robert Medhurst prefer only two accounts?",
+      "difficulty": "B",
+      "options": [
+        "He thinks too many transfers can become confusing, while two accounts give him both branch access and digital budgeting tools.",
+        "His student account prohibits him from opening more accounts.",
+        "He keeps all spending in one account and never uses budgeting pots.",
+        "He believes online banking cannot provide any useful features."
+      ],
+      "correct_answer": "He thinks too many transfers can become confusing, while two accounts give him both branch access and digital budgeting tools.",
+      "explanation_hebrew": "רוברט מעדיף פשטות: חשבון מסורתי לסניף ומזומן, וחשבון מקוון לכלי תקציב דיגיטליים."
+    },
+    {
+      "id": "B7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Describe Amina Reece's system for organising her variable self-employed income.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לתאר את סוגי החשבונות ואת חלוקת ההכנסה לפי התקציב.",
+      "expected_points": [
+        "A dedicated income account",
+        "A separate account for bills and expenses",
+        "An everyday spending account",
+        "Savings and investment accounts",
+        "She distributes money between the pots whenever she is paid"
+      ]
+    },
+    {
+      "id": "B8",
+      "category": "inference",
+      "type": "short_answer",
+      "prompt": "What advantage and what difficulty does Amina experience with multiple accounts?",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לציין יתרון אחד וקושי אחד מן הכתבה.",
+      "expected_points": [
+        "The accounts help her put her budget into practice and organise spending",
+        "The system requires discipline",
+        "Unexpected costs can force urgent transfers",
+        "She may later find too little money left in everyday spending"
+      ]
+    },
+    {
+      "id": "B9",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Compare Joe, Amina and Robert's reasons for using multiple bank accounts.",
+      "difficulty": "B",
+      "rubric_hebrew": "תשובה טובה תזהה את המטרות המשותפות ואת ההבדלים במספר החשבונות ובהעדפות.",
+      "expected_points": [
+        "Joe separates fixed, variable and personal spending",
+        "Amina organises variable income and values outage protection",
+        "Robert prefers two accounts for simplicity",
+        "Robert combines a traditional branch bank with an online bank's budgeting tools",
+        "All three use separation to make money easier to track"
+      ]
+    },
+    {
+      "id": "B10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Would a second bank account improve your financial resilience? Evaluate the idea using at least three details from the article.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש להציג עמדה מנומקת, להתייחס ליתרונות ולחסרונות ולהשתמש בשלוש ראיות מן הכתבה.",
+      "expected_points": [
+        "A clear conclusion",
+        "Consideration of access during outages or cyber incidents",
+        "Consideration of budgeting or financial independence",
+        "Recognition that the account needs money and a payment method",
+        "Recognition of complexity, transfers or loss of oversight"
+      ]
+    }
+  ]
+}

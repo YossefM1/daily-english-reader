@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-06",
+  "article_id": "C",
+  "article_title": "The battle to boost children's speaking skills in the age of screens",
+  "article_url": "https://www.bbc.co.uk/news/articles/ck987pe8y623o",
+  "article_level": "C",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level C; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "C1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What central debate does the article explore?",
+      "difficulty": "C",
+      "options": [
+        "Whether schools should replace speaking lessons with social-media production.",
+        "Whether England should remove every form of classroom assessment.",
+        "How schools can strengthen children's speaking and listening amid screen use, and how the proposed assessment should work.",
+        "Why private schools have stopped offering debating clubs."
+      ],
+      "correct_answer": "How schools can strengthen children's speaking and listening amid screen use, and how the proposed assessment should work.",
+      "explanation_hebrew": "הכתבה עוסקת בחיזוק מיומנויות דיבור והקשבה בעידן המסכים ובמחלוקת סביב הערכתן בכיתה ו'."
+    },
+    {
+      "id": "C2",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What does “oracy” mean in the article?",
+      "difficulty": "C",
+      "options": [
+        "The ability to communicate through speaking and listening",
+        "The ability to edit and publish short videos",
+        "The ability to pass written grammar tests",
+        "The ability to use educational artificial intelligence"
+      ],
+      "correct_answer": "The ability to communicate through speaking and listening",
+      "explanation_hebrew": "oracy מוגדרת בכתבה כיכולת לתקשר באמצעות דיבור והקשבה."
+    },
+    {
+      "id": "C3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What will England's new curriculum introduce?",
+      "difficulty": "C",
+      "options": [
+        "A complete ban on phones in every subject",
+        "A national debating club for private schools only",
+        "Daily social-media lessons led by communication coaches",
+        "An oracy aim in every subject and a Year 6 speaking-and-listening assessment"
+      ],
+      "correct_answer": "An oracy aim in every subject and a Year 6 speaking-and-listening assessment",
+      "explanation_hebrew": "התוכנית כוללת יעד אוריינות בעל־פה בכל מקצוע והערכת דיבור והקשבה בכיתה ו'."
+    },
+    {
+      "id": "C4",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why does Susie Ashfield prefer a school play to making polished TikTok videos for developing communication?",
+      "difficulty": "C",
+      "options": [
+        "Plays require children to memorise government policy.",
+        "A live play gives more opportunity to fail, practise resilience and learn deeply.",
+        "TikTok videos never involve creativity or audience awareness.",
+        "School plays remove the need to speak to other people."
+      ],
+      "correct_answer": "A live play gives more opportunity to fail, practise resilience and learn deeply.",
+      "explanation_hebrew": "לדבריה, מופע חי כולל סיכון אמיתי לכישלון ולכן מפתח עמידות ולמידה עמוקה יותר מסרטון ערוך."
+    },
+    {
+      "id": "C5",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How did St Mary's change its “oracy assemblies”?",
+      "difficulty": "C",
+      "options": [
+        "Children sit in circles and discuss questions instead of only listening to a teacher.",
+        "Parents lead the assembly through Facebook from home.",
+        "Pupils watch communication videos without speaking.",
+        "Only weekly certificate winners are allowed to participate."
+      ],
+      "correct_answer": "Children sit in circles and discuss questions instead of only listening to a teacher.",
+      "explanation_hebrew": "באספות הילדים יושבים במעגלים, שוקלים שאלות ומציגים דעות במקום רק להאזין למורה."
+    },
+    {
+      "id": "C6",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What does Amanda Moorghen mean by the need to “hash things out”?",
+      "difficulty": "C",
+      "options": [
+        "Repeat strong opinions without listening",
+        "Use algorithms to select the most popular view",
+        "Discuss differences openly in order to reach understanding",
+        "Convert spoken debates into written examinations"
+      ],
+      "correct_answer": "Discuss differences openly in order to reach understanding",
+      "explanation_hebrew": "הביטוי מתאר דיון פתוח בהבדלים ובטיעונים כדי לברר אותם ולהגיע להבנה."
+    },
+    {
+      "id": "C7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Give three methods St Mary's uses to improve pupils' speaking and listening.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לציין שלוש יוזמות קונקרטיות מן הכתבה.",
+      "expected_points": [
+        "Teatime-talk questions for families",
+        "Weekly oracy-superstar certificates",
+        "Speaking competitions",
+        "Oracy assemblies with circle discussions",
+        "Annual oracy assessment in reports to parents"
+      ]
+    },
+    {
+      "id": "C8",
+      "category": "inference",
+      "type": "short_answer",
+      "prompt": "How can screen use both help and hinder children's communication, according to the article?",
+      "difficulty": "C",
+      "rubric_hebrew": "יש להציג לפחות יתרון אחד וחיסרון אחד מן העמדות השונות.",
+      "expected_points": [
+        "Making videos can build presentation, creativity and audience awareness",
+        "Interactive messaging can resemble dialogue",
+        "AI may serve as a useful conversation partner",
+        "Rehearsed and edited content can create pressure to be perfect",
+        "Heavy screen use can replace face-to-face conversation",
+        "Algorithms may encourage polarised speaking"
+      ]
+    },
+    {
+      "id": "C9",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise the arguments for and against the proposed Year 6 oracy assessment.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש להציג את מטרת ההערכה, התמיכה בה והחששות מפני עומס ולחץ.",
+      "expected_points": [
+        "Supporters want every child to develop confidence in speaking and listening",
+        "The pandemic and screen use created communication challenges",
+        "Critics question why intervention comes so late",
+        "Experts warn against high-stakes accountability",
+        "School leaders fear workload and assessment pressure",
+        "The government says it will use ordinary classroom activities rather than another high-stakes exam"
+      ]
+    },
+    {
+      "id": "C10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Should schools make oracy a foundation of every lesson? Evaluate the proposal using evidence from at least three voices or examples in the article.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש להציג עמדה מאוזנת, לשלב שלוש ראיות שונות ולהתייחס גם למגבלה או טיעון נגדי.",
+      "expected_points": [
+        "A clear position",
+        "Evidence from St Mary's changes or parent feedback",
+        "Evidence from Ashfield, Mehmet, Moorghen or Wegerif",
+        "Consideration of screen use's benefits and harms",
+        "Consideration of assessment workload or accountability concerns",
+        "A reasoned conclusion"
+      ]
+    }
+  ]
+}

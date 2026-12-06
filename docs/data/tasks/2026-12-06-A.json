@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-06",
+  "article_id": "A",
+  "article_title": "Surfer dies in shark attack in eastern Australia",
+  "article_url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo",
+  "article_level": "A",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level A; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "A1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the main event reported in the article?",
+      "difficulty": "A",
+      "options": [
+        "A young surfer died after a shark attack near Handkerchief Beach in New South Wales.",
+        "Australian authorities reopened every beach after a missing surfer was found safe.",
+        "A shark damaged a boat during a rescue mission near Sydney Harbour.",
+        "Scientists announced that shark attacks in Australia had sharply decreased."
+      ],
+      "correct_answer": "A young surfer died after a shark attack near Handkerchief Beach in New South Wales.",
+      "explanation_hebrew": "הכתבה מדווחת על מותו של גולש צעיר לאחר תקיפת כריש ליד חוף Handkerchief בניו סאות' ויילס."
+    },
+    {
+      "id": "A2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What did search teams find after the surfer disappeared?",
+      "difficulty": "A",
+      "options": [
+        "A complete surfboard and a live shark",
+        "Human remains and part of the man's surfboard",
+        "The man on a beach 400km north of Sydney",
+        "Only clothing belonging to another swimmer"
+      ],
+      "correct_answer": "Human remains and part of the man's surfboard",
+      "explanation_hebrew": "במהלך החיפוש נמצאו שרידי אדם וגם חלק מגלשן שהיה שייך לנעדר."
+    },
+    {
+      "id": "A3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What did local mayor Matthew Hatcher ask people to do?",
+      "difficulty": "A",
+      "options": [
+        "Return to the water only in groups",
+        "Help police search from boats",
+        "Respect the beach closures and stay out of the water",
+        "Move all surfing activities to Sydney Harbour"
+      ],
+      "correct_answer": "Respect the beach closures and stay out of the water",
+      "explanation_hebrew": "ראש העיר ביקש מן הציבור לכבד את סגירת החופים ולהישאר מחוץ למים."
+    },
+    {
+      "id": "A4",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "In the report, what does “had not resurfaced” mean?",
+      "difficulty": "A",
+      "options": [
+        "Had not repaired his surfboard",
+        "Had not returned to the beach by car",
+        "Had not answered a phone call",
+        "Had not come back above the surface of the water"
+      ],
+      "correct_answer": "Had not come back above the surface of the water",
+      "explanation_hebrew": "בהקשר של התקיפה, resurfaced פירושו עלה שוב מעל פני המים."
+    },
+    {
+      "id": "A5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why were several beaches closed after the attack?",
+      "difficulty": "A",
+      "options": [
+        "To reduce danger while police continued searching the area",
+        "To prepare for a national surfing competition",
+        "Because heavy rain had damaged every access road",
+        "To allow scientists to count the coastal population"
+      ],
+      "correct_answer": "To reduce danger while police continued searching the area",
+      "explanation_hebrew": "הסגירות נועדו לשמור על בטיחות הציבור בזמן שהמשטרה המשיכה לסרוק את האזור."
+    },
+    {
+      "id": "A6",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Which change may partly explain the higher number of recorded shark incidents?",
+      "difficulty": "A",
+      "options": [
+        "Australia's coastal population has become smaller.",
+        "Fewer people now take part in water sports.",
+        "Better data collection and more people spending time in the ocean",
+        "Sharks no longer respond to environmental conditions."
+      ],
+      "correct_answer": "Better data collection and more people spending time in the ocean",
+      "explanation_hebrew": "המומחים מזכירים איסוף נתונים טוב יותר, גידול באוכלוסיית החוף, יותר ספורט ימי וחליפות שמאפשרות שהייה ארוכה במים."
+    },
+    {
+      "id": "A7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "What sequence of events led emergency services to begin the search at Handkerchief Beach?",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לתאר בקצרה את הדיווח, זמן ההזעקה והחיפוש שבא בעקבותיו.",
+      "expected_points": [
+        "A man in his 20s went missing early on Sunday",
+        "Reports said a surfer had been attacked and had not resurfaced",
+        "Emergency services were called at about 7:40am",
+        "A search and rescue mission followed"
+      ]
+    },
+    {
+      "id": "A8",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise the immediate response to the Narooma attack in two or three sentences.",
+      "difficulty": "A",
+      "rubric_hebrew": "תשובה טובה תכלול את החיפוש, הממצאים וסגירת החופים.",
+      "expected_points": [
+        "Police and emergency services searched the area",
+        "Human remains and part of the surfboard were found",
+        "Handkerchief Beach and several other beaches were closed",
+        "The mayor urged people to stay out of the water"
+      ]
+    },
+    {
+      "id": "A9",
+      "category": "inference",
+      "type": "short_answer",
+      "prompt": "Why does the article caution readers against assuming that rising incident numbers mean only that sharks are attacking more often?",
+      "difficulty": "A",
+      "rubric_hebrew": "יש להסביר שהנתונים מושפעים גם מאיסוף מידע ומהתנהגות אנושית.",
+      "expected_points": [
+        "Data collection has improved",
+        "The coastal population has grown",
+        "Participation in water sports has increased",
+        "Thicker wetsuits let swimmers remain in the ocean longer"
+      ]
+    },
+    {
+      "id": "A10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Was closing several beaches a reasonable response? Give a reason using evidence from the article.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש להביע עמדה ברורה ולבסס אותה לפחות בשתי עובדות מן הדיווח.",
+      "expected_points": [
+        "A clear opinion",
+        "Reference to the fatal attack or continuing search",
+        "Reference to other recent attacks or the mayor's warning",
+        "A logical connection between the evidence and the conclusion"
+      ]
+    }
+  ]
+}
