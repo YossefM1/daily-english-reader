@@ -1,0 +1,600 @@
+{
+  "date": "2026-12-06",
+  "id": "A",
+  "level": "A",
+  "level_label": "A — Easier English",
+  "title": "Surfer dies in shark attack in eastern Australia",
+  "source": "BBC",
+  "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo",
+  "published_at": "2026-12-06T01:45:06+00:00",
+  "age_hours_at_selection": 0.46,
+  "word_count": 523,
+  "generated_at": "2026-12-06T02:12:58.102667+00:00",
+  "difficulty_reason": "סיפור חדשות קצר וישיר עם מבנה ברור, אוצר מילים B1/B2 ורקע ידע נמוך.",
+  "settings": {
+    "source_mode": "BBC-only",
+    "freshness_limit_hours": 12.0,
+    "history_exclusion": true,
+    "vocabulary_count": 25,
+    "quiz_enabled": true
+  },
+  "words": [
+    {
+      "word": "attacked",
+      "lemma": "attack",
+      "level": "B1",
+      "hebrew": "תקף",
+      "explanation_hebrew": "פגע במישהו בצורה אלימה",
+      "pronunciation_hebrew": "אֶטֵקְט",
+      "example": "A shark attacked the surfer near the beach."
+    },
+    {
+      "word": "missing",
+      "lemma": "missing",
+      "level": "B1",
+      "hebrew": "נעדר",
+      "explanation_hebrew": "חסר, לא נמצא במקום שבו ציפו לו",
+      "pronunciation_hebrew": "מִיסִינְג",
+      "example": "A man went missing from the beach on Sunday."
+    },
+    {
+      "word": "resurfaced",
+      "lemma": "resurface",
+      "level": "B2",
+      "hebrew": "צף מחדש",
+      "explanation_hebrew": "עלה שוב אל פני המים",
+      "pronunciation_hebrew": "רִיסֶרְפֵייסְט",
+      "example": "The diver resurfaced after two minutes underwater."
+    },
+    {
+      "word": "remains",
+      "lemma": "remains",
+      "level": "B2",
+      "hebrew": "שרידים",
+      "explanation_hebrew": "חלקים שנותרו, לרוב של גוף",
+      "pronunciation_hebrew": "רִימֵיינְז",
+      "example": "Human remains were found during the search."
+    },
+    {
+      "word": "subsequent",
+      "lemma": "subsequent",
+      "level": "C1",
+      "hebrew": "שלאחר מכן",
+      "explanation_hebrew": "שבא או קרה מאוחר יותר",
+      "pronunciation_hebrew": "סַבְּסִיקְוֶונְט",
+      "example": "A subsequent search found part of the surfboard."
+    },
+    {
+      "word": "rescue",
+      "lemma": "rescue",
+      "level": "B1",
+      "hebrew": "חילוץ",
+      "explanation_hebrew": "פעולה להצלת אדם מסכנה",
+      "pronunciation_hebrew": "רֶסְקְיוּ",
+      "example": "The rescue mission continued through the night."
+    },
+    {
+      "word": "belonging",
+      "lemma": "belong",
+      "level": "B1",
+      "hebrew": "השייך ל־",
+      "explanation_hebrew": "שהוא קניינו של מישהו",
+      "pronunciation_hebrew": "בִּילוֹנְגִינְג",
+      "example": "They found a surfboard belonging to the man."
+    },
+    {
+      "word": "occurred",
+      "lemma": "occur",
+      "level": "B2",
+      "hebrew": "התרחש",
+      "explanation_hebrew": "קרה",
+      "pronunciation_hebrew": "אוֹקֶרְד",
+      "example": "Four attacks occurred in just two days."
+    },
+    {
+      "word": "injured",
+      "lemma": "injure",
+      "level": "B1",
+      "hebrew": "פצוע",
+      "explanation_hebrew": "נפגע בגופו",
+      "pronunciation_hebrew": "אִינְגַ'רְד",
+      "example": "Two people were seriously injured in the attack."
+    },
+    {
+      "word": "precipitated",
+      "lemma": "precipitate",
+      "level": "C1",
+      "hebrew": "זורז",
+      "explanation_hebrew": "גרם למשהו לקרות מהר יותר",
+      "pronunciation_hebrew": "פְּרִיסִיפִּיטֵייטֶד",
+      "example": "The attacks were precipitated by environmental conditions."
+    },
+    {
+      "word": "critical",
+      "lemma": "critical",
+      "level": "B2",
+      "hebrew": "אנוש",
+      "explanation_hebrew": "חמור מאוד, מסכן חיים",
+      "pronunciation_hebrew": "קְרִיטִיקַל",
+      "example": "The boy was taken to hospital in critical condition."
+    },
+    {
+      "word": "bitten",
+      "lemma": "bite",
+      "level": "B2",
+      "hebrew": "נשוך",
+      "explanation_hebrew": "שננשך על ידי שיניים",
+      "pronunciation_hebrew": "בִּיטֵן",
+      "example": "His board was bitten by a shark."
+    },
+    {
+      "word": "sustained",
+      "lemma": "sustain",
+      "level": "C1",
+      "hebrew": "ספג",
+      "explanation_hebrew": "קיבל או ספג (פציעה)",
+      "pronunciation_hebrew": "סַסְטֵיינְד",
+      "example": "The surfer sustained a wound to his chest."
+    },
+    {
+      "word": "wound",
+      "lemma": "wound",
+      "level": "B1",
+      "hebrew": "פצע",
+      "explanation_hebrew": "פגיעה בעור או בגוף",
+      "pronunciation_hebrew": "ווּנְד",
+      "example": "She cleaned the wound before the doctor arrived."
+    },
+    {
+      "word": "involved",
+      "lemma": "involve",
+      "level": "B2",
+      "hebrew": "מעורב",
+      "explanation_hebrew": "לקח חלק או היה קשור למשהו",
+      "pronunciation_hebrew": "אִינְווֹלְבְד",
+      "example": "The attacks were thought to have involved bull sharks."
+    },
+    {
+      "word": "amputated",
+      "lemma": "amputate",
+      "level": "C1",
+      "hebrew": "נקטע",
+      "explanation_hebrew": "הוסר בניתוח (איבר מהגוף)",
+      "pronunciation_hebrew": "אַמְפְּיוּטֵייטֶד",
+      "example": "One of her arms was amputated after the bite."
+    },
+    {
+      "word": "suffered",
+      "lemma": "suffer",
+      "level": "B2",
+      "hebrew": "סבל",
+      "explanation_hebrew": "חווה כאב, פגיעה או נזק",
+      "pronunciation_hebrew": "סַפֶרְד",
+      "example": "She suffered multiple bites on her arms and legs."
+    },
+    {
+      "word": "multiple",
+      "lemma": "multiple",
+      "level": "B2",
+      "hebrew": "מרובים",
+      "explanation_hebrew": "רבים, יותר מאחד",
+      "pronunciation_hebrew": "מַלְטִיפְּל",
+      "example": "He had multiple injuries after the accident."
+    },
+    {
+      "word": "extreme",
+      "lemma": "extreme",
+      "level": "B1",
+      "hebrew": "קיצוני",
+      "explanation_hebrew": "גדול או חזק מאוד",
+      "pronunciation_hebrew": "אֶקְסְטְרִים",
+      "example": "She lost an extreme amount of blood."
+    },
+    {
+      "word": "induced",
+      "lemma": "induce",
+      "level": "C1",
+      "hebrew": "מושרה",
+      "explanation_hebrew": "שנגרם בכוונה על ידי רופאים",
+      "pronunciation_hebrew": "אִינְדְיוּסְט",
+      "example": "She was placed in an induced coma for ten days."
+    },
+    {
+      "word": "twisted",
+      "lemma": "twist",
+      "level": "B2",
+      "hebrew": "פיתל",
+      "explanation_hebrew": "סובב או עיקם בכוח",
+      "pronunciation_hebrew": "טְוִויסְטֶד",
+      "example": "She twisted herself around to fight back."
+    },
+    {
+      "word": "issued",
+      "lemma": "issue",
+      "level": "B2",
+      "hebrew": "הוּצא",
+      "explanation_hebrew": "ניתן או פורסם באופן רשמי",
+      "pronunciation_hebrew": "אִישׁוּד",
+      "example": "A rare order was issued to catch the shark."
+    },
+    {
+      "word": "gradually",
+      "lemma": "gradually",
+      "level": "B2",
+      "hebrew": "בהדרגה",
+      "explanation_hebrew": "לאט לאט, שלב אחר שלב",
+      "pronunciation_hebrew": "גְּרַדְ'וּאַלִי",
+      "example": "Shark incidents have gradually increased over time."
+    },
+    {
+      "word": "coastal",
+      "lemma": "coastal",
+      "level": "B2",
+      "hebrew": "חופי",
+      "explanation_hebrew": "הקשור לאזור שליד הים",
+      "pronunciation_hebrew": "קוֹאַסְטַל",
+      "example": "A growing coastal population lives near the sea."
+    },
+    {
+      "word": "compounding",
+      "lemma": "compound",
+      "level": "C1",
+      "hebrew": "מצטבר",
+      "explanation_hebrew": "מתווסף ומגביר השפעה קיימת",
+      "pronunciation_hebrew": "קוֹמְפַּאוּנְדִינְג",
+      "example": "Several compounding factors explain the higher numbers."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "A-q1",
+      "word": "attacked",
+      "type": "english_to_hebrew",
+      "question": "What does “attacked” mean?",
+      "options": [
+        "קיצוני",
+        "תקף",
+        "זורז",
+        "שלאחר מכן"
+      ],
+      "correct_answer": "תקף",
+      "explanation_hebrew": "“attacked” פירושו תקף."
+    },
+    {
+      "id": "A-q2",
+      "word": "missing",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “נעדר”?",
+      "options": [
+        "twisted",
+        "precipitated",
+        "missing",
+        "extreme"
+      ],
+      "correct_answer": "missing",
+      "explanation_hebrew": "המילה “missing” פירושה נעדר."
+    },
+    {
+      "id": "A-q3",
+      "word": "resurfaced",
+      "type": "english_to_hebrew",
+      "question": "What does “resurfaced” mean?",
+      "options": [
+        "נעדר",
+        "צף מחדש",
+        "השייך ל־",
+        "נקטע"
+      ],
+      "correct_answer": "צף מחדש",
+      "explanation_hebrew": "“resurfaced” פירושו צף מחדש."
+    },
+    {
+      "id": "A-q4",
+      "word": "remains",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “שרידים”?",
+      "options": [
+        "attacked",
+        "extreme",
+        "remains",
+        "resurfaced"
+      ],
+      "correct_answer": "remains",
+      "explanation_hebrew": "המילה “remains” פירושה שרידים."
+    },
+    {
+      "id": "A-q5",
+      "word": "subsequent",
+      "type": "english_to_hebrew",
+      "question": "What does “subsequent” mean?",
+      "options": [
+        "ספג",
+        "אנוש",
+        "שלאחר מכן",
+        "מעורב"
+      ],
+      "correct_answer": "שלאחר מכן",
+      "explanation_hebrew": "“subsequent” פירושו שלאחר מכן."
+    },
+    {
+      "id": "A-q6",
+      "word": "rescue",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “חילוץ”?",
+      "options": [
+        "subsequent",
+        "induced",
+        "resurfaced",
+        "rescue"
+      ],
+      "correct_answer": "rescue",
+      "explanation_hebrew": "המילה “rescue” פירושה חילוץ."
+    },
+    {
+      "id": "A-q7",
+      "word": "belonging",
+      "type": "english_to_hebrew",
+      "question": "What does “belonging” mean?",
+      "options": [
+        "פיתל",
+        "השייך ל־",
+        "מעורב",
+        "סבל"
+      ],
+      "correct_answer": "השייך ל־",
+      "explanation_hebrew": "“belonging” פירושו השייך ל־."
+    },
+    {
+      "id": "A-q8",
+      "word": "occurred",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “התרחש”?",
+      "options": [
+        "attacked",
+        "occurred",
+        "coastal",
+        "resurfaced"
+      ],
+      "correct_answer": "occurred",
+      "explanation_hebrew": "המילה “occurred” פירושה התרחש."
+    },
+    {
+      "id": "A-q9",
+      "word": "injured",
+      "type": "english_to_hebrew",
+      "question": "What does “injured” mean?",
+      "options": [
+        "פצוע",
+        "צף מחדש",
+        "מרובים",
+        "מעורב"
+      ],
+      "correct_answer": "פצוע",
+      "explanation_hebrew": "“injured” פירושו פצוע."
+    },
+    {
+      "id": "A-q10",
+      "word": "precipitated",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “זורז”?",
+      "options": [
+        "precipitated",
+        "resurfaced",
+        "occurred",
+        "remains"
+      ],
+      "correct_answer": "precipitated",
+      "explanation_hebrew": "המילה “precipitated” פירושה זורז."
+    },
+    {
+      "id": "A-q11",
+      "word": "critical",
+      "type": "english_to_hebrew",
+      "question": "What does “critical” mean?",
+      "options": [
+        "שלאחר מכן",
+        "סבל",
+        "אנוש",
+        "השייך ל־"
+      ],
+      "correct_answer": "אנוש",
+      "explanation_hebrew": "“critical” פירושו אנוש."
+    },
+    {
+      "id": "A-q12",
+      "word": "bitten",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “נשוך”?",
+      "options": [
+        "involved",
+        "bitten",
+        "remains",
+        "missing"
+      ],
+      "correct_answer": "bitten",
+      "explanation_hebrew": "המילה “bitten” פירושה נשוך."
+    },
+    {
+      "id": "A-q13",
+      "word": "sustained",
+      "type": "english_to_hebrew",
+      "question": "What does “sustained” mean?",
+      "options": [
+        "בהדרגה",
+        "ספג",
+        "השייך ל־",
+        "שלאחר מכן"
+      ],
+      "correct_answer": "ספג",
+      "explanation_hebrew": "“sustained” פירושו ספג."
+    },
+    {
+      "id": "A-q14",
+      "word": "wound",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “פצע”?",
+      "options": [
+        "wound",
+        "rescue",
+        "belonging",
+        "subsequent"
+      ],
+      "correct_answer": "wound",
+      "explanation_hebrew": "המילה “wound” פירושה פצע."
+    },
+    {
+      "id": "A-q15",
+      "word": "involved",
+      "type": "english_to_hebrew",
+      "question": "What does “involved” mean?",
+      "options": [
+        "בהדרגה",
+        "מעורב",
+        "שלאחר מכן",
+        "נקטע"
+      ],
+      "correct_answer": "מעורב",
+      "explanation_hebrew": "“involved” פירושו מעורב."
+    },
+    {
+      "id": "A-q16",
+      "word": "amputated",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “נקטע”?",
+      "options": [
+        "issued",
+        "twisted",
+        "amputated",
+        "induced"
+      ],
+      "correct_answer": "amputated",
+      "explanation_hebrew": "המילה “amputated” פירושה נקטע."
+    },
+    {
+      "id": "A-q17",
+      "word": "suffered",
+      "type": "english_to_hebrew",
+      "question": "What does “suffered” mean?",
+      "options": [
+        "התרחש",
+        "ספג",
+        "סבל",
+        "נעדר"
+      ],
+      "correct_answer": "סבל",
+      "explanation_hebrew": "“suffered” פירושו סבל."
+    },
+    {
+      "id": "A-q18",
+      "word": "multiple",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מרובים”?",
+      "options": [
+        "remains",
+        "multiple",
+        "sustained",
+        "gradually"
+      ],
+      "correct_answer": "multiple",
+      "explanation_hebrew": "המילה “multiple” פירושה מרובים."
+    },
+    {
+      "id": "A-q19",
+      "word": "extreme",
+      "type": "english_to_hebrew",
+      "question": "What does “extreme” mean?",
+      "options": [
+        "חופי",
+        "נקטע",
+        "קיצוני",
+        "מצטבר"
+      ],
+      "correct_answer": "קיצוני",
+      "explanation_hebrew": "“extreme” פירושו קיצוני."
+    },
+    {
+      "id": "A-q20",
+      "word": "induced",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מושרה”?",
+      "options": [
+        "rescue",
+        "missing",
+        "belonging",
+        "induced"
+      ],
+      "correct_answer": "induced",
+      "explanation_hebrew": "המילה “induced” פירושה מושרה."
+    },
+    {
+      "id": "A-q21",
+      "word": "twisted",
+      "type": "english_to_hebrew",
+      "question": "What does “twisted” mean?",
+      "options": [
+        "חופי",
+        "זורז",
+        "פצע",
+        "פיתל"
+      ],
+      "correct_answer": "פיתל",
+      "explanation_hebrew": "“twisted” פירושו פיתל."
+    },
+    {
+      "id": "A-q22",
+      "word": "issued",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “הוּצא”?",
+      "options": [
+        "bitten",
+        "issued",
+        "precipitated",
+        "involved"
+      ],
+      "correct_answer": "issued",
+      "explanation_hebrew": "המילה “issued” פירושה הוּצא."
+    },
+    {
+      "id": "A-q23",
+      "word": "gradually",
+      "type": "english_to_hebrew",
+      "question": "What does “gradually” mean?",
+      "options": [
+        "בהדרגה",
+        "נשוך",
+        "זורז",
+        "אנוש"
+      ],
+      "correct_answer": "בהדרגה",
+      "explanation_hebrew": "“gradually” פירושו בהדרגה."
+    },
+    {
+      "id": "A-q24",
+      "word": "coastal",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “חופי”?",
+      "options": [
+        "rescue",
+        "attacked",
+        "coastal",
+        "compounding"
+      ],
+      "correct_answer": "coastal",
+      "explanation_hebrew": "המילה “coastal” פירושה חופי."
+    },
+    {
+      "id": "A-q25",
+      "word": "compounding",
+      "type": "english_to_hebrew",
+      "question": "What does “compounding” mean?",
+      "options": [
+        "בהדרגה",
+        "פיתל",
+        "קיצוני",
+        "מצטבר"
+      ],
+      "correct_answer": "מצטבר",
+      "explanation_hebrew": "“compounding” פירושו מצטבר."
+    }
+  ]
+}
