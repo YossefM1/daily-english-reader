@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-07",
+  "article_id": "B",
+  "article_title": "Why reading to kids can boost their life chances",
+  "article_url": "https://www.bbc.co.uk/news/articles/cq9vwj3ex9d0o",
+  "article_level": "B",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level B; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "B1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the main message of the article?",
+      "difficulty": "B",
+      "options": [
+        "Children should learn to read without help from adults.",
+        "Reading with young children can strengthen development, family bonds and later health opportunities.",
+        "Public libraries are replacing health services in Liverpool.",
+        "Only books with words can improve a child's knowledge."
+      ],
+      "correct_answer": "Reading with young children can strengthen development, family bonds and later health opportunities.",
+      "explanation_hebrew": "הכתבה מסבירה כיצד קריאה משותפת יכולה לקדם שפה, התפתחות חברתית, קשרים משפחתיים ובריאות עתידית."
+    },
+    {
+      "id": "B2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What is the name of Liverpool City Council's reading scheme?",
+      "difficulty": "B",
+      "options": [
+        "Who's at the Zoo?",
+        "The Imagination Library",
+        "Tell Me A Story",
+        "Reading for Reception"
+      ],
+      "correct_answer": "Tell Me A Story",
+      "explanation_hebrew": "תוכנית הקריאה שהקימה מועצת ליברפול נקראת Tell Me A Story."
+    },
+    {
+      "id": "B3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What development figure is reported for Liverpool children receiving free school meals?",
+      "difficulty": "B",
+      "options": [
+        "51% reach a good level by the end of Reception.",
+        "64.3% reach the national average.",
+        "68.3% receive a free book each month.",
+        "Only 10.4% are ready for school."
+      ],
+      "correct_answer": "51% reach a good level by the end of Reception.",
+      "explanation_hebrew": "הנתון בכתבה הוא 51% עבור ילדים בליברפול המקבלים ארוחות חינם בבית הספר."
+    },
+    {
+      "id": "B4",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What are the “social determinants of health” in the article?",
+      "difficulty": "B",
+      "options": [
+        "Medical tests used to measure children's reading ability",
+        "Inherited conditions that doctors cannot change",
+        "The number of books stored in public libraries",
+        "Life conditions such as housing, education, work, relationships and environment that shape health"
+      ],
+      "correct_answer": "Life conditions such as housing, education, work, relationships and environment that shape health",
+      "explanation_hebrew": "המונח מתייחס לתנאי החיים והחברה המשפיעים לאורך זמן על בריאותנו."
+    },
+    {
+      "id": "B5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why does the programme tell parents that storytelling can include making up stories or describing pictures?",
+      "difficulty": "B",
+      "options": [
+        "To make participation less intimidating and show that perfect reading is not required",
+        "To stop parents from using printed books",
+        "To replace children's language learning with games",
+        "To test whether parents remember every word"
+      ],
+      "correct_answer": "To make participation less intimidating and show that perfect reading is not required",
+      "explanation_hebrew": "המסר מפחית לחץ ומראה שגם הורה שאינו קורא טקסט באופן מושלם יכול ליצור שיחה וסיפור מועילים."
+    },
+    {
+      "id": "B6",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What change has Tai-Omi noticed in her family?",
+      "difficulty": "B",
+      "options": [
+        "Jordan refuses to choose books without words.",
+        "The family reads only at the library.",
+        "Reading together has brought the family closer and become part of their routine.",
+        "The project has replaced all other play at home."
+      ],
+      "correct_answer": "Reading together has brought the family closer and become part of their routine.",
+      "explanation_hebrew": "Tai-Omi מתארת כיצד ג'ורדן מביא ספרים והמשפחה קוראת יחד על הספה או במיטה."
+    },
+    {
+      "id": "B7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "List four areas of children's development that experts say reading together can improve.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לציין ארבעה תחומים מפורשים מן הכתבה.",
+      "expected_points": [
+        "Language skills",
+        "Reading skills",
+        "Social development",
+        "School readiness",
+        "Mental health",
+        "Family relationships",
+        "Later health and wellbeing"
+      ]
+    },
+    {
+      "id": "B8",
+      "category": "inference",
+      "type": "short_answer",
+      "prompt": "Why can a free book addressed directly to a child help first-time parents build a reading routine?",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לקשור בין נגישות הספרים, תחושת השייכות והפחתת חסמים אצל הורים צעירים.",
+      "expected_points": [
+        "A free monthly book removes some cost and access barriers",
+        "Addressing the book to the child makes it personal",
+        "Family nurses and health visitors support parents' reading confidence",
+        "The programme presents storytelling flexibly rather than demanding perfect reading"
+      ]
+    },
+    {
+      "id": "B9",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Explain how the Liverpool project connects early reading with the wider problem of health inequality.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לחבר בין התמיכה בהורים, התפתחות הילד, תנאי חיים והפערים בתוחלת החיים.",
+      "expected_points": [
+        "The scheme helps parents read with very young children",
+        "Reading supports language, social development, school readiness and relationships",
+        "A strong start can improve later health and wellbeing",
+        "Liverpool's development figures are below the England average, especially for poorer children",
+        "The Marmot report links early support to narrowing long-term health inequality"
+      ]
+    },
+    {
+      "id": "B10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Should early-reading programmes be treated as public-health policy rather than only education policy? Use at least three details from the article.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש להציג טענה מנומקת הנשענת על שלוש ראיות ולשקול גם קושי מעשי.",
+      "expected_points": [
+        "A clear position",
+        "Evidence about development or family relationships",
+        "Evidence about later health and social determinants",
+        "Evidence from Liverpool's development figures or life-expectancy gaps",
+        "Recognition that some parents struggle with time and daily pressures",
+        "A coherent conclusion"
+      ]
+    }
+  ]
+}

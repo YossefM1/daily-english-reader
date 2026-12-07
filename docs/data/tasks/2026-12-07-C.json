@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-07",
+  "article_id": "C",
+  "article_title": "Business secretary warns against laws to slow AI development",
+  "article_url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
+  "article_level": "C",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level C; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "C1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What central policy dispute does the article present?",
+      "difficulty": "C",
+      "options": [
+        "Whether the UK should close all foreign-owned data centres.",
+        "Whether existing regulators should be replaced by technology companies.",
+        "Whether slowing AI through national law would reduce danger or instead weaken UK access and competitiveness.",
+        "Whether AI should be used only for cancer diagnosis."
+      ],
+      "correct_answer": "Whether slowing AI through national law would reduce danger or instead weaken UK access and competitiveness.",
+      "explanation_hebrew": "הכתבה מציגה מחלוקת בין האטת פיתוח AI בחוק לבין רגולציה שאינה מנתקת את בריטניה מן הטכנולוגיה המתקדמת."
+    },
+    {
+      "id": "C2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Why does Jonathan Reynolds oppose a UK law designed simply to slow AI development?",
+      "difficulty": "C",
+      "options": [
+        "He fears the UK could lose access to frontier models during US-China competition.",
+        "He believes AI has no safety risks at all.",
+        "He says the UK already has a complete AI law.",
+        "He wants every AI model to be trained only in Britain."
+      ],
+      "correct_answer": "He fears the UK could lose access to frontier models during US-China competition.",
+      "explanation_hebrew": "ריינולדס טוען שחוק חד־צדדי עלול למנוע גישה למודלים המתקדמים ביותר ולהחליש את בריטניה בתחרות בין המעצמות."
+    },
+    {
+      "id": "C3",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What does “moratorium” mean in Jaan Tallinn's proposal?",
+      "difficulty": "C",
+      "options": [
+        "A permanent ban on all computer research",
+        "A temporary halt or suspension",
+        "A voluntary list of technical principles",
+        "A tax on data-centre construction"
+      ],
+      "correct_answer": "A temporary halt or suspension",
+      "explanation_hebrew": "moratorium הוא עצירה או השהיה זמנית; כאן מדובר בהפסקת אימון נוסף של מודלי AI."
+    },
+    {
+      "id": "C4",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How is AI currently regulated in the UK?",
+      "difficulty": "C",
+      "options": [
+        "Through a single AI Act passed by Parliament",
+        "Only through agreements signed by Nvidia and Google",
+        "By a special G20 safety agency",
+        "Through existing laws and regulators such as Ofcom and the Information Commissioner's Office"
+      ],
+      "correct_answer": "Through existing laws and regulators such as Ofcom and the Information Commissioner's Office",
+      "explanation_hebrew": "לבריטניה אין כרגע חוק ייעודי ל־AI; הטכנולוגיה כפופה לכללים קיימים ולרגולטורים קיימים."
+    },
+    {
+      "id": "C5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "What is Liam Byrne's main response to the claim that Britain cannot control US AI companies?",
+      "difficulty": "C",
+      "options": [
+        "Parliament can set conditions for selling technology in the UK, especially with international partners.",
+        "Britain should ban every American technology product.",
+        "Only China can influence US companies.",
+        "Existing voluntary principles make legislation unnecessary."
+      ],
+      "correct_answer": "Parliament can set conditions for selling technology in the UK, especially with international partners.",
+      "explanation_hebrew": "ביירן טוען שגם בלי לשלוט בפיתוח האמריקאי, הפרלמנט יכול לקבוע תנאי שיווק ושיתוף פעולה עם האיחוד האירופי ומדינות נוספות."
+    },
+    {
+      "id": "C6",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "In the article, what are “guardrails” for AI?",
+      "difficulty": "C",
+      "options": [
+        "Physical barriers around data centres",
+        "Rules and safeguards intended to limit harmful outcomes",
+        "Trade barriers preventing chip exports",
+        "Tools that make AI models develop faster"
+      ],
+      "correct_answer": "Rules and safeguards intended to limit harmful outcomes",
+      "explanation_hebrew": "guardrails הוא דימוי לכללי בטיחות והגנות שמאפשרים שימוש מועיל תוך צמצום נזקים."
+    },
+    {
+      "id": "C7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Give two potential benefits of AI and two risks or concerns mentioned in the article.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לציין שני יתרונות ושני סיכונים מן הכתבה בלבד.",
+      "expected_points": [
+        "Better cancer diagnosis",
+        "Economic growth or productivity",
+        "Loss of human control over increasingly capable models",
+        "Security risks from outdated technology systems",
+        "Military use of AI by major powers",
+        "Potential significant social harm"
+      ]
+    },
+    {
+      "id": "C8",
+      "category": "inference",
+      "type": "short_answer",
+      "prompt": "Why does Reynolds say that slowing AI in one country may fail to solve the problem?",
+      "difficulty": "C",
+      "rubric_hebrew": "יש להסביר את ההיבט הבינלאומי ואת ההבדל בין מהירות לבין סביבת פיקוח תקינה.",
+      "expected_points": [
+        "Frontier AI development is international",
+        "US-China strategic competition continues regardless of one UK law",
+        "The UK could lose access without stopping development elsewhere",
+        "A slow pace does not fix weak regulation or an unsafe environment",
+        "He argues no single country can impose an effective halt alone"
+      ]
+    },
+    {
+      "id": "C9",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Compare the regulatory positions of Reynolds, Tallinn, Byrne and Burnham.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש להציג בקצרה את ארבע העמדות ואת נקודת המחלוקת ביניהן.",
+      "expected_points": [
+        "Reynolds favours control and regulation without deliberately slowing development",
+        "Tallinn calls for a moratorium because capabilities may escape human control",
+        "Byrne argues the UK can impose sales conditions and gain leverage through international co-operation",
+        "Burnham sees both serious harm and major benefit, calling for global safeguards",
+        "All recognise risk but disagree over the pace and legal mechanism"
+      ]
+    },
+    {
+      "id": "C10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Which approach would best balance AI innovation and safety: a pause, national regulation, international safeguards, or existing regulators? Defend your choice with at least four article details.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לבחור גישה, לשקול חלופות ולבסס את המסקנה בארבע ראיות מן הכתבה.",
+      "expected_points": [
+        "A clearly chosen approach",
+        "Evidence about frontier-model access or US-China competition",
+        "Evidence about loss-of-control or security risks",
+        "Evidence about Parliament's leverage or international co-operation",
+        "Evidence about AI's medical or economic benefits",
+        "A reasoned response to at least one opposing view"
+      ]
+    }
+  ]
+}

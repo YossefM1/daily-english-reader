@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-07",
+  "article_id": "A",
+  "article_title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+  "article_url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo",
+  "article_level": "A",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level A; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "A1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What change has Iran officially announced?",
+      "difficulty": "A",
+      "options": [
+        "Women will be able to receive motorcycle licences under conditions including wearing a hijab.",
+        "Women may drive cars only if they stop riding motorcycles.",
+        "All motorcycle riders will be limited to electric scooters.",
+        "Motorcycle licences will no longer be required in Tehran."
+      ],
+      "correct_answer": "Women will be able to receive motorcycle licences under conditions including wearing a hijab.",
+      "explanation_hebrew": "איראן הודיעה שנשים יוכלו לקבל רישיון לאופנוע, אך הזכאות מותנית בין השאר בעטיית חיג'אב."
+    },
+    {
+      "id": "A2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "When is Iran expected to begin issuing motorcycle licences to women?",
+      "difficulty": "A",
+      "options": [
+        "Immediately after the 1979 revolution",
+        "On 22 December",
+        "At the beginning of 2027",
+        "After a new parliamentary vote"
+      ],
+      "correct_answer": "On 22 December",
+      "explanation_hebrew": "ראש משטרת התנועה מסר שהנפקת הרישיונות לנשים תתחיל ב־22 בדצמבר."
+    },
+    {
+      "id": "A3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What engine limit did police chief Ahmad-Reza Radan describe for most women?",
+      "difficulty": "A",
+      "options": [
+        "50cc",
+        "100cc",
+        "70cc",
+        "No engine-capacity limit"
+      ],
+      "correct_answer": "70cc",
+      "explanation_hebrew": "ראדאן אמר שרוב הנשים יוגבלו לאופנועים בנפח מנוע של 70 סמ״ק."
+    },
+    {
+      "id": "A4",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What does “inconsistent enforcement” mean in the article?",
+      "difficulty": "A",
+      "options": [
+        "The law was enforced by only one police officer.",
+        "The law was changed every week.",
+        "Motorcycles were inspected only outside Tehran.",
+        "The rule was applied differently at different times or to different people."
+      ],
+      "correct_answer": "The rule was applied differently at different times or to different people.",
+      "explanation_hebrew": "הביטוי מתאר אכיפה לא אחידה שנבעה מחוסר בהירות בחוק."
+    },
+    {
+      "id": "A5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why did the 21-year-old woman say she was not very willing to apply for a licence?",
+      "difficulty": "A",
+      "options": [
+        "She felt the authorities were reluctantly granting women a right that was already theirs.",
+        "She did not know how to ride a motorcycle.",
+        "She preferred motorcycles larger than every model sold in Iran.",
+        "She believed women should be allowed to drive cars only."
+      ],
+      "correct_answer": "She felt the authorities were reluctantly granting women a right that was already theirs.",
+      "explanation_hebrew": "לדבריה, הרשויות מעניקות בחוסר רצון זכות שכבר הייתה אמורה להיות של נשים."
+    },
+    {
+      "id": "A6",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Why is the 70cc limit important in practice?",
+      "difficulty": "A",
+      "options": [
+        "Every motorcycle in Iran has an engine smaller than 70cc.",
+        "The Cabinet explicitly banned all engines over 70cc.",
+        "Many available motorcycles and urban scooters exceed 100cc.",
+        "Only motorcycles under 70cc require a licence."
+      ],
+      "correct_answer": "Many available motorcycles and urban scooters exceed 100cc.",
+      "explanation_hebrew": "חלק ניכר מן הכלים הקיימים בשוק חזקים יותר מ־70 סמ״ק ואף עולים על 100 סמ״ק."
+    },
+    {
+      "id": "A7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "What legal uncertainty existed before the new licensing programme?",
+      "difficulty": "A",
+      "rubric_hebrew": "יש להסביר את הפער בין איסור רכיבה ללא רישיון לבין החוק שאפשר הנפקת רישיון רק לגברים.",
+      "expected_points": [
+        "Riding without a licence is illegal",
+        "Existing legislation allowed motorcycle licences to be issued only to men",
+        "Women were already riding despite the technical illegality",
+        "The lack of clarity produced uneven enforcement and discretionary crackdowns"
+      ]
+    },
+    {
+      "id": "A8",
+      "category": "inference",
+      "type": "short_answer",
+      "prompt": "How did the two young women quoted in the article respond differently to the hijab condition?",
+      "difficulty": "A",
+      "rubric_hebrew": "יש להשוות בין נכונותה של בת ה־22 להגיש בקשה לבין הסתייגותה של בת ה־21.",
+      "expected_points": [
+        "The 22-year-old said she would apply despite the hijab requirement",
+        "She compared it with obtaining a car licence while wearing a hijab",
+        "The 21-year-old was reluctant because she saw the licence as a begrudging grant of an existing right",
+        "Both responses reflect women already riding under restrictions"
+      ]
+    },
+    {
+      "id": "A9",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise the new programme and the two main conditions attached to it.",
+      "difficulty": "A",
+      "rubric_hebrew": "תשובה טובה תציג את השינוי, החיג'אב, מגבלת המנוע ומועד ההנפקה.",
+      "expected_points": [
+        "Women can officially receive motorcycle licences",
+        "Hijab compliance is a key condition",
+        "Most women are expected to face a 70cc engine limit",
+        "Licences are due to be issued from 22 December"
+      ]
+    },
+    {
+      "id": "A10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Does the programme represent a major expansion of women's rights or only a limited change? Use at least three article details.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש להציג עמדה מאוזנת ולבסס אותה בשלוש עובדות מן הכתבה.",
+      "expected_points": [
+        "A clear conclusion",
+        "Recognition that licences become officially available",
+        "Discussion of the hijab requirement",
+        "Discussion of the 70cc limit and available motorcycles",
+        "Reference to women already riding or to wider defiance of restrictions"
+      ]
+    }
+  ]
+}
