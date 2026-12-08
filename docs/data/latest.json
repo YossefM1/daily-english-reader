@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "id": "B",
   "level": "B",
   "level_label": "B — Intermediate English",
-  "title": "Why reading to kids can boost their life chances",
+  "title": "Nasa publishes first images of the Universe from new space telescope",
   "source": "BBC",
-  "url": "https://www.bbc.co.uk/news/articles/cq9vwj3ex9d0o",
-  "published_at": "2026-12-07T00:08:46+00:00",
-  "age_hours_at_selection": 2.05,
-  "word_count": 871,
-  "generated_at": "2026-12-07T02:12:02.179482+00:00",
-  "difficulty_reason": "Moderate sentence complexity blending human stories with public-health data; useful B1/B2/C1 vocabulary and some background on health inequality.",
+  "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o",
+  "published_at": "2026-12-07T21:42:06+00:00",
+  "age_hours_at_selection": 4.52,
+  "word_count": 842,
+  "generated_at": "2026-12-08T02:13:26.726685+00:00",
+  "difficulty_reason": "Science report of moderate length with some technical terms and explanatory passages; B1/B2/C1 vocabulary and a little background in astronomy helps but is not required.",
   "settings": {
     "source_mode": "BBC-only",
     "freshness_limit_hours": 12.0,
@@ -20,581 +20,581 @@
   },
   "words": [
     {
-      "word": "progress",
-      "lemma": "progress",
-      "level": "B1",
-      "hebrew": "התקדמות",
-      "explanation_hebrew": "שיפור או צעד קדימה",
-      "pronunciation_hebrew": "פְּרוֹגְרֶס",
-      "example": "Her speech showed great progress."
-    },
-    {
-      "word": "foundation",
-      "lemma": "foundation",
+      "word": "reveal",
+      "lemma": "reveal",
       "level": "B2",
-      "hebrew": "יסוד, בסיס",
-      "explanation_hebrew": "בסיס איתן לבנות עליו",
-      "pronunciation_hebrew": "פַאוּנְדֵיישָׁן",
-      "example": "Reading builds a strong foundation."
+      "hebrew": "לַחְשֹׂף",
+      "explanation_hebrew": "לְהַרְאוֹת אוֹ לְגַלּוֹת מַשֶּׁהוּ שֶׁהָיָה נִסְתָּר",
+      "pronunciation_hebrew": "רִיוִיל",
+      "example": "The report may reveal new details."
     },
     {
-      "word": "schemes",
-      "lemma": "scheme",
+      "word": "capture",
+      "lemma": "capture",
       "level": "B2",
-      "hebrew": "תוכניות, מיזמים",
-      "explanation_hebrew": "תוכניות מאורגנות למטרה מסוימת",
-      "pronunciation_hebrew": "סְקִימְז",
-      "example": "Several reading schemes help families."
+      "hebrew": "לִלְכֹּד; לְצַלֵּם",
+      "explanation_hebrew": "לִתְפֹּס אוֹ לְהַנְצִיחַ מַשֶּׁהוּ בִּתְמוּנָה",
+      "pronunciation_hebrew": "קַפְּצֶ'ר",
+      "example": "The camera can capture fine detail."
     },
     {
-      "word": "highlighted",
-      "lemma": "highlight",
-      "level": "B2",
-      "hebrew": "הדגיש, הבליט",
-      "explanation_hebrew": "הסב תשומת לב למשהו חשוב",
-      "pronunciation_hebrew": "הַייְלַייטֶד",
-      "example": "The report highlighted the problem."
-    },
-    {
-      "word": "inequality",
-      "lemma": "inequality",
-      "level": "B2",
-      "hebrew": "אי-שוויון",
-      "explanation_hebrew": "פער לא הוגן בין אנשים",
-      "pronunciation_hebrew": "אִינִיקְוווֹלִיטִי",
-      "example": "Health inequality affects poor areas."
-    },
-    {
-      "word": "deprived",
-      "lemma": "deprived",
+      "word": "vantage",
+      "lemma": "vantage",
       "level": "C1",
-      "hebrew": "מקופח, נחשל",
-      "explanation_hebrew": "שסובל ממחסור במשאבים",
-      "pronunciation_hebrew": "דִיפְּרַייבְד",
-      "example": "They live in a deprived area."
+      "hebrew": "נְקֻדַּת תַּצְפִּית",
+      "explanation_hebrew": "מָקוֹם שֶׁמִּמֶּנּוּ רוֹאִים הֵיטֵב",
+      "pronunciation_hebrew": "וַנְטֵיג'",
+      "example": "From this vantage point you can see the whole valley."
     },
     {
-      "word": "transfixed",
-      "lemma": "transfix",
-      "level": "C1",
-      "hebrew": "מרותק, קפוא מהתפעלות",
-      "explanation_hebrew": "כל כך מרוכז שאינו זז",
-      "pronunciation_hebrew": "טְרַנְסְפִיקְסְד",
-      "example": "The child was transfixed by the book."
-    },
-    {
-      "word": "routine",
-      "lemma": "routine",
+      "word": "mission",
+      "lemma": "mission",
       "level": "B1",
-      "hebrew": "שגרה",
-      "explanation_hebrew": "סדר קבוע של פעולות",
-      "pronunciation_hebrew": "רוּטִין",
-      "example": "Reading is part of their daily routine."
+      "hebrew": "מְשִׁימָה",
+      "explanation_hebrew": "מַטָּרָה חֲשׁוּבָה שֶׁיֵּשׁ לְהַשְׁלִים",
+      "pronunciation_hebrew": "מִישֶׁן",
+      "example": "The space mission lasted five years."
     },
     {
-      "word": "confidence",
-      "lemma": "confidence",
-      "level": "B1",
-      "hebrew": "ביטחון עצמי",
-      "explanation_hebrew": "אמונה ביכולת עצמך",
-      "pronunciation_hebrew": "קוֹנְפִידֶנְס",
-      "example": "Reading builds the child's confidence."
-    },
-    {
-      "word": "development",
-      "lemma": "development",
-      "level": "B1",
-      "hebrew": "התפתחות",
-      "explanation_hebrew": "תהליך של גדילה ושיפור",
-      "pronunciation_hebrew": "דִיוֶולוֹפְּמֶנְט",
-      "example": "Child development depends on support."
-    },
-    {
-      "word": "readiness",
-      "lemma": "readiness",
+      "word": "expanding",
+      "lemma": "expand",
       "level": "B2",
-      "hebrew": "מוכנות",
-      "explanation_hebrew": "מצב של היות מוכן",
-      "pronunciation_hebrew": "רֵדִינֶס",
-      "example": "School readiness improves outcomes."
+      "hebrew": "מִתְרַחֵב",
+      "explanation_hebrew": "גָּדֵל אוֹ מִתְפַּשֵּׁט בְּגֹדֶל אוֹ בְּהֶקֵּף",
+      "pronunciation_hebrew": "אֶקְסְפַּנְדִּינְג",
+      "example": "The universe is constantly expanding."
     },
     {
-      "word": "wellbeing",
-      "lemma": "wellbeing",
-      "level": "B2",
-      "hebrew": "רווחה, שלומות",
-      "explanation_hebrew": "מצב בריאות ואושר כללי",
-      "pronunciation_hebrew": "וֶולְבִּיאִינְג",
-      "example": "Reading boosts health and wellbeing."
-    },
-    {
-      "word": "juggling",
-      "lemma": "juggle",
-      "level": "B2",
-      "hebrew": "מתמרן בין, מנהל במקביל",
-      "explanation_hebrew": "מטפל בכמה דברים בו-זמנית",
-      "pronunciation_hebrew": "גַ'אגְלִינְג",
-      "example": "Parents are juggling jobs and childcare."
-    },
-    {
-      "word": "childcare",
-      "lemma": "childcare",
-      "level": "B2",
-      "hebrew": "טיפול בילדים",
-      "explanation_hebrew": "השגחה וטיפול בילדים",
-      "pronunciation_hebrew": "צַ'יְלְדְקֵר",
-      "example": "Childcare can be expensive."
-    },
-    {
-      "word": "pressures",
-      "lemma": "pressure",
-      "level": "B2",
-      "hebrew": "לחצים",
-      "explanation_hebrew": "קשיים שגורמים מתח",
-      "pronunciation_hebrew": "פְּרֶשֶׁרְז",
-      "example": "The pressures of daily life are hard."
-    },
-    {
-      "word": "absorbed",
-      "lemma": "absorb",
-      "level": "B2",
-      "hebrew": "שקוע, מרוכז",
-      "explanation_hebrew": "מרוכז לחלוטין במשהו",
-      "pronunciation_hebrew": "אַבְּזוֹרְבְּד",
-      "example": "He was absorbed by the pictures."
-    },
-    {
-      "word": "storytelling",
-      "lemma": "storytelling",
-      "level": "B2",
-      "hebrew": "סיפור סיפורים",
-      "explanation_hebrew": "אמנות סיפור של סיפורים",
-      "pronunciation_hebrew": "סְטוֹרִיטֶלִינְג",
-      "example": "Storytelling helps children imagine."
-    },
-    {
-      "word": "determinants",
-      "lemma": "determinant",
+      "word": "resolution",
+      "lemma": "resolution",
       "level": "C1",
-      "hebrew": "גורמים מכריעים",
-      "explanation_hebrew": "גורמים שקובעים תוצאה",
-      "pronunciation_hebrew": "דִיטֶרְמִינַנְטְס",
-      "example": "Housing is a determinant of health."
+      "hebrew": "רְזוֹלוּצְיָה; חַדּוּת",
+      "explanation_hebrew": "מִדַּת הַחַדּוּת שֶׁל תְּמוּנָה אוֹ מָסָךְ",
+      "pronunciation_hebrew": "רֶזוֹלוּשֶׁן",
+      "example": "The screen displays images at high resolution."
     },
     {
-      "word": "crucial",
-      "lemma": "crucial",
+      "word": "neighbouring",
+      "lemma": "neighbouring",
       "level": "B2",
-      "hebrew": "מכריע, חיוני",
-      "explanation_hebrew": "חשוב מאוד להצלחה",
-      "pronunciation_hebrew": "קְרוּשַׁל",
-      "example": "A good start plays a crucial role."
+      "hebrew": "שָׁכֵן; סָמוּךְ",
+      "explanation_hebrew": "נִמְצָא קָרוֹב אוֹ צָמוּד לְמַשֶּׁהוּ",
+      "pronunciation_hebrew": "נֵייבֶּרִינְג",
+      "example": "They travelled to a neighbouring country."
     },
     {
-      "word": "decade",
-      "lemma": "decade",
+      "word": "observations",
+      "lemma": "observation",
+      "level": "B2",
+      "hebrew": "תַּצְפִּיּוֹת",
+      "explanation_hebrew": "פְּעֻלּוֹת שֶׁל הִסְתַּכְּלוּת וּבְחִינָה מְדֻקְדֶּקֶת",
+      "pronunciation_hebrew": "אוֹבְּזֶרְוֵיישֶׁנְס",
+      "example": "The scientist recorded her observations carefully."
+    },
+    {
+      "word": "panoramic",
+      "lemma": "panoramic",
+      "level": "C1",
+      "hebrew": "פָּנוֹרָמִי",
+      "explanation_hebrew": "נוֹף רָחָב הַמַּשְׁקִיף עַל שֶׁטַח גָּדוֹל",
+      "pronunciation_hebrew": "פָּנוֹרָמִיק",
+      "example": "The hotel offers a panoramic view of the city."
+    },
+    {
+      "word": "extraordinarily",
+      "lemma": "extraordinarily",
+      "level": "C1",
+      "hebrew": "בְּאֹפֶן יוֹצֵא דֹּפֶן",
+      "explanation_hebrew": "בְּמִדָּה חֲרִיגָה וּמַרְשִׁימָה",
+      "pronunciation_hebrew": "אֶקְסְטְרָאוֹרְדִינֶרִילִי",
+      "example": "The team performed extraordinarily well."
+    },
+    {
+      "word": "mirror",
+      "lemma": "mirror",
       "level": "B1",
-      "hebrew": "עשור",
-      "explanation_hebrew": "תקופה של עשר שנים",
-      "pronunciation_hebrew": "דֶקֵייד",
-      "example": "Over the past decade things changed."
+      "hebrew": "מַרְאָה",
+      "explanation_hebrew": "מִשְׁטָח שֶׁמַּחְזִיר אוֹר וּמַרְאֶה בָּבוּאָה",
+      "pronunciation_hebrew": "מִירוֹר",
+      "example": "The telescope's main mirror is very large."
     },
     {
-      "word": "expectancy",
-      "lemma": "expectancy",
+      "word": "survey",
+      "lemma": "survey",
+      "level": "B2",
+      "hebrew": "סֶקֶר; סְרִיקָה",
+      "explanation_hebrew": "בְּחִינָה אוֹ מְדִידָה שִׁיטָתִית שֶׁל שֶׁטַח",
+      "pronunciation_hebrew": "סֶרְוֵיי",
+      "example": "They carried out a survey of the night sky."
+    },
+    {
+      "word": "astronomy",
+      "lemma": "astronomy",
+      "level": "B2",
+      "hebrew": "אַסְטְרוֹנוֹמְיָה",
+      "explanation_hebrew": "הַמַּדָּע הָעוֹסֵק בַּכּוֹכָבִים וּבֶחָלָל",
+      "pronunciation_hebrew": "אַסְטְרוֹנוֹמִי",
+      "example": "She studies astronomy at university."
+    },
+    {
+      "word": "detect",
+      "lemma": "detect",
+      "level": "B2",
+      "hebrew": "לְגַלּוֹת; לְאַתֵּר",
+      "explanation_hebrew": "לְהַבְחִין בְּמַשֶּׁהוּ שֶׁקָּשֶׁה לִרְאוֹת",
+      "pronunciation_hebrew": "דִּיטֶקְט",
+      "example": "The device can detect tiny changes in light."
+    },
+    {
+      "word": "infrared",
+      "lemma": "infrared",
       "level": "C1",
-      "hebrew": "תוחלת",
-      "explanation_hebrew": "משך הזמן הצפוי, למשל תוחלת חיים",
-      "pronunciation_hebrew": "אֶקְסְפֶּקְטַנְסִי",
-      "example": "Life expectancy has risen over time."
+      "hebrew": "תַּת־אָדֹם",
+      "explanation_hebrew": "סוּג שֶׁל אוֹר שֶׁהָעַיִן אֵינָהּ רוֹאָה",
+      "pronunciation_hebrew": "אִינְפְרָארֶד",
+      "example": "Infrared light can pass through dust."
     },
     {
-      "word": "widened",
-      "lemma": "widen",
+      "word": "brightness",
+      "lemma": "brightness",
       "level": "B2",
-      "hebrew": "התרחב, גדל",
-      "explanation_hebrew": "נעשה רחב או גדול יותר",
-      "pronunciation_hebrew": "וַוייְדֶנְד",
-      "example": "The health gap has widened."
+      "hebrew": "בְּהִירוּת",
+      "explanation_hebrew": "מִדַּת הָאוֹר אוֹ הַזֹּהַר שֶׁל מַשֶּׁהוּ",
+      "pronunciation_hebrew": "בְּרַיְטְנֶס",
+      "example": "The star's brightness changed slightly."
     },
     {
-      "word": "wealthiest",
-      "lemma": "wealthy",
+      "word": "gravity",
+      "lemma": "gravity",
       "level": "B2",
-      "hebrew": "העשירים ביותר",
-      "explanation_hebrew": "בעלי הכי הרבה כסף",
-      "pronunciation_hebrew": "וֶולְתִיאֶסְט",
-      "example": "The gap runs from the wealthiest to the poorest."
+      "hebrew": "כֹּחַ הַמְשִׁיכָה",
+      "explanation_hebrew": "הַכֹּחַ הַמּוֹשֵׁךְ עֲצָמִים זֶה אֶל זֶה",
+      "pronunciation_hebrew": "גְּרָבִיטִי",
+      "example": "Gravity keeps the planets in orbit."
     },
     {
-      "word": "restore",
-      "lemma": "restore",
+      "word": "bends",
+      "lemma": "bend",
+      "level": "B1",
+      "hebrew": "מְעַקֵּם; מַטֶּה",
+      "explanation_hebrew": "גּוֹרֵם לְמַשֶּׁהוּ לְהִתְכּוֹפֵף אוֹ לְשַׁנּוֹת כִּוּוּן",
+      "pronunciation_hebrew": "בֶּנְדְז",
+      "example": "The glass bends the light that passes through it."
+    },
+    {
+      "word": "orbiting",
+      "lemma": "orbit",
       "level": "B2",
-      "hebrew": "לשקם, להשיב",
-      "explanation_hebrew": "להחזיר למצב קודם",
-      "pronunciation_hebrew": "רִיסְטוֹר",
-      "example": "We must restore the promise."
+      "hebrew": "מַקִּיף בְּמַסְלוּל",
+      "explanation_hebrew": "נָע בְּמַסְלוּל סְבִיב גּוּף אַחֵר",
+      "pronunciation_hebrew": "אוֹרְבִּיטִינְג",
+      "example": "The satellite is orbiting the Earth."
     },
     {
-      "word": "blossomed",
-      "lemma": "blossom",
+      "word": "calibrate",
+      "lemma": "calibrate",
       "level": "C1",
-      "hebrew": "פרחה, שגשגה",
-      "explanation_hebrew": "התפתחה יפה והתקדמה",
-      "pronunciation_hebrew": "בְּלוֹסַמְד",
-      "example": "Her daughter has blossomed with reading."
+      "hebrew": "לְכַיֵּל",
+      "explanation_hebrew": "לְכַוֵּן מַכְשִׁיר כְּדֵי שֶׁיִּמְדֹּד בְּדִיּוּק",
+      "pronunciation_hebrew": "קַלִיבְּרֵייט",
+      "example": "Engineers calibrate the instrument before each test."
+    },
+    {
+      "word": "remarkable",
+      "lemma": "remarkable",
+      "level": "B2",
+      "hebrew": "יוֹצֵא דֹּפֶן",
+      "explanation_hebrew": "רָאוּי לְתְשׂוּמֶת לֵב בְּשֶׁל אֵיכוּתוֹ",
+      "pronunciation_hebrew": "רִמַרְקֵבְּל",
+      "example": "The scientists made a remarkable discovery."
+    },
+    {
+      "word": "shrouded",
+      "lemma": "shroud",
+      "level": "C1",
+      "hebrew": "עָטוּף; מְכֻסֶּה",
+      "explanation_hebrew": "מְכֻסֶּה אוֹ נִסְתָּר, לְעִתִּים קְרוֹבוֹת בְּמִסְתּוֹרִין",
+      "pronunciation_hebrew": "שְׁרַאוּדֶד",
+      "example": "The mountain was shrouded in mist."
+    },
+    {
+      "word": "instrumental",
+      "lemma": "instrumental",
+      "level": "C1",
+      "hebrew": "בַּעַל תַּפְקִיד מַכְרִיעַ",
+      "explanation_hebrew": "שֶׁתָּרַם רַבּוֹת לְהַשָּׂגַת מַטָּרָה",
+      "pronunciation_hebrew": "אִינְסְטְרוּמֶנְטָל",
+      "example": "She was instrumental in launching the project."
+    },
+    {
+      "word": "invisible",
+      "lemma": "invisible",
+      "level": "B2",
+      "hebrew": "בִּלְתִּי נִרְאֶה",
+      "explanation_hebrew": "מַשֶּׁהוּ שֶׁאִי אֶפְשָׁר לִרְאוֹת",
+      "pronunciation_hebrew": "אִינְוִיזִבְּל",
+      "example": "Dark matter is completely invisible."
+    },
+    {
+      "word": "repulsive",
+      "lemma": "repulsive",
+      "level": "C1",
+      "hebrew": "דּוֹחֶה",
+      "explanation_hebrew": "כֹּחַ שֶׁדּוֹחֶה עֲצָמִים זֶה מִזֶּה",
+      "pronunciation_hebrew": "רִפַּלְסִיב",
+      "example": "The two magnets produced a repulsive force."
     }
   ],
   "quiz": [
     {
       "id": "B-q1",
-      "word": "progress",
+      "word": "reveal",
       "type": "english_to_hebrew",
-      "question": "What does “progress” mean?",
+      "question": "What does “reveal” mean?",
       "options": [
-        "יסוד, בסיס",
-        "תוכניות, מיזמים",
-        "התקדמות",
-        "הדגיש, הבליט"
+        "לִלְכֹּד; לְצַלֵּם",
+        "יוֹצֵא דֹּפֶן",
+        "תַּצְפִּיּוֹת",
+        "לַחְשֹׂף"
       ],
-      "correct_answer": "התקדמות",
-      "explanation_hebrew": "“progress” פירושו התקדמות."
+      "correct_answer": "לַחְשֹׂף",
+      "explanation_hebrew": "“reveal” פירושו לַחְשֹׂף."
     },
     {
       "id": "B-q2",
-      "word": "foundation",
+      "word": "capture",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “יסוד, בסיס”?",
+      "question": "איזו מילה באנגלית פירושה “לִלְכֹּד; לְצַלֵּם”?",
       "options": [
-        "highlighted",
-        "inequality",
-        "foundation",
-        "schemes"
+        "capture",
+        "shrouded",
+        "mirror",
+        "mission"
       ],
-      "correct_answer": "foundation",
-      "explanation_hebrew": "המילה “foundation” פירושה יסוד, בסיס."
+      "correct_answer": "capture",
+      "explanation_hebrew": "המילה “capture” פירושה לִלְכֹּד; לְצַלֵּם."
     },
     {
       "id": "B-q3",
-      "word": "schemes",
+      "word": "vantage",
       "type": "english_to_hebrew",
-      "question": "What does “schemes” mean?",
+      "question": "What does “vantage” mean?",
       "options": [
-        "מקופח, נחשל",
-        "אי-שוויון",
-        "הדגיש, הבליט",
-        "תוכניות, מיזמים"
+        "סֶקֶר; סְרִיקָה",
+        "נְקֻדַּת תַּצְפִּית",
+        "תַּת־אָדֹם",
+        "פָּנוֹרָמִי"
       ],
-      "correct_answer": "תוכניות, מיזמים",
-      "explanation_hebrew": "“schemes” פירושו תוכניות, מיזמים."
+      "correct_answer": "נְקֻדַּת תַּצְפִּית",
+      "explanation_hebrew": "“vantage” פירושו נְקֻדַּת תַּצְפִּית."
     },
     {
       "id": "B-q4",
-      "word": "highlighted",
+      "word": "mission",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “הדגיש, הבליט”?",
+      "question": "איזו מילה באנגלית פירושה “מְשִׁימָה”?",
       "options": [
-        "highlighted",
-        "inequality",
-        "transfixed",
-        "deprived"
+        "mission",
+        "calibrate",
+        "capture",
+        "bends"
       ],
-      "correct_answer": "highlighted",
-      "explanation_hebrew": "המילה “highlighted” פירושה הדגיש, הבליט."
+      "correct_answer": "mission",
+      "explanation_hebrew": "המילה “mission” פירושה מְשִׁימָה."
     },
     {
       "id": "B-q5",
-      "word": "inequality",
+      "word": "expanding",
       "type": "english_to_hebrew",
-      "question": "What does “inequality” mean?",
+      "question": "What does “expanding” mean?",
       "options": [
-        "שגרה",
-        "אי-שוויון",
-        "מרותק, קפוא מהתפעלות",
-        "מקופח, נחשל"
+        "כֹּחַ הַמְשִׁיכָה",
+        "בְּהִירוּת",
+        "מִתְרַחֵב",
+        "לַחְשֹׂף"
       ],
-      "correct_answer": "אי-שוויון",
-      "explanation_hebrew": "“inequality” פירושו אי-שוויון."
+      "correct_answer": "מִתְרַחֵב",
+      "explanation_hebrew": "“expanding” פירושו מִתְרַחֵב."
     },
     {
       "id": "B-q6",
-      "word": "deprived",
+      "word": "resolution",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “מקופח, נחשל”?",
+      "question": "איזו מילה באנגלית פירושה “רְזוֹלוּצְיָה; חַדּוּת”?",
       "options": [
-        "deprived",
-        "confidence",
-        "routine",
-        "transfixed"
+        "capture",
+        "vantage",
+        "resolution",
+        "bends"
       ],
-      "correct_answer": "deprived",
-      "explanation_hebrew": "המילה “deprived” פירושה מקופח, נחשל."
+      "correct_answer": "resolution",
+      "explanation_hebrew": "המילה “resolution” פירושה רְזוֹלוּצְיָה; חַדּוּת."
     },
     {
       "id": "B-q7",
-      "word": "transfixed",
+      "word": "neighbouring",
       "type": "english_to_hebrew",
-      "question": "What does “transfixed” mean?",
+      "question": "What does “neighbouring” mean?",
       "options": [
-        "ביטחון עצמי",
-        "התפתחות",
-        "מרותק, קפוא מהתפעלות",
-        "שגרה"
+        "רְזוֹלוּצְיָה; חַדּוּת",
+        "אַסְטְרוֹנוֹמְיָה",
+        "בַּעַל תַּפְקִיד מַכְרִיעַ",
+        "שָׁכֵן; סָמוּךְ"
       ],
-      "correct_answer": "מרותק, קפוא מהתפעלות",
-      "explanation_hebrew": "“transfixed” פירושו מרותק, קפוא מהתפעלות."
+      "correct_answer": "שָׁכֵן; סָמוּךְ",
+      "explanation_hebrew": "“neighbouring” פירושו שָׁכֵן; סָמוּךְ."
     },
     {
       "id": "B-q8",
-      "word": "routine",
+      "word": "observations",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “שגרה”?",
+      "question": "איזו מילה באנגלית פירושה “תַּצְפִּיּוֹת”?",
       "options": [
-        "confidence",
-        "readiness",
-        "development",
-        "routine"
+        "capture",
+        "brightness",
+        "observations",
+        "instrumental"
       ],
-      "correct_answer": "routine",
-      "explanation_hebrew": "המילה “routine” פירושה שגרה."
+      "correct_answer": "observations",
+      "explanation_hebrew": "המילה “observations” פירושה תַּצְפִּיּוֹת."
     },
     {
       "id": "B-q9",
-      "word": "confidence",
+      "word": "panoramic",
       "type": "english_to_hebrew",
-      "question": "What does “confidence” mean?",
+      "question": "What does “panoramic” mean?",
       "options": [
-        "מוכנות",
-        "ביטחון עצמי",
-        "רווחה, שלומות",
-        "התפתחות"
+        "לִלְכֹּד; לְצַלֵּם",
+        "סֶקֶר; סְרִיקָה",
+        "שָׁכֵן; סָמוּךְ",
+        "פָּנוֹרָמִי"
       ],
-      "correct_answer": "ביטחון עצמי",
-      "explanation_hebrew": "“confidence” פירושו ביטחון עצמי."
+      "correct_answer": "פָּנוֹרָמִי",
+      "explanation_hebrew": "“panoramic” פירושו פָּנוֹרָמִי."
     },
     {
       "id": "B-q10",
-      "word": "development",
+      "word": "extraordinarily",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “התפתחות”?",
+      "question": "איזו מילה באנגלית פירושה “בְּאֹפֶן יוֹצֵא דֹּפֶן”?",
       "options": [
-        "readiness",
-        "development",
-        "juggling",
-        "wellbeing"
+        "mirror",
+        "remarkable",
+        "extraordinarily",
+        "panoramic"
       ],
-      "correct_answer": "development",
-      "explanation_hebrew": "המילה “development” פירושה התפתחות."
+      "correct_answer": "extraordinarily",
+      "explanation_hebrew": "המילה “extraordinarily” פירושה בְּאֹפֶן יוֹצֵא דֹּפֶן."
     },
     {
       "id": "B-q11",
-      "word": "readiness",
+      "word": "mirror",
       "type": "english_to_hebrew",
-      "question": "What does “readiness” mean?",
+      "question": "What does “mirror” mean?",
       "options": [
-        "טיפול בילדים",
-        "רווחה, שלומות",
-        "מוכנות",
-        "מתמרן בין, מנהל במקביל"
+        "תַּצְפִּיּוֹת",
+        "מַרְאָה",
+        "רְזוֹלוּצְיָה; חַדּוּת",
+        "לְכַיֵּל"
       ],
-      "correct_answer": "מוכנות",
-      "explanation_hebrew": "“readiness” פירושו מוכנות."
+      "correct_answer": "מַרְאָה",
+      "explanation_hebrew": "“mirror” פירושו מַרְאָה."
     },
     {
       "id": "B-q12",
-      "word": "wellbeing",
+      "word": "survey",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “רווחה, שלומות”?",
+      "question": "איזו מילה באנגלית פירושה “סֶקֶר; סְרִיקָה”?",
       "options": [
-        "pressures",
-        "childcare",
-        "wellbeing",
-        "juggling"
+        "gravity",
+        "repulsive",
+        "observations",
+        "survey"
       ],
-      "correct_answer": "wellbeing",
-      "explanation_hebrew": "המילה “wellbeing” פירושה רווחה, שלומות."
+      "correct_answer": "survey",
+      "explanation_hebrew": "המילה “survey” פירושה סֶקֶר; סְרִיקָה."
     },
     {
       "id": "B-q13",
-      "word": "juggling",
+      "word": "astronomy",
       "type": "english_to_hebrew",
-      "question": "What does “juggling” mean?",
+      "question": "What does “astronomy” mean?",
       "options": [
-        "שקוע, מרוכז",
-        "מתמרן בין, מנהל במקביל",
-        "לחצים",
-        "טיפול בילדים"
+        "פָּנוֹרָמִי",
+        "יוֹצֵא דֹּפֶן",
+        "אַסְטְרוֹנוֹמְיָה",
+        "נְקֻדַּת תַּצְפִּית"
       ],
-      "correct_answer": "מתמרן בין, מנהל במקביל",
-      "explanation_hebrew": "“juggling” פירושו מתמרן בין, מנהל במקביל."
+      "correct_answer": "אַסְטְרוֹנוֹמְיָה",
+      "explanation_hebrew": "“astronomy” פירושו אַסְטְרוֹנוֹמְיָה."
     },
     {
       "id": "B-q14",
-      "word": "childcare",
+      "word": "detect",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “טיפול בילדים”?",
+      "question": "איזו מילה באנגלית פירושה “לְגַלּוֹת; לְאַתֵּר”?",
       "options": [
-        "childcare",
-        "pressures",
-        "storytelling",
-        "absorbed"
+        "infrared",
+        "expanding",
+        "detect",
+        "gravity"
       ],
-      "correct_answer": "childcare",
-      "explanation_hebrew": "המילה “childcare” פירושה טיפול בילדים."
+      "correct_answer": "detect",
+      "explanation_hebrew": "המילה “detect” פירושה לְגַלּוֹת; לְאַתֵּר."
     },
     {
       "id": "B-q15",
-      "word": "pressures",
+      "word": "infrared",
       "type": "english_to_hebrew",
-      "question": "What does “pressures” mean?",
+      "question": "What does “infrared” mean?",
       "options": [
-        "שקוע, מרוכז",
-        "סיפור סיפורים",
-        "לחצים",
-        "גורמים מכריעים"
+        "תַּת־אָדֹם",
+        "מְעַקֵּם; מַטֶּה",
+        "בַּעַל תַּפְקִיד מַכְרִיעַ",
+        "מַרְאָה"
       ],
-      "correct_answer": "לחצים",
-      "explanation_hebrew": "“pressures” פירושו לחצים."
+      "correct_answer": "תַּת־אָדֹם",
+      "explanation_hebrew": "“infrared” פירושו תַּת־אָדֹם."
     },
     {
       "id": "B-q16",
-      "word": "absorbed",
+      "word": "brightness",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “שקוע, מרוכז”?",
+      "question": "איזו מילה באנגלית פירושה “בְּהִירוּת”?",
       "options": [
-        "storytelling",
-        "crucial",
-        "determinants",
-        "absorbed"
+        "brightness",
+        "vantage",
+        "orbiting",
+        "panoramic"
       ],
-      "correct_answer": "absorbed",
-      "explanation_hebrew": "המילה “absorbed” פירושה שקוע, מרוכז."
+      "correct_answer": "brightness",
+      "explanation_hebrew": "המילה “brightness” פירושה בְּהִירוּת."
     },
     {
       "id": "B-q17",
-      "word": "storytelling",
+      "word": "gravity",
       "type": "english_to_hebrew",
-      "question": "What does “storytelling” mean?",
+      "question": "What does “gravity” mean?",
       "options": [
-        "סיפור סיפורים",
-        "עשור",
-        "גורמים מכריעים",
-        "מכריע, חיוני"
+        "שָׁכֵן; סָמוּךְ",
+        "פָּנוֹרָמִי",
+        "בְּאֹפֶן יוֹצֵא דֹּפֶן",
+        "כֹּחַ הַמְשִׁיכָה"
       ],
-      "correct_answer": "סיפור סיפורים",
-      "explanation_hebrew": "“storytelling” פירושו סיפור סיפורים."
+      "correct_answer": "כֹּחַ הַמְשִׁיכָה",
+      "explanation_hebrew": "“gravity” פירושו כֹּחַ הַמְשִׁיכָה."
     },
     {
       "id": "B-q18",
-      "word": "determinants",
+      "word": "bends",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “גורמים מכריעים”?",
+      "question": "איזו מילה באנגלית פירושה “מְעַקֵּם; מַטֶּה”?",
       "options": [
-        "decade",
-        "expectancy",
-        "determinants",
-        "crucial"
+        "bends",
+        "infrared",
+        "capture",
+        "observations"
       ],
-      "correct_answer": "determinants",
-      "explanation_hebrew": "המילה “determinants” פירושה גורמים מכריעים."
+      "correct_answer": "bends",
+      "explanation_hebrew": "המילה “bends” פירושה מְעַקֵּם; מַטֶּה."
     },
     {
       "id": "B-q19",
-      "word": "crucial",
+      "word": "orbiting",
       "type": "english_to_hebrew",
-      "question": "What does “crucial” mean?",
+      "question": "What does “orbiting” mean?",
       "options": [
-        "עשור",
-        "התרחב, גדל",
-        "מכריע, חיוני",
-        "תוחלת"
+        "תַּת־אָדֹם",
+        "בְּהִירוּת",
+        "לַחְשֹׂף",
+        "מַקִּיף בְּמַסְלוּל"
       ],
-      "correct_answer": "מכריע, חיוני",
-      "explanation_hebrew": "“crucial” פירושו מכריע, חיוני."
+      "correct_answer": "מַקִּיף בְּמַסְלוּל",
+      "explanation_hebrew": "“orbiting” פירושו מַקִּיף בְּמַסְלוּל."
     },
     {
       "id": "B-q20",
-      "word": "decade",
+      "word": "calibrate",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “עשור”?",
+      "question": "איזו מילה באנגלית פירושה “לְכַיֵּל”?",
       "options": [
-        "expectancy",
-        "widened",
-        "decade",
-        "wealthiest"
+        "instrumental",
+        "remarkable",
+        "calibrate",
+        "mirror"
       ],
-      "correct_answer": "decade",
-      "explanation_hebrew": "המילה “decade” פירושה עשור."
+      "correct_answer": "calibrate",
+      "explanation_hebrew": "המילה “calibrate” פירושה לְכַיֵּל."
     },
     {
       "id": "B-q21",
-      "word": "expectancy",
+      "word": "remarkable",
       "type": "english_to_hebrew",
-      "question": "What does “expectancy” mean?",
+      "question": "What does “remarkable” mean?",
       "options": [
-        "לשקם, להשיב",
-        "העשירים ביותר",
-        "התרחב, גדל",
-        "תוחלת"
+        "יוֹצֵא דֹּפֶן",
+        "לְגַלּוֹת; לְאַתֵּר",
+        "כֹּחַ הַמְשִׁיכָה",
+        "לִלְכֹּד; לְצַלֵּם"
       ],
-      "correct_answer": "תוחלת",
-      "explanation_hebrew": "“expectancy” פירושו תוחלת."
+      "correct_answer": "יוֹצֵא דֹּפֶן",
+      "explanation_hebrew": "“remarkable” פירושו יוֹצֵא דֹּפֶן."
     },
     {
       "id": "B-q22",
-      "word": "widened",
+      "word": "shrouded",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “התרחב, גדל”?",
+      "question": "איזו מילה באנגלית פירושה “עָטוּף; מְכֻסֶּה”?",
       "options": [
-        "blossomed",
-        "wealthiest",
-        "restore",
-        "widened"
+        "capture",
+        "shrouded",
+        "calibrate",
+        "resolution"
       ],
-      "correct_answer": "widened",
-      "explanation_hebrew": "המילה “widened” פירושה התרחב, גדל."
+      "correct_answer": "shrouded",
+      "explanation_hebrew": "המילה “shrouded” פירושה עָטוּף; מְכֻסֶּה."
     },
     {
       "id": "B-q23",
-      "word": "wealthiest",
+      "word": "instrumental",
       "type": "english_to_hebrew",
-      "question": "What does “wealthiest” mean?",
+      "question": "What does “instrumental” mean?",
       "options": [
-        "העשירים ביותר",
-        "פרחה, שגשגה",
-        "התקדמות",
-        "לשקם, להשיב"
+        "בְּהִירוּת",
+        "בַּעַל תַּפְקִיד מַכְרִיעַ",
+        "לַחְשֹׂף",
+        "תַּצְפִּיּוֹת"
       ],
-      "correct_answer": "העשירים ביותר",
-      "explanation_hebrew": "“wealthiest” פירושו העשירים ביותר."
+      "correct_answer": "בַּעַל תַּפְקִיד מַכְרִיעַ",
+      "explanation_hebrew": "“instrumental” פירושו בַּעַל תַּפְקִיד מַכְרִיעַ."
     },
     {
       "id": "B-q24",
-      "word": "restore",
+      "word": "invisible",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “לשקם, להשיב”?",
+      "question": "איזו מילה באנגלית פירושה “בִּלְתִּי נִרְאֶה”?",
       "options": [
-        "foundation",
-        "blossomed",
-        "restore",
-        "progress"
+        "invisible",
+        "resolution",
+        "vantage",
+        "neighbouring"
       ],
-      "correct_answer": "restore",
-      "explanation_hebrew": "המילה “restore” פירושה לשקם, להשיב."
+      "correct_answer": "invisible",
+      "explanation_hebrew": "המילה “invisible” פירושה בִּלְתִּי נִרְאֶה."
     },
     {
       "id": "B-q25",
-      "word": "blossomed",
+      "word": "repulsive",
       "type": "english_to_hebrew",
-      "question": "What does “blossomed” mean?",
+      "question": "What does “repulsive” mean?",
       "options": [
-        "פרחה, שגשגה",
-        "התקדמות",
-        "יסוד, בסיס",
-        "תוכניות, מיזמים"
+        "יוֹצֵא דֹּפֶן",
+        "לַחְשֹׂף",
+        "נְקֻדַּת תַּצְפִּית",
+        "דּוֹחֶה"
       ],
-      "correct_answer": "פרחה, שגשגה",
-      "explanation_hebrew": "“blossomed” פירושו פרחה, שגשגה."
+      "correct_answer": "דּוֹחֶה",
+      "explanation_hebrew": "“repulsive” פירושו דּוֹחֶה."
     }
   ]
 }

@@ -1,0 +1,600 @@
+{
+  "date": "2026-12-08",
+  "id": "B",
+  "level": "B",
+  "level_label": "B — Intermediate English",
+  "title": "Nasa publishes first images of the Universe from new space telescope",
+  "source": "BBC",
+  "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o",
+  "published_at": "2026-12-07T21:42:06+00:00",
+  "age_hours_at_selection": 4.52,
+  "word_count": 842,
+  "generated_at": "2026-12-08T02:13:26.726685+00:00",
+  "difficulty_reason": "Science report of moderate length with some technical terms and explanatory passages; B1/B2/C1 vocabulary and a little background in astronomy helps but is not required.",
+  "settings": {
+    "source_mode": "BBC-only",
+    "freshness_limit_hours": 12.0,
+    "history_exclusion": true,
+    "vocabulary_count": 25,
+    "quiz_enabled": true
+  },
+  "words": [
+    {
+      "word": "reveal",
+      "lemma": "reveal",
+      "level": "B2",
+      "hebrew": "לַחְשֹׂף",
+      "explanation_hebrew": "לְהַרְאוֹת אוֹ לְגַלּוֹת מַשֶּׁהוּ שֶׁהָיָה נִסְתָּר",
+      "pronunciation_hebrew": "רִיוִיל",
+      "example": "The report may reveal new details."
+    },
+    {
+      "word": "capture",
+      "lemma": "capture",
+      "level": "B2",
+      "hebrew": "לִלְכֹּד; לְצַלֵּם",
+      "explanation_hebrew": "לִתְפֹּס אוֹ לְהַנְצִיחַ מַשֶּׁהוּ בִּתְמוּנָה",
+      "pronunciation_hebrew": "קַפְּצֶ'ר",
+      "example": "The camera can capture fine detail."
+    },
+    {
+      "word": "vantage",
+      "lemma": "vantage",
+      "level": "C1",
+      "hebrew": "נְקֻדַּת תַּצְפִּית",
+      "explanation_hebrew": "מָקוֹם שֶׁמִּמֶּנּוּ רוֹאִים הֵיטֵב",
+      "pronunciation_hebrew": "וַנְטֵיג'",
+      "example": "From this vantage point you can see the whole valley."
+    },
+    {
+      "word": "mission",
+      "lemma": "mission",
+      "level": "B1",
+      "hebrew": "מְשִׁימָה",
+      "explanation_hebrew": "מַטָּרָה חֲשׁוּבָה שֶׁיֵּשׁ לְהַשְׁלִים",
+      "pronunciation_hebrew": "מִישֶׁן",
+      "example": "The space mission lasted five years."
+    },
+    {
+      "word": "expanding",
+      "lemma": "expand",
+      "level": "B2",
+      "hebrew": "מִתְרַחֵב",
+      "explanation_hebrew": "גָּדֵל אוֹ מִתְפַּשֵּׁט בְּגֹדֶל אוֹ בְּהֶקֵּף",
+      "pronunciation_hebrew": "אֶקְסְפַּנְדִּינְג",
+      "example": "The universe is constantly expanding."
+    },
+    {
+      "word": "resolution",
+      "lemma": "resolution",
+      "level": "C1",
+      "hebrew": "רְזוֹלוּצְיָה; חַדּוּת",
+      "explanation_hebrew": "מִדַּת הַחַדּוּת שֶׁל תְּמוּנָה אוֹ מָסָךְ",
+      "pronunciation_hebrew": "רֶזוֹלוּשֶׁן",
+      "example": "The screen displays images at high resolution."
+    },
+    {
+      "word": "neighbouring",
+      "lemma": "neighbouring",
+      "level": "B2",
+      "hebrew": "שָׁכֵן; סָמוּךְ",
+      "explanation_hebrew": "נִמְצָא קָרוֹב אוֹ צָמוּד לְמַשֶּׁהוּ",
+      "pronunciation_hebrew": "נֵייבֶּרִינְג",
+      "example": "They travelled to a neighbouring country."
+    },
+    {
+      "word": "observations",
+      "lemma": "observation",
+      "level": "B2",
+      "hebrew": "תַּצְפִּיּוֹת",
+      "explanation_hebrew": "פְּעֻלּוֹת שֶׁל הִסְתַּכְּלוּת וּבְחִינָה מְדֻקְדֶּקֶת",
+      "pronunciation_hebrew": "אוֹבְּזֶרְוֵיישֶׁנְס",
+      "example": "The scientist recorded her observations carefully."
+    },
+    {
+      "word": "panoramic",
+      "lemma": "panoramic",
+      "level": "C1",
+      "hebrew": "פָּנוֹרָמִי",
+      "explanation_hebrew": "נוֹף רָחָב הַמַּשְׁקִיף עַל שֶׁטַח גָּדוֹל",
+      "pronunciation_hebrew": "פָּנוֹרָמִיק",
+      "example": "The hotel offers a panoramic view of the city."
+    },
+    {
+      "word": "extraordinarily",
+      "lemma": "extraordinarily",
+      "level": "C1",
+      "hebrew": "בְּאֹפֶן יוֹצֵא דֹּפֶן",
+      "explanation_hebrew": "בְּמִדָּה חֲרִיגָה וּמַרְשִׁימָה",
+      "pronunciation_hebrew": "אֶקְסְטְרָאוֹרְדִינֶרִילִי",
+      "example": "The team performed extraordinarily well."
+    },
+    {
+      "word": "mirror",
+      "lemma": "mirror",
+      "level": "B1",
+      "hebrew": "מַרְאָה",
+      "explanation_hebrew": "מִשְׁטָח שֶׁמַּחְזִיר אוֹר וּמַרְאֶה בָּבוּאָה",
+      "pronunciation_hebrew": "מִירוֹר",
+      "example": "The telescope's main mirror is very large."
+    },
+    {
+      "word": "survey",
+      "lemma": "survey",
+      "level": "B2",
+      "hebrew": "סֶקֶר; סְרִיקָה",
+      "explanation_hebrew": "בְּחִינָה אוֹ מְדִידָה שִׁיטָתִית שֶׁל שֶׁטַח",
+      "pronunciation_hebrew": "סֶרְוֵיי",
+      "example": "They carried out a survey of the night sky."
+    },
+    {
+      "word": "astronomy",
+      "lemma": "astronomy",
+      "level": "B2",
+      "hebrew": "אַסְטְרוֹנוֹמְיָה",
+      "explanation_hebrew": "הַמַּדָּע הָעוֹסֵק בַּכּוֹכָבִים וּבֶחָלָל",
+      "pronunciation_hebrew": "אַסְטְרוֹנוֹמִי",
+      "example": "She studies astronomy at university."
+    },
+    {
+      "word": "detect",
+      "lemma": "detect",
+      "level": "B2",
+      "hebrew": "לְגַלּוֹת; לְאַתֵּר",
+      "explanation_hebrew": "לְהַבְחִין בְּמַשֶּׁהוּ שֶׁקָּשֶׁה לִרְאוֹת",
+      "pronunciation_hebrew": "דִּיטֶקְט",
+      "example": "The device can detect tiny changes in light."
+    },
+    {
+      "word": "infrared",
+      "lemma": "infrared",
+      "level": "C1",
+      "hebrew": "תַּת־אָדֹם",
+      "explanation_hebrew": "סוּג שֶׁל אוֹר שֶׁהָעַיִן אֵינָהּ רוֹאָה",
+      "pronunciation_hebrew": "אִינְפְרָארֶד",
+      "example": "Infrared light can pass through dust."
+    },
+    {
+      "word": "brightness",
+      "lemma": "brightness",
+      "level": "B2",
+      "hebrew": "בְּהִירוּת",
+      "explanation_hebrew": "מִדַּת הָאוֹר אוֹ הַזֹּהַר שֶׁל מַשֶּׁהוּ",
+      "pronunciation_hebrew": "בְּרַיְטְנֶס",
+      "example": "The star's brightness changed slightly."
+    },
+    {
+      "word": "gravity",
+      "lemma": "gravity",
+      "level": "B2",
+      "hebrew": "כֹּחַ הַמְשִׁיכָה",
+      "explanation_hebrew": "הַכֹּחַ הַמּוֹשֵׁךְ עֲצָמִים זֶה אֶל זֶה",
+      "pronunciation_hebrew": "גְּרָבִיטִי",
+      "example": "Gravity keeps the planets in orbit."
+    },
+    {
+      "word": "bends",
+      "lemma": "bend",
+      "level": "B1",
+      "hebrew": "מְעַקֵּם; מַטֶּה",
+      "explanation_hebrew": "גּוֹרֵם לְמַשֶּׁהוּ לְהִתְכּוֹפֵף אוֹ לְשַׁנּוֹת כִּוּוּן",
+      "pronunciation_hebrew": "בֶּנְדְז",
+      "example": "The glass bends the light that passes through it."
+    },
+    {
+      "word": "orbiting",
+      "lemma": "orbit",
+      "level": "B2",
+      "hebrew": "מַקִּיף בְּמַסְלוּל",
+      "explanation_hebrew": "נָע בְּמַסְלוּל סְבִיב גּוּף אַחֵר",
+      "pronunciation_hebrew": "אוֹרְבִּיטִינְג",
+      "example": "The satellite is orbiting the Earth."
+    },
+    {
+      "word": "calibrate",
+      "lemma": "calibrate",
+      "level": "C1",
+      "hebrew": "לְכַיֵּל",
+      "explanation_hebrew": "לְכַוֵּן מַכְשִׁיר כְּדֵי שֶׁיִּמְדֹּד בְּדִיּוּק",
+      "pronunciation_hebrew": "קַלִיבְּרֵייט",
+      "example": "Engineers calibrate the instrument before each test."
+    },
+    {
+      "word": "remarkable",
+      "lemma": "remarkable",
+      "level": "B2",
+      "hebrew": "יוֹצֵא דֹּפֶן",
+      "explanation_hebrew": "רָאוּי לְתְשׂוּמֶת לֵב בְּשֶׁל אֵיכוּתוֹ",
+      "pronunciation_hebrew": "רִמַרְקֵבְּל",
+      "example": "The scientists made a remarkable discovery."
+    },
+    {
+      "word": "shrouded",
+      "lemma": "shroud",
+      "level": "C1",
+      "hebrew": "עָטוּף; מְכֻסֶּה",
+      "explanation_hebrew": "מְכֻסֶּה אוֹ נִסְתָּר, לְעִתִּים קְרוֹבוֹת בְּמִסְתּוֹרִין",
+      "pronunciation_hebrew": "שְׁרַאוּדֶד",
+      "example": "The mountain was shrouded in mist."
+    },
+    {
+      "word": "instrumental",
+      "lemma": "instrumental",
+      "level": "C1",
+      "hebrew": "בַּעַל תַּפְקִיד מַכְרִיעַ",
+      "explanation_hebrew": "שֶׁתָּרַם רַבּוֹת לְהַשָּׂגַת מַטָּרָה",
+      "pronunciation_hebrew": "אִינְסְטְרוּמֶנְטָל",
+      "example": "She was instrumental in launching the project."
+    },
+    {
+      "word": "invisible",
+      "lemma": "invisible",
+      "level": "B2",
+      "hebrew": "בִּלְתִּי נִרְאֶה",
+      "explanation_hebrew": "מַשֶּׁהוּ שֶׁאִי אֶפְשָׁר לִרְאוֹת",
+      "pronunciation_hebrew": "אִינְוִיזִבְּל",
+      "example": "Dark matter is completely invisible."
+    },
+    {
+      "word": "repulsive",
+      "lemma": "repulsive",
+      "level": "C1",
+      "hebrew": "דּוֹחֶה",
+      "explanation_hebrew": "כֹּחַ שֶׁדּוֹחֶה עֲצָמִים זֶה מִזֶּה",
+      "pronunciation_hebrew": "רִפַּלְסִיב",
+      "example": "The two magnets produced a repulsive force."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "B-q1",
+      "word": "reveal",
+      "type": "english_to_hebrew",
+      "question": "What does “reveal” mean?",
+      "options": [
+        "לִלְכֹּד; לְצַלֵּם",
+        "יוֹצֵא דֹּפֶן",
+        "תַּצְפִּיּוֹת",
+        "לַחְשֹׂף"
+      ],
+      "correct_answer": "לַחְשֹׂף",
+      "explanation_hebrew": "“reveal” פירושו לַחְשֹׂף."
+    },
+    {
+      "id": "B-q2",
+      "word": "capture",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “לִלְכֹּד; לְצַלֵּם”?",
+      "options": [
+        "capture",
+        "shrouded",
+        "mirror",
+        "mission"
+      ],
+      "correct_answer": "capture",
+      "explanation_hebrew": "המילה “capture” פירושה לִלְכֹּד; לְצַלֵּם."
+    },
+    {
+      "id": "B-q3",
+      "word": "vantage",
+      "type": "english_to_hebrew",
+      "question": "What does “vantage” mean?",
+      "options": [
+        "סֶקֶר; סְרִיקָה",
+        "נְקֻדַּת תַּצְפִּית",
+        "תַּת־אָדֹם",
+        "פָּנוֹרָמִי"
+      ],
+      "correct_answer": "נְקֻדַּת תַּצְפִּית",
+      "explanation_hebrew": "“vantage” פירושו נְקֻדַּת תַּצְפִּית."
+    },
+    {
+      "id": "B-q4",
+      "word": "mission",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מְשִׁימָה”?",
+      "options": [
+        "mission",
+        "calibrate",
+        "capture",
+        "bends"
+      ],
+      "correct_answer": "mission",
+      "explanation_hebrew": "המילה “mission” פירושה מְשִׁימָה."
+    },
+    {
+      "id": "B-q5",
+      "word": "expanding",
+      "type": "english_to_hebrew",
+      "question": "What does “expanding” mean?",
+      "options": [
+        "כֹּחַ הַמְשִׁיכָה",
+        "בְּהִירוּת",
+        "מִתְרַחֵב",
+        "לַחְשֹׂף"
+      ],
+      "correct_answer": "מִתְרַחֵב",
+      "explanation_hebrew": "“expanding” פירושו מִתְרַחֵב."
+    },
+    {
+      "id": "B-q6",
+      "word": "resolution",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “רְזוֹלוּצְיָה; חַדּוּת”?",
+      "options": [
+        "capture",
+        "vantage",
+        "resolution",
+        "bends"
+      ],
+      "correct_answer": "resolution",
+      "explanation_hebrew": "המילה “resolution” פירושה רְזוֹלוּצְיָה; חַדּוּת."
+    },
+    {
+      "id": "B-q7",
+      "word": "neighbouring",
+      "type": "english_to_hebrew",
+      "question": "What does “neighbouring” mean?",
+      "options": [
+        "רְזוֹלוּצְיָה; חַדּוּת",
+        "אַסְטְרוֹנוֹמְיָה",
+        "בַּעַל תַּפְקִיד מַכְרִיעַ",
+        "שָׁכֵן; סָמוּךְ"
+      ],
+      "correct_answer": "שָׁכֵן; סָמוּךְ",
+      "explanation_hebrew": "“neighbouring” פירושו שָׁכֵן; סָמוּךְ."
+    },
+    {
+      "id": "B-q8",
+      "word": "observations",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “תַּצְפִּיּוֹת”?",
+      "options": [
+        "capture",
+        "brightness",
+        "observations",
+        "instrumental"
+      ],
+      "correct_answer": "observations",
+      "explanation_hebrew": "המילה “observations” פירושה תַּצְפִּיּוֹת."
+    },
+    {
+      "id": "B-q9",
+      "word": "panoramic",
+      "type": "english_to_hebrew",
+      "question": "What does “panoramic” mean?",
+      "options": [
+        "לִלְכֹּד; לְצַלֵּם",
+        "סֶקֶר; סְרִיקָה",
+        "שָׁכֵן; סָמוּךְ",
+        "פָּנוֹרָמִי"
+      ],
+      "correct_answer": "פָּנוֹרָמִי",
+      "explanation_hebrew": "“panoramic” פירושו פָּנוֹרָמִי."
+    },
+    {
+      "id": "B-q10",
+      "word": "extraordinarily",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “בְּאֹפֶן יוֹצֵא דֹּפֶן”?",
+      "options": [
+        "mirror",
+        "remarkable",
+        "extraordinarily",
+        "panoramic"
+      ],
+      "correct_answer": "extraordinarily",
+      "explanation_hebrew": "המילה “extraordinarily” פירושה בְּאֹפֶן יוֹצֵא דֹּפֶן."
+    },
+    {
+      "id": "B-q11",
+      "word": "mirror",
+      "type": "english_to_hebrew",
+      "question": "What does “mirror” mean?",
+      "options": [
+        "תַּצְפִּיּוֹת",
+        "מַרְאָה",
+        "רְזוֹלוּצְיָה; חַדּוּת",
+        "לְכַיֵּל"
+      ],
+      "correct_answer": "מַרְאָה",
+      "explanation_hebrew": "“mirror” פירושו מַרְאָה."
+    },
+    {
+      "id": "B-q12",
+      "word": "survey",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “סֶקֶר; סְרִיקָה”?",
+      "options": [
+        "gravity",
+        "repulsive",
+        "observations",
+        "survey"
+      ],
+      "correct_answer": "survey",
+      "explanation_hebrew": "המילה “survey” פירושה סֶקֶר; סְרִיקָה."
+    },
+    {
+      "id": "B-q13",
+      "word": "astronomy",
+      "type": "english_to_hebrew",
+      "question": "What does “astronomy” mean?",
+      "options": [
+        "פָּנוֹרָמִי",
+        "יוֹצֵא דֹּפֶן",
+        "אַסְטְרוֹנוֹמְיָה",
+        "נְקֻדַּת תַּצְפִּית"
+      ],
+      "correct_answer": "אַסְטְרוֹנוֹמְיָה",
+      "explanation_hebrew": "“astronomy” פירושו אַסְטְרוֹנוֹמְיָה."
+    },
+    {
+      "id": "B-q14",
+      "word": "detect",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “לְגַלּוֹת; לְאַתֵּר”?",
+      "options": [
+        "infrared",
+        "expanding",
+        "detect",
+        "gravity"
+      ],
+      "correct_answer": "detect",
+      "explanation_hebrew": "המילה “detect” פירושה לְגַלּוֹת; לְאַתֵּר."
+    },
+    {
+      "id": "B-q15",
+      "word": "infrared",
+      "type": "english_to_hebrew",
+      "question": "What does “infrared” mean?",
+      "options": [
+        "תַּת־אָדֹם",
+        "מְעַקֵּם; מַטֶּה",
+        "בַּעַל תַּפְקִיד מַכְרִיעַ",
+        "מַרְאָה"
+      ],
+      "correct_answer": "תַּת־אָדֹם",
+      "explanation_hebrew": "“infrared” פירושו תַּת־אָדֹם."
+    },
+    {
+      "id": "B-q16",
+      "word": "brightness",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “בְּהִירוּת”?",
+      "options": [
+        "brightness",
+        "vantage",
+        "orbiting",
+        "panoramic"
+      ],
+      "correct_answer": "brightness",
+      "explanation_hebrew": "המילה “brightness” פירושה בְּהִירוּת."
+    },
+    {
+      "id": "B-q17",
+      "word": "gravity",
+      "type": "english_to_hebrew",
+      "question": "What does “gravity” mean?",
+      "options": [
+        "שָׁכֵן; סָמוּךְ",
+        "פָּנוֹרָמִי",
+        "בְּאֹפֶן יוֹצֵא דֹּפֶן",
+        "כֹּחַ הַמְשִׁיכָה"
+      ],
+      "correct_answer": "כֹּחַ הַמְשִׁיכָה",
+      "explanation_hebrew": "“gravity” פירושו כֹּחַ הַמְשִׁיכָה."
+    },
+    {
+      "id": "B-q18",
+      "word": "bends",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מְעַקֵּם; מַטֶּה”?",
+      "options": [
+        "bends",
+        "infrared",
+        "capture",
+        "observations"
+      ],
+      "correct_answer": "bends",
+      "explanation_hebrew": "המילה “bends” פירושה מְעַקֵּם; מַטֶּה."
+    },
+    {
+      "id": "B-q19",
+      "word": "orbiting",
+      "type": "english_to_hebrew",
+      "question": "What does “orbiting” mean?",
+      "options": [
+        "תַּת־אָדֹם",
+        "בְּהִירוּת",
+        "לַחְשֹׂף",
+        "מַקִּיף בְּמַסְלוּל"
+      ],
+      "correct_answer": "מַקִּיף בְּמַסְלוּל",
+      "explanation_hebrew": "“orbiting” פירושו מַקִּיף בְּמַסְלוּל."
+    },
+    {
+      "id": "B-q20",
+      "word": "calibrate",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “לְכַיֵּל”?",
+      "options": [
+        "instrumental",
+        "remarkable",
+        "calibrate",
+        "mirror"
+      ],
+      "correct_answer": "calibrate",
+      "explanation_hebrew": "המילה “calibrate” פירושה לְכַיֵּל."
+    },
+    {
+      "id": "B-q21",
+      "word": "remarkable",
+      "type": "english_to_hebrew",
+      "question": "What does “remarkable” mean?",
+      "options": [
+        "יוֹצֵא דֹּפֶן",
+        "לְגַלּוֹת; לְאַתֵּר",
+        "כֹּחַ הַמְשִׁיכָה",
+        "לִלְכֹּד; לְצַלֵּם"
+      ],
+      "correct_answer": "יוֹצֵא דֹּפֶן",
+      "explanation_hebrew": "“remarkable” פירושו יוֹצֵא דֹּפֶן."
+    },
+    {
+      "id": "B-q22",
+      "word": "shrouded",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “עָטוּף; מְכֻסֶּה”?",
+      "options": [
+        "capture",
+        "shrouded",
+        "calibrate",
+        "resolution"
+      ],
+      "correct_answer": "shrouded",
+      "explanation_hebrew": "המילה “shrouded” פירושה עָטוּף; מְכֻסֶּה."
+    },
+    {
+      "id": "B-q23",
+      "word": "instrumental",
+      "type": "english_to_hebrew",
+      "question": "What does “instrumental” mean?",
+      "options": [
+        "בְּהִירוּת",
+        "בַּעַל תַּפְקִיד מַכְרִיעַ",
+        "לַחְשֹׂף",
+        "תַּצְפִּיּוֹת"
+      ],
+      "correct_answer": "בַּעַל תַּפְקִיד מַכְרִיעַ",
+      "explanation_hebrew": "“instrumental” פירושו בַּעַל תַּפְקִיד מַכְרִיעַ."
+    },
+    {
+      "id": "B-q24",
+      "word": "invisible",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “בִּלְתִּי נִרְאֶה”?",
+      "options": [
+        "invisible",
+        "resolution",
+        "vantage",
+        "neighbouring"
+      ],
+      "correct_answer": "invisible",
+      "explanation_hebrew": "המילה “invisible” פירושה בִּלְתִּי נִרְאֶה."
+    },
+    {
+      "id": "B-q25",
+      "word": "repulsive",
+      "type": "english_to_hebrew",
+      "question": "What does “repulsive” mean?",
+      "options": [
+        "יוֹצֵא דֹּפֶן",
+        "לַחְשֹׂף",
+        "נְקֻדַּת תַּצְפִּית",
+        "דּוֹחֶה"
+      ],
+      "correct_answer": "דּוֹחֶה",
+      "explanation_hebrew": "“repulsive” פירושו דּוֹחֶה."
+    }
+  ]
+}
