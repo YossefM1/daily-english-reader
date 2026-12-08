@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-08",
+  "article_id": "A",
+  "article_title": "Banksy tribute to Michael Caine appears in London",
+  "article_url": "https://www.bbc.co.uk/news/articles/cqy7r1j3xxrro",
+  "article_level": "A",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level A; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "A1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "Why did Banksy create the new artwork in central London?",
+      "difficulty": "A",
+      "options": [
+        "To honour actor Sir Michael Caine after his death",
+        "To advertise a new film starring Michael Caine",
+        "To protest against security cameras in London",
+        "To decorate a new Wales Office building"
+      ],
+      "correct_answer": "To honour actor Sir Michael Caine after his death",
+      "explanation_hebrew": "היצירה פורסמה כמחווה לסר מייקל קיין לאחר מותו."
+    },
+    {
+      "id": "A2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What forms the eyes in Banksy's portrait?",
+      "difficulty": "A",
+      "options": [
+        "Two painted windows",
+        "Two security cameras",
+        "Two street lights",
+        "Two pieces of glass"
+      ],
+      "correct_answer": "Two security cameras",
+      "explanation_hebrew": "שתי מצלמות אבטחה שעל הקיר משמשות כעיניים בדיוקן."
+    },
+    {
+      "id": "A3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Where did the artwork appear?",
+      "difficulty": "A",
+      "options": [
+        "Inside the National Gallery",
+        "Near Michael Caine's childhood home",
+        "On Gwydyr House, the London headquarters of the Wales Office",
+        "At a Hollywood film studio"
+      ],
+      "correct_answer": "On Gwydyr House, the London headquarters of the Wales Office",
+      "explanation_hebrew": "היצירה הופיעה על קיר בית גווידיר, מטה משרד ויילס בלונדון."
+    },
+    {
+      "id": "A4",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What does “tribute” mean in the headline?",
+      "difficulty": "A",
+      "options": [
+        "A public disagreement about art",
+        "A legal order to remove graffiti",
+        "A copy of an older painting",
+        "Something created to show respect or admiration"
+      ],
+      "correct_answer": "Something created to show respect or admiration",
+      "explanation_hebrew": "המילה tribute מתארת דבר שנוצר כדי לכבד אדם ולהביע הערכה."
+    },
+    {
+      "id": "A5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why did Georgina Westbrook quickly visit the artwork during her lunch break?",
+      "difficulty": "A",
+      "options": [
+        "She worked nearby and was excited after seeing it online",
+        "She had been asked to repair the wall",
+        "She wanted to prove the artwork was not by Banksy",
+        "She was guiding tourists around Whitehall"
+      ],
+      "correct_answer": "She worked nearby and was excited after seeing it online",
+      "explanation_hebrew": "היא עבדה ממש בקרבת מקום, ראתה את היצירה באינסטגרם וניצלה את הפסקת הצהריים כדי לראות אותה."
+    },
+    {
+      "id": "A6",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "What disagreement among visitors does the article show?",
+      "difficulty": "A",
+      "options": [
+        "Whether the wall belongs to the Wales Office",
+        "Whether Caine appeared in more than 100 films",
+        "Whether the artwork is a clever likeness or an overly simple smiley face",
+        "Whether Banksy posted the image on Instagram"
+      ],
+      "correct_answer": "Whether the artwork is a clever likeness or an overly simple smiley face",
+      "explanation_hebrew": "חלק מהמבקרים ראו מחווה מצחיקה ודומה לקיין, ואחרים חשבו שהיא פשוטה מדי ולא דומה לו."
+    },
+    {
+      "id": "A7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Give three details about how the artwork was presented and received online.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לציין שלושה פרטים מדויקים על הפרסום והתגובה ברשת.",
+      "expected_points": [
+        "Banksy posted a photo on Instagram",
+        "The caption said R.I.P. Michael Caine",
+        "The post received about 250,000 likes within two hours",
+        "It attracted almost 1,000 comments within two hours"
+      ]
+    },
+    {
+      "id": "A8",
+      "category": "inference",
+      "type": "short_answer",
+      "prompt": "Why could some people recognise Michael Caine while others could not?",
+      "difficulty": "A",
+      "rubric_hebrew": "יש להסביר כיצד המינימליזם של היצירה והידע המוקדם משפיעים על הזיהוי.",
+      "expected_points": [
+        "The portrait uses only cameras and a few painted lines",
+        "People who knew the context or familiar caricatures could see the resemblance",
+        "Some visitors found the image too simple",
+        "One tourist said she would not have known it was Caine without being told"
+      ]
+    },
+    {
+      "id": "A9",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise the artwork, its location and the mixed public reaction.",
+      "difficulty": "A",
+      "rubric_hebrew": "תשובה טובה תציג את מטרת היצירה, המראה, המקום ושתי תגובות מנוגדות.",
+      "expected_points": [
+        "A new Banksy honoured the late Sir Michael Caine",
+        "Security cameras form the eyes and painted lines form the face",
+        "It appeared on Gwydyr House near Whitehall",
+        "Some viewers praised the humour and resemblance",
+        "Others thought it was too simple or did not resemble Caine"
+      ]
+    },
+    {
+      "id": "A10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Is the simplicity of Banksy's portrait a strength or a weakness? Use at least three details from the article.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש להביע עמדה ברורה ולהסתמך על שלושה פרטים מן הכתבה.",
+      "expected_points": [
+        "A clear opinion",
+        "Reference to the use of security cameras and few painted lines",
+        "Reference to positive reactions such as funny, unexpected or a strong tribute",
+        "Reference to criticism that anyone could make it or that it lacked resemblance",
+        "A reasoned conclusion"
+      ]
+    }
+  ]
+}

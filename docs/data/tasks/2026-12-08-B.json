@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-08",
+  "article_id": "B",
+  "article_title": "Nasa publishes first images of the Universe from new space telescope",
+  "article_url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o",
+  "article_level": "B",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level B; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "B1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the main significance of the Nancy Grace Roman Telescope's first images?",
+      "difficulty": "B",
+      "options": [
+        "They prove that Hubble has stopped working",
+        "They show Roman can survey huge areas of space quickly and in extraordinary detail",
+        "They reveal the first planet known to contain life",
+        "They were taken from the surface of the Moon"
+      ],
+      "correct_answer": "They show Roman can survey huge areas of space quickly and in extraordinary detail",
+      "explanation_hebrew": "התמונות הראשונות מדגימות את יכולתו של רומן לצלם אזורים עצומים במהירות וברמת פירוט גבוהה."
+    },
+    {
+      "id": "B2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How much larger is Roman's field of view than those of Hubble and James Webb?",
+      "difficulty": "B",
+      "options": [
+        "Ten times larger",
+        "Fifty times larger",
+        "One hundred times larger",
+        "One thousand times larger"
+      ],
+      "correct_answer": "One hundred times larger",
+      "explanation_hebrew": "נאס״א מסרה ששדה הראייה של רומן גדול פי 100 משל האבל וג'יימס וב."
+    },
+    {
+      "id": "B3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How long did Roman take to observe the Large Magellanic Cloud image described in the article?",
+      "difficulty": "B",
+      "options": [
+        "About 24 hours",
+        "About one week",
+        "Several months",
+        "Several years"
+      ],
+      "correct_answer": "About 24 hours",
+      "explanation_hebrew": "התצפית ארכה כ־24 שעות, בעוד שטלסקופים קודמים היו זקוקים לשנים."
+    },
+    {
+      "id": "B4",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What is an “exoplanet”?",
+      "difficulty": "B",
+      "options": [
+        "A star hidden by dust",
+        "A galaxy close to the Milky Way",
+        "A telescope orbiting Earth",
+        "A planet outside our Solar System"
+      ],
+      "correct_answer": "A planet outside our Solar System",
+      "explanation_hebrew": "exoplanet הוא כוכב לכת שמקיף כוכב מחוץ למערכת השמש שלנו."
+    },
+    {
+      "id": "B5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why is Roman compared with Hubble's twin but also described as different?",
+      "difficulty": "B",
+      "options": [
+        "They have mirrors of the same size, but Roman captures much wider areas of sky",
+        "Both telescopes were launched on the same day",
+        "Roman copies only the individual objects selected by Hubble",
+        "They can observe only visible light"
+      ],
+      "correct_answer": "They have mirrors of the same size, but Roman captures much wider areas of sky",
+      "explanation_hebrew": "לשני הטלסקופים מראה בקוטר 2.4 מטרים, אך רומן מצלם שטח שמים רחב בהרבה."
+    },
+    {
+      "id": "B6",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "In the article, what does gravitational microlensing allow scientists to detect?",
+      "difficulty": "B",
+      "options": [
+        "The sound made by distant galaxies",
+        "An extra brightness change caused by a planet's gravity",
+        "The temperature inside a telescope mirror",
+        "The exact age of every star"
+      ],
+      "correct_answer": "An extra brightness change caused by a planet's gravity",
+      "explanation_hebrew": "כבידת כוכב הלכת יכולה ליצור שינוי נוסף בבהירות, שמאפשר למדענים להסיק שהוא קיים."
+    },
+    {
+      "id": "B7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Name four scientific goals or capabilities of the Roman Telescope.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לציין ארבע מטרות או יכולות שמופיעות בכתבה.",
+      "expected_points": [
+        "Survey vast panoramic areas of space",
+        "Measure light from as many as a billion galaxies",
+        "Discover more than 100,000 exoplanets",
+        "Study dark matter",
+        "Study dark energy and the expansion of the Universe",
+        "Observe infrared light hidden by space dust"
+      ]
+    },
+    {
+      "id": "B8",
+      "category": "inference",
+      "type": "short_answer",
+      "prompt": "Why was the Orion Nebula useful for calibrating the telescope?",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לקשור בין היכרות המדענים עם הערפילית לבין בדיקת יכולות הטלסקופ.",
+      "expected_points": [
+        "Astronomers already know the Orion Nebula very well",
+        "A familiar target provides a reference for checking performance",
+        "Roman covered the entire nebula in only 11 hours",
+        "Infrared observations revealed stars and jets hidden by dust"
+      ]
+    },
+    {
+      "id": "B9",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Explain how Roman combines speed, wide coverage and scientific depth.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לשלב בתשובה השוואה לטלסקופים קודמים, נתונים מספריים ומטרות מחקר.",
+      "expected_points": [
+        "Its field of view is 100 times larger than Hubble's and Webb's",
+        "It completed observations in hours that older telescopes could take years to perform",
+        "It can survey enormous numbers of stars and galaxies",
+        "It will search for exoplanets and map dark matter",
+        "Its infrared instruments reveal objects hidden by dust"
+      ]
+    },
+    {
+      "id": "B10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Which mission goal described in the article seems most important: finding exoplanets, mapping dark matter, or studying dark energy? Defend your choice with at least four article details.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לבחור מטרה אחת, לנמק בעזרת ארבע עובדות ולהתייחס בקצרה לחלופה.",
+      "expected_points": [
+        "A clearly selected goal",
+        "Accurate use of the telescope's capabilities",
+        "Reference to relevant numbers or observation methods",
+        "Explanation of the scientific value",
+        "Consideration of at least one alternative goal",
+        "A coherent conclusion"
+      ]
+    }
+  ]
+}

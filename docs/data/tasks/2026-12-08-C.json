@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-08",
+  "article_id": "C",
+  "article_title": "White House uses $300m in settlement funds for Trump's DC projects",
+  "article_url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o",
+  "article_level": "C",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level C; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "C1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What controversy is at the centre of the article?",
+      "difficulty": "C",
+      "options": [
+        "Whether TikTok should remain available in the United States",
+        "Whether settlement money can be redirected to executive-led Washington projects without normal congressional appropriations",
+        "Whether Congress should build a second White House",
+        "Whether private companies may donate to museums"
+      ],
+      "correct_answer": "Whether settlement money can be redirected to executive-led Washington projects without normal congressional appropriations",
+      "explanation_hebrew": "המחלוקת עוסקת בשימוש בכספי הסדר משפטי לפרויקטים של הממשל מחוץ להליך ההקצבות הרגיל של הקונגרס."
+    },
+    {
+      "id": "C2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What was one source of the more than $300m used for Washington projects?",
+      "difficulty": "C",
+      "options": [
+        "A tax imposed on tourists",
+        "A congressional infrastructure grant",
+        "TikTok's $400m child-privacy settlement",
+        "Revenue from Arlington National Cemetery"
+      ],
+      "correct_answer": "TikTok's $400m child-privacy settlement",
+      "explanation_hebrew": "אחד המקורות היה הסדר בסך 400 מיליון דולר שטיקטוק הסכימה לשלם בתביעת פרטיות ילדים."
+    },
+    {
+      "id": "C3",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What does “appropriations process” mean in this context?",
+      "difficulty": "C",
+      "options": [
+        "The formal process through which Congress authorises government spending",
+        "A court procedure for deciding whether a company is guilty",
+        "A design competition for public monuments",
+        "A system for collecting voluntary donations"
+      ],
+      "correct_answer": "The formal process through which Congress authorises government spending",
+      "explanation_hebrew": "הביטוי מתאר את התהליך הרשמי שבו הקונגרס מאשר ומקצה כספי ממשלה."
+    },
+    {
+      "id": "C4",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Which project did a Justice Department spokesperson say would not receive settlement money?",
+      "difficulty": "C",
+      "options": [
+        "The White House ballroom",
+        "Safety improvements in Washington",
+        "Beautification around federal sites",
+        "Trump's planned Triumphal Arch"
+      ],
+      "correct_answer": "Trump's planned Triumphal Arch",
+      "explanation_hebrew": "דובר משרד המשפטים הכחיש שכספי ההסדר ישמשו לפרויקט שער הניצחון."
+    },
+    {
+      "id": "C5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why does Professor Cassandra Burke Robertson reject the description of the settlement money as a voluntary gift?",
+      "difficulty": "C",
+      "options": [
+        "The government gave up a legal claim in exchange for the payment",
+        "TikTok transferred the money before any lawsuit existed",
+        "Congress had already labelled the payment a tax",
+        "The money came from anonymous donors"
+      ],
+      "correct_answer": "The government gave up a legal claim in exchange for the payment",
+      "explanation_hebrew": "לדבריה, הכסף התקבל בתמורה לוויתור הממשלה על תביעה משפטית ולכן אינו תרומה חופשית."
+    },
+    {
+      "id": "C6",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "What constitutional concern does Senator Patty Murray raise?",
+      "difficulty": "C",
+      "options": [
+        "The president may not meet foreign technology executives",
+        "The Treasury should not spend money without congressional approval",
+        "Federal agencies cannot own buildings in Washington",
+        "Settlements must always be paid directly to private plaintiffs"
+      ],
+      "correct_answer": "The Treasury should not spend money without congressional approval",
+      "explanation_hebrew": "מארי מדגישה שהחוקה מעניקה לקונגרס שליטה בהוצאת כספים מן האוצר."
+    },
+    {
+      "id": "C7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Give three arguments the administration used to defend the settlement-funded projects.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לציין שלושה נימוקים מדויקים של הממשל או משרד המשפטים.",
+      "expected_points": [
+        "The projects benefit the American people",
+        "The arrangement avoided using taxpayer dollars",
+        "The Justice Department reviewed the use and found it legal",
+        "An internal policy permits some payments to non-party federal agencies for public betterment",
+        "Officials said the settlement followed laws set by Congress",
+        "The Department of the Interior said the funds support a safer and more beautiful capital"
+      ]
+    },
+    {
+      "id": "C8",
+      "category": "inference",
+      "type": "short_answer",
+      "prompt": "Why might the change in Congress in January increase the chance of a legal or political challenge?",
+      "difficulty": "C",
+      "rubric_hebrew": "יש להסביר כיצד פיקוח תקציבי ושליטה פוליטית עשויים להשתנות.",
+      "expected_points": [
+        "A new Congress may be more willing to contest the expenditure",
+        "Congress controls appropriations from the Treasury",
+        "Critics argue the Miscellaneous Receipts Act requires congressional appropriation",
+        "Legal scholars expect possible litigation",
+        "Greater oversight could demand disclosure about how the funds were directed"
+      ]
+    },
+    {
+      "id": "C9",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Compare the administration's legal defence with the objections raised by critics and legal scholars.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש להציג באופן מאוזן את שני הצדדים ואת הבסיס המשפטי שכל צד מציג.",
+      "expected_points": [
+        "The administration says the arrangement was vetted, lawful and benefits the public",
+        "Officials argue settlement mechanisms can direct money toward public purposes",
+        "Critics say settlement payments normally go to the Treasury or injured parties",
+        "Murray argues Congress must authorise Treasury spending",
+        "Robertson says the payment was not a voluntary gift and may fall under the Miscellaneous Receipts Act",
+        "The dispute could lead to litigation or congressional action"
+      ]
+    },
+    {
+      "id": "C10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Should legal settlement funds ever finance executive projects outside the ordinary appropriations process? Use at least four details from the article and address both sides.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש להציג עמדה מנומקת, ארבע ראיות לפחות, וטיעון נגדי משמעותי.",
+      "expected_points": [
+        "A clear position",
+        "Accurate explanation of the TikTok settlement",
+        "Discussion of congressional control over spending",
+        "Discussion of the administration's public-benefit and taxpayer-cost arguments",
+        "Discussion of the distinction between a gift and a negotiated settlement",
+        "Consideration of precedent or the possibility of litigation",
+        "A balanced conclusion"
+      ]
+    }
+  ]
+}
