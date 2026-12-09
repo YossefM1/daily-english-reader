@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-09",
+  "article_id": "C",
+  "article_title": "Why are data centres such a big deal in Scotland?",
+  "article_url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o",
+  "article_level": "C",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level C; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "C1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What central trade-off does Scotland face over hyperscale data centres?",
+      "difficulty": "C",
+      "options": [
+        "Whether to replace online banking with cash payments",
+        "Whether to close all existing renewable-energy projects",
+        "How to gain investment and AI capacity while limiting energy, water, landscape and community impacts",
+        "How to move every server to the United States"
+      ],
+      "correct_answer": "How to gain investment and AI capacity while limiting energy, water, landscape and community impacts",
+      "explanation_hebrew": "הוויכוח משלב פוטנציאל להשקעה ולתעסוקה מול השפעות סביבתיות ותשתיתיות נרחבות."
+    },
+    {
+      "id": "C2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How large would the proposed Chapelcross data centre be in power capacity?",
+      "difficulty": "C",
+      "options": [
+        "12MW",
+        "50MW",
+        "600MW",
+        "1,000MW"
+      ],
+      "correct_answer": "1,000MW",
+      "explanation_hebrew": "המתקן המוצע בצ'אפלקרוס מתוכנן לקיבולת של 1,000 מגה־ואט."
+    },
+    {
+      "id": "C3",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What does “moratorium” mean in the debate?",
+      "difficulty": "C",
+      "options": [
+        "A temporary halt on approving or building large data centres",
+        "A tax reduction for technology companies",
+        "A guarantee of renewable electricity",
+        "A requirement to employ apprentices"
+      ],
+      "correct_answer": "A temporary halt on approving or building large data centres",
+      "explanation_hebrew": "moratorium הוא עצירה זמנית; הירוקים וקבוצות מחאה ביקשו להקפיא פרויקטים גדולים."
+    },
+    {
+      "id": "C4",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What was promised for the Lanarkshire AI growth zone?",
+      "difficulty": "C",
+      "options": [
+        "£1bn and 800 permanent jobs",
+        "Twenty-one publicly owned centres",
+        "Only construction jobs and no apprenticeships",
+        "£8bn of investment and 3,400 jobs"
+      ],
+      "correct_answer": "£8bn of investment and 3,400 jobs",
+      "explanation_hebrew": "בהכרזה על אזור הצמיחה הובטחו השקעה של 8 מיליארד ליש״ט ו־3,400 משרות."
+    },
+    {
+      "id": "C5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why does abundant wind generation not guarantee that data centres will run entirely on renewables?",
+      "difficulty": "C",
+      "options": [
+        "Their constant demand may require fossil-fuel generation when wind or solar output is low",
+        "Scottish wind farms produce no usable electricity",
+        "Data centres can operate only during daylight",
+        "Renewable electricity cannot enter the national grid"
+      ],
+      "correct_answer": "Their constant demand may require fossil-fuel generation when wind or solar output is low",
+      "explanation_hebrew": "השרתים זקוקים לחשמל רציף, ולכן בתקופות של רוח חלשה או שמש חסומה ייתכן צורך בתחנות דלק מאובנים."
+    },
+    {
+      "id": "C6",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why are promised job numbers politically contested?",
+      "difficulty": "C",
+      "options": [
+        "All 3,400 jobs would be outside Scotland",
+        "Most jobs may be temporary construction roles rather than long-term AI careers",
+        "The developers promised no training places",
+        "Data centres are operated entirely without workers"
+      ],
+      "correct_answer": "Most jobs may be temporary construction roles rather than long-term AI careers",
+      "explanation_hebrew": "הכתבה מציינת שכ־800 משרות צפויות להיות ב־AI ו־50 התמחויות, בעוד שהשאר בבנייה."
+    },
+    {
+      "id": "C7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "List four local environmental or community concerns about hyperscale data centres.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לציין ארבע השפעות מקומיות מפורשות מן הכתבה.",
+      "expected_points": [
+        "Large buildings can alter the landscape",
+        "They require enormous amounts of electricity",
+        "Cooling systems may consume large quantities of water",
+        "Fans and cooling equipment can create constant noise",
+        "Wildlife may be disturbed",
+        "A proposed site could be as large as a neighbouring village"
+      ]
+    },
+    {
+      "id": "C8",
+      "category": "inference",
+      "type": "short_answer",
+      "prompt": "Why is Scotland attractive to developers, and what limits that advantage?",
+      "difficulty": "C",
+      "rubric_hebrew": "יש להסביר את יתרון האנרגיה המתחדשת לצד מגבלות הרשת והאספקה הרציפה.",
+      "expected_points": [
+        "Scotland produces large amounts of wind electricity",
+        "Some renewable output is currently wasted because grid capacity cannot move it",
+        "Data centres could use power near where it is produced",
+        "Renewable output varies with weather",
+        "Fossil-fuel stations may still be needed during low renewable generation",
+        "Grid and planning constraints remain important"
+      ]
+    },
+    {
+      "id": "C9",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Compare the economic case for large data centres with the environmental and planning objections.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש להציג באופן מאוזן את ההשקעה, המשרות והחשיבות הטכנולוגית מול העלויות והסיכונים.",
+      "expected_points": [
+        "Supporters cite billions of pounds in investment",
+        "They argue the centres create jobs and strengthen the UK's AI position",
+        "Scotland's renewable sector is presented as an advantage",
+        "Opponents cite electricity, water, noise and landscape impacts",
+        "Campaigners fear pressure on climate targets and renewable supplies",
+        "The government proposes limiting large projects and allowing only green centres after consultation"
+      ]
+    },
+    {
+      "id": "C10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "What conditions should Scotland require before approving a hyperscale data centre? Use at least four details from the article and consider both national and local interests.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש להציע תנאים מעשיים, להסתמך על ארבע ראיות לפחות ולהתייחס ליתרונות ולחסרונות.",
+      "expected_points": [
+        "Clear energy-source and grid-impact requirements",
+        "Water-use and cooling-efficiency limits",
+        "Noise, wildlife and landscape protections",
+        "Evidence about permanent jobs, apprenticeships and local benefits",
+        "Transparency about what the centre will power",
+        "Consistency with climate targets",
+        "Recognition of investment and strategic AI benefits",
+        "A reasoned approval, rejection or conditional-approval conclusion"
+      ]
+    }
+  ]
+}

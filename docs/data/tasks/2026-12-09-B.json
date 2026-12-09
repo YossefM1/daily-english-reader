@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-09",
+  "article_id": "B",
+  "article_title": "More universities at risk of going bust, report says",
+  "article_url": "https://www.bbc.co.uk/news/articles/c9n70pm77246o",
+  "article_level": "B",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level B; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "B1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the National Audit Office's main warning?",
+      "difficulty": "B",
+      "options": [
+        "Every university in England will close within a year",
+        "More universities face financial failure and stronger plans are needed to protect students",
+        "Tuition fees have been completely removed",
+        "International students are responsible for university debts"
+      ],
+      "correct_answer": "More universities face financial failure and stronger plans are needed to protect students",
+      "explanation_hebrew": "ה־NAO מזהיר שמספר המוסדות בסיכון גדל ושנדרשות תוכניות ברורות להגנת הסטודנטים."
+    },
+    {
+      "id": "B2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How many higher education institutions were judged at risk of market exit in the short to medium term?",
+      "difficulty": "B",
+      "options": [
+        "15",
+        "30",
+        "73",
+        "140"
+      ],
+      "correct_answer": "73",
+      "explanation_hebrew": "הדוח זיהה 73 מוסדות, כ־26% מן הסך, כסובלים מסיכון יציאה מן השוק."
+    },
+    {
+      "id": "B3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How many students attend institutions that could fold within a year?",
+      "difficulty": "B",
+      "options": [
+        "44,000",
+        "4,400",
+        "73,000",
+        "£1 billion"
+      ],
+      "correct_answer": "44,000",
+      "explanation_hebrew": "לפי ה־NAO, כ־44 אלף סטודנטים לומדים במוסדות שעלולים לקרוס בתוך שנה."
+    },
+    {
+      "id": "B4",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What is a “contingency plan” in this context?",
+      "difficulty": "B",
+      "options": [
+        "A plan to recruit more international students",
+        "A forecast of future tuition fees",
+        "A list of universities hidden from the public",
+        "A prepared response for protecting students if a university closes"
+      ],
+      "correct_answer": "A prepared response for protecting students if a university closes",
+      "explanation_hebrew": "contingency plan היא תוכנית מוכנה מראש למקרה חירום, כאן קריסת אוניברסיטה."
+    },
+    {
+      "id": "B5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why does the Office for Students avoid naming universities at risk?",
+      "difficulty": "B",
+      "options": [
+        "Public identification could worsen confidence and increase the chance of failure",
+        "The regulator does not know which institutions are in difficulty",
+        "The names are protected by student loan law",
+        "Every institution has already recovered"
+      ],
+      "correct_answer": "Public identification could worsen confidence and increase the chance of failure",
+      "explanation_hebrew": "פרסום השמות עלול להרחיק מועמדים ומממנים ולהחריף את הקשיים."
+    },
+    {
+      "id": "B6",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What may happen to student loans if a university closes?",
+      "difficulty": "B",
+      "options": [
+        "They are automatically cancelled",
+        "They are transferred to the university's staff",
+        "Students can remain liable and are not guaranteed a refund or compensation",
+        "They are converted into grants"
+      ],
+      "correct_answer": "Students can remain liable and are not guaranteed a refund or compensation",
+      "explanation_hebrew": "הכתבה מציינת שהחוב עשוי להישאר גם אם הלימודים אינם נמשכים, ללא הבטחת פיצוי."
+    },
+    {
+      "id": "B7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Give four reasons or figures showing why universities are under financial pressure.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לציין ארבעה גורמים או נתונים מפורשים מן הכתבה.",
+      "expected_points": [
+        "An eight-year freeze in tuition fees for UK students",
+        "A fall in higher-fee international student numbers",
+        "A reported £1bn sector income shortfall",
+        "Concerns about a new levy on international students",
+        "Tuition fee increases may not fully resolve the strain",
+        "Declining public investment"
+      ]
+    },
+    {
+      "id": "B8",
+      "category": "inference",
+      "type": "short_answer",
+      "prompt": "Why might another university be unwilling to accept students from a failed institution?",
+      "difficulty": "B",
+      "rubric_hebrew": "יש להסביר שלושה חסמים שהדוח מציין להעברת סטודנטים.",
+      "expected_points": [
+        "Taking extra students creates costs",
+        "The receiving university may lack capacity",
+        "There may be reputational risks",
+        "Credit transfer and course matching may be difficult",
+        "The government needs to remove barriers to continuation"
+      ]
+    },
+    {
+      "id": "B9",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Explain the scale of the risk and the protections the report says students need.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לשלב נתונים על היקף הסיכון והמלצות מעשיות להגנת הסטודנטים.",
+      "expected_points": [
+        "73 institutions were at risk in the short to medium term, up from 30 two years earlier",
+        "15 could fail within 12 months",
+        "About 44,000 students attend those 15 institutions",
+        "Students need routes to finish or transfer",
+        "Loan, refund and consumer-protection rules must be made clearer",
+        "Government contingency planning should be strengthened"
+      ]
+    },
+    {
+      "id": "B10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Should financially troubled universities be named publicly? Use at least four article details and address both transparency and stability.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש להציג עמדה מאוזנת, ארבע ראיות לפחות וטיעון נגדי.",
+      "expected_points": [
+        "A clear position",
+        "The OfS concern that naming institutions could increase failure risk",
+        "The student union's call for transparency",
+        "Reference to students' debt and qualification risks",
+        "Reference to applicants being accepted by at-risk institutions",
+        "A practical proposal for informing or protecting students"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-09",
+  "article_id": "A",
+  "article_title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
+  "article_url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo",
+  "article_level": "A",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level A; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "A1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What does the article explain about the Christmas bonus?",
+      "difficulty": "A",
+      "options": [
+        "Who receives the £10 payment, when it arrives and why its value is debated",
+        "How to apply for a new Christmas bank loan",
+        "Why all workers receive an extra week's salary",
+        "How shops decide their December discounts"
+      ],
+      "correct_answer": "Who receives the £10 payment, when it arrives and why its value is debated",
+      "explanation_hebrew": "הכתבה מסבירה מי זכאי למענק, כיצד הוא משולם ומדוע ערכו הנמוך מעורר ביקורת."
+    },
+    {
+      "id": "A2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "When was the £10 Christmas bonus introduced?",
+      "difficulty": "A",
+      "options": [
+        "In 1948",
+        "In 1972",
+        "In 2001",
+        "In 2026"
+      ],
+      "correct_answer": "In 1972",
+      "explanation_hebrew": "המענק הונהג בשנת 1972 בתקופת ראש הממשלה אדוארד הית'."
+    },
+    {
+      "id": "A3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "About how many people are expected to receive the payment?",
+      "difficulty": "A",
+      "options": [
+        "Nearly 1.9 million",
+        "About 10 million",
+        "Nearly 19 million",
+        "More than 125 million"
+      ],
+      "correct_answer": "Nearly 19 million",
+      "explanation_hebrew": "לפי הכתבה, קרוב ל־19 מיליון בני אדם יקבלו את התשלום."
+    },
+    {
+      "id": "A4",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What does “eligible” mean in this article?",
+      "difficulty": "A",
+      "options": [
+        "Already paid twice",
+        "Required to pay tax",
+        "Unable to use a bank account",
+        "Meeting the rules needed to receive the payment"
+      ],
+      "correct_answer": "Meeting the rules needed to receive the payment",
+      "explanation_hebrew": "eligible פירושו עומד בתנאי הזכאות לקבלת התשלום."
+    },
+    {
+      "id": "A5",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What happens if someone receives several qualifying benefits?",
+      "difficulty": "A",
+      "options": [
+        "They still receive only one £10 payment",
+        "They receive £10 for every benefit",
+        "They must choose one benefit to keep",
+        "They lose the Christmas bonus"
+      ],
+      "correct_answer": "They still receive only one £10 payment",
+      "explanation_hebrew": "גם מי שמקבל כמה קצבאות מזכות מקבל תשלום יחיד של 10 ליש״ט."
+    },
+    {
+      "id": "A6",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What should an eligible person do if the bonus has not arrived by 1 January?",
+      "difficulty": "A",
+      "options": [
+        "Submit a new tax return",
+        "Contact their bank manager",
+        "Contact the relevant Jobcentre Plus office or the Pension Service",
+        "Wait until the following Christmas"
+      ],
+      "correct_answer": "Contact the relevant Jobcentre Plus office or the Pension Service",
+      "explanation_hebrew": "הממשלה ממליצה לפנות לגוף שמטפל בתשלומים אם הכסף לא התקבל עד 1 בינואר."
+    },
+    {
+      "id": "A7",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Give four facts about how the Christmas bonus is paid.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לציין ארבעה פרטים מדויקים על סכום התשלום ואופן קבלתו.",
+      "expected_points": [
+        "It is a single payment of £10",
+        "It is tax-free",
+        "It does not reduce other benefits",
+        "It is paid automatically",
+        "It goes into the normal bank account with the regular benefit",
+        "No separate claim is required"
+      ]
+    },
+    {
+      "id": "A8",
+      "category": "inference",
+      "type": "short_answer",
+      "prompt": "Why does the advisory committee call the bonus an example of “functional obsolescence”?",
+      "difficulty": "A",
+      "rubric_hebrew": "יש להסביר כיצד הקפאת הסכום פגעה בתפקיד המקורי של המענק.",
+      "expected_points": [
+        "The amount has remained £10 since 1972",
+        "Inflation has greatly reduced its purchasing power",
+        "An inflation-linked payment would now be worth nearly £125",
+        "The current amount is too small to provide substantial seasonal income support"
+      ]
+    },
+    {
+      "id": "A9",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise who qualifies, how payment happens and the main criticism of the bonus.",
+      "difficulty": "A",
+      "rubric_hebrew": "תשובה טובה תשלב זכאות, תהליך תשלום והוויכוח על ערך המענק.",
+      "expected_points": [
+        "Recipients must receive one of about 24 qualifying benefits in the first full week of December",
+        "Qualifying benefits include the state pension and several disability or carers' benefits",
+        "The DWP pays £10 automatically",
+        "The payment is tax-free and does not affect other benefits",
+        "Critics say its unchanged value is now too low to fulfil its original purpose"
+      ]
+    },
+    {
+      "id": "A10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Should the government increase the Christmas bonus? Use at least three details from the article.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש להציג עמדה ברורה, שלוש ראיות לפחות וטיעון נגדי קצר.",
+      "expected_points": [
+        "A clear position",
+        "Reference to the unchanged £10 amount since 1972",
+        "Reference to the nearly £125 inflation comparison",
+        "Reference to the number or range of eligible recipients",
+        "Recognition that it is automatic, tax-free money",
+        "Consideration of the DWP position that there are no plans to revise it"
+      ]
+    }
+  ]
+}
