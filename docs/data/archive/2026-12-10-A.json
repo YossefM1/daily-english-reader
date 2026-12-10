@@ -1,0 +1,600 @@
+{
+  "date": "2026-12-10",
+  "id": "A",
+  "level": "A",
+  "level_label": "A — Easier English",
+  "title": "Named midwife for every woman in England maternity overhaul",
+  "source": "BBC",
+  "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo",
+  "published_at": "2026-12-09T22:30:33+00:00",
+  "age_hours_at_selection": 3.74,
+  "word_count": 682,
+  "generated_at": "2026-12-10T02:15:05.704628+00:00",
+  "difficulty_reason": "Short, clearly structured health report with a direct news style and mostly B1/B2 vocabulary; low background knowledge needed (slightly above the 600-word target).",
+  "settings": {
+    "source_mode": "BBC-only",
+    "freshness_limit_hours": 12.0,
+    "history_exclusion": true,
+    "vocabulary_count": 25,
+    "quiz_enabled": true
+  },
+  "words": [
+    {
+      "word": "overhaul",
+      "lemma": "overhaul",
+      "level": "B2",
+      "hebrew": "שִׁדּוּד מַעֲרָכוֹת",
+      "explanation_hebrew": "שינוי יסודי ומקיף של מערכת",
+      "pronunciation_hebrew": "אוֹבֶרְהוֹל",
+      "example": "The company needs a complete overhaul of its systems."
+    },
+    {
+      "word": "pregnancy",
+      "lemma": "pregnancy",
+      "level": "B1",
+      "hebrew": "הֵרָיוֹן",
+      "explanation_hebrew": "התקופה שבה אישה נושאת עובר",
+      "pronunciation_hebrew": "פְּרֶגְנֶנְסִי",
+      "example": "She felt tired during her pregnancy."
+    },
+    {
+      "word": "investment",
+      "lemma": "investment",
+      "level": "B2",
+      "hebrew": "הַשְׁקָעָה",
+      "explanation_hebrew": "כסף שמושקע כדי לשפר או להרוויח",
+      "pronunciation_hebrew": "אִינְבֶסְטְמֶנְט",
+      "example": "The government announced a new investment in schools."
+    },
+    {
+      "word": "scandals",
+      "lemma": "scandal",
+      "level": "B2",
+      "hebrew": "שַׁעֲרוּרִיּוֹת",
+      "explanation_hebrew": "אירועים מבישים שמעוררים זעם ציבורי",
+      "pronunciation_hebrew": "סְקֶנְדָלְז",
+      "example": "A series of scandals damaged the hospital."
+    },
+    {
+      "word": "avoidable",
+      "lemma": "avoidable",
+      "level": "B2",
+      "hebrew": "נִתָּן לִמְנִיעָה",
+      "explanation_hebrew": "משהו שאפשר היה למנוע",
+      "pronunciation_hebrew": "אֲבוֹיְדָבֶּל",
+      "example": "Many of these deaths were avoidable."
+    },
+    {
+      "word": "injuries",
+      "lemma": "injury",
+      "level": "B1",
+      "hebrew": "פְּצִיעוֹת",
+      "explanation_hebrew": "נזקים גופניים לגוף",
+      "pronunciation_hebrew": "אִינְגֶ'רִיז",
+      "example": "The accident caused serious injuries."
+    },
+    {
+      "word": "priority",
+      "lemma": "priority",
+      "level": "B2",
+      "hebrew": "עֲדִיפוּת",
+      "explanation_hebrew": "דבר שחשוב לטפל בו קודם",
+      "pronunciation_hebrew": "פְּרַייוֹרִיטִי",
+      "example": "Safety is our top priority."
+    },
+    {
+      "word": "bereavement",
+      "lemma": "bereavement",
+      "level": "C1",
+      "hebrew": "שְׁכוֹל וְאֵבֶל",
+      "explanation_hebrew": "אובדן של אדם קרוב שנפטר",
+      "pronunciation_hebrew": "בִּירִיבְמֶנְט",
+      "example": "The hospital offers bereavement support."
+    },
+    {
+      "word": "trial",
+      "lemma": "trial",
+      "level": "B2",
+      "hebrew": "נִסּוּי",
+      "explanation_hebrew": "ניסיון מבוקר כדי לבדוק משהו",
+      "pronunciation_hebrew": "טְרַייְאַל",
+      "example": "The new service will start as a trial."
+    },
+    {
+      "word": "concerns",
+      "lemma": "concern",
+      "level": "B2",
+      "hebrew": "דְּאָגוֹת",
+      "explanation_hebrew": "חששות או פחדים לגבי משהו",
+      "pronunciation_hebrew": "קוֹנְסֶרְנְז",
+      "example": "Parents raised concerns about safety."
+    },
+    {
+      "word": "rapid",
+      "lemma": "rapid",
+      "level": "B2",
+      "hebrew": "מָהִיר",
+      "explanation_hebrew": "קורה במהירות רבה",
+      "pronunciation_hebrew": "רֶפִּיד",
+      "example": "The patient needs a rapid assessment."
+    },
+    {
+      "word": "assessments",
+      "lemma": "assessment",
+      "level": "B2",
+      "hebrew": "הַעֲרָכוֹת",
+      "explanation_hebrew": "בדיקות או שיפוטים של מצב",
+      "pronunciation_hebrew": "אָסֶסְמֶנְטְס",
+      "example": "Doctors carry out regular assessments."
+    },
+    {
+      "word": "triage",
+      "lemma": "triage",
+      "level": "C1",
+      "hebrew": "מִיּוּן רְפוּאִי",
+      "explanation_hebrew": "מיון חולים לפי דחיפות הטיפול",
+      "pronunciation_hebrew": "טְרִיאַאז'",
+      "example": "The triage nurse decides who is seen first."
+    },
+    {
+      "word": "facilities",
+      "lemma": "facility",
+      "level": "B2",
+      "hebrew": "מִתְקָנִים",
+      "explanation_hebrew": "מבנים או ציוד לשירות מסוים",
+      "pronunciation_hebrew": "פָסִילִיטִיז",
+      "example": "The hospital has modern facilities."
+    },
+    {
+      "word": "taskforce",
+      "lemma": "taskforce",
+      "level": "B2",
+      "hebrew": "צֶוֶת מְשִׂימָה",
+      "explanation_hebrew": "קבוצה שהוקמה לטפל בבעיה מסוימת",
+      "pronunciation_hebrew": "טַאסְקְפוֹרְס",
+      "example": "A taskforce was set up to improve care."
+    },
+    {
+      "word": "investigations",
+      "lemma": "investigation",
+      "level": "B2",
+      "hebrew": "חֲקִירוֹת",
+      "explanation_hebrew": "בדיקות מעמיקות כדי לגלות את האמת",
+      "pronunciation_hebrew": "אִינְבֶסְטִיגֵיישֶׁנְז",
+      "example": "Independent investigations found problems."
+    },
+    {
+      "word": "uncovered",
+      "lemma": "uncover",
+      "level": "B2",
+      "hebrew": "חָשַׂף",
+      "explanation_hebrew": "גילה משהו שהיה מוסתר",
+      "pronunciation_hebrew": "אַנְקַבֶרְד",
+      "example": "The report uncovered major failings."
+    },
+    {
+      "word": "significant",
+      "lemma": "significant",
+      "level": "B2",
+      "hebrew": "מַשְׁמָעוּתִי",
+      "explanation_hebrew": "חשוב או גדול במידה ניכרת",
+      "pronunciation_hebrew": "סִיגְנִיפִיקֶנְט",
+      "example": "There was a significant rise in deaths."
+    },
+    {
+      "word": "failings",
+      "lemma": "failing",
+      "level": "B2",
+      "hebrew": "כְּשָׁלִים",
+      "explanation_hebrew": "חולשות או טעויות במערכת",
+      "pronunciation_hebrew": "פֵיילִינְגְז",
+      "example": "The inquiry found serious failings."
+    },
+    {
+      "word": "inquiry",
+      "lemma": "inquiry",
+      "level": "B2",
+      "hebrew": "וַעֲדַת חֲקִירָה",
+      "explanation_hebrew": "בדיקה רשמית של אירוע",
+      "pronunciation_hebrew": "אִינְקְווַיירִי",
+      "example": "Families are calling for a public inquiry."
+    },
+    {
+      "word": "interim",
+      "lemma": "interim",
+      "level": "C1",
+      "hebrew": "בֵּינַיִים",
+      "explanation_hebrew": "זמני, לפני התוצאה הסופית",
+      "pronunciation_hebrew": "אִינְטֶרִים",
+      "example": "The interim findings were published today."
+    },
+    {
+      "word": "findings",
+      "lemma": "finding",
+      "level": "B2",
+      "hebrew": "מִמְצָאִים",
+      "explanation_hebrew": "התוצאות של מחקר או חקירה",
+      "pronunciation_hebrew": "פַיינְדִינְגְז",
+      "example": "The report's findings were worrying."
+    },
+    {
+      "word": "proposals",
+      "lemma": "proposal",
+      "level": "B2",
+      "hebrew": "הַצָּעוֹת",
+      "explanation_hebrew": "רעיונות או תוכניות שמוצעים",
+      "pronunciation_hebrew": "פְּרוֹפּוֹזֶלְז",
+      "example": "The government announced new proposals."
+    },
+    {
+      "word": "funding",
+      "lemma": "funding",
+      "level": "B2",
+      "hebrew": "מִימוּן",
+      "explanation_hebrew": "כסף שניתן למטרה מסוימת",
+      "pronunciation_hebrew": "פַנְדִינְג",
+      "example": "The service needs more funding."
+    },
+    {
+      "word": "implications",
+      "lemma": "implication",
+      "level": "C1",
+      "hebrew": "הַשְׁלָכוֹת",
+      "explanation_hebrew": "תוצאות או השפעות אפשריות",
+      "pronunciation_hebrew": "אִימְפְּלִיקֵיישֶׁנְז",
+      "example": "The decision has serious implications."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "A-q1",
+      "word": "overhaul",
+      "type": "english_to_hebrew",
+      "question": "What does “overhaul” mean?",
+      "options": [
+        "שִׁדּוּד מַעֲרָכוֹת",
+        "הֵרָיוֹן",
+        "הַשְׁקָעָה",
+        "שַׁעֲרוּרִיּוֹת"
+      ],
+      "correct_answer": "שִׁדּוּד מַעֲרָכוֹת",
+      "explanation_hebrew": "“overhaul” פֵּרוּשוֹ שִׁדּוּד מַעֲרָכוֹת."
+    },
+    {
+      "id": "A-q2",
+      "word": "pregnancy",
+      "type": "hebrew_to_english",
+      "question": "What is the English word for “הֵרָיוֹן”?",
+      "options": [
+        "investment",
+        "avoidable",
+        "scandals",
+        "pregnancy"
+      ],
+      "correct_answer": "pregnancy",
+      "explanation_hebrew": "המילה האנגלית ל“הֵרָיוֹן” היא “pregnancy”."
+    },
+    {
+      "id": "A-q3",
+      "word": "investment",
+      "type": "english_to_hebrew",
+      "question": "What does “investment” mean?",
+      "options": [
+        "פְּצִיעוֹת",
+        "נִתָּן לִמְנִיעָה",
+        "הַשְׁקָעָה",
+        "שַׁעֲרוּרִיּוֹת"
+      ],
+      "correct_answer": "הַשְׁקָעָה",
+      "explanation_hebrew": "“investment” פֵּרוּשוֹ הַשְׁקָעָה."
+    },
+    {
+      "id": "A-q4",
+      "word": "scandals",
+      "type": "hebrew_to_english",
+      "question": "What is the English word for “שַׁעֲרוּרִיּוֹת”?",
+      "options": [
+        "priority",
+        "scandals",
+        "avoidable",
+        "injuries"
+      ],
+      "correct_answer": "scandals",
+      "explanation_hebrew": "המילה האנגלית ל“שַׁעֲרוּרִיּוֹת” היא “scandals”."
+    },
+    {
+      "id": "A-q5",
+      "word": "avoidable",
+      "type": "english_to_hebrew",
+      "question": "What does “avoidable” mean?",
+      "options": [
+        "פְּצִיעוֹת",
+        "שְׁכוֹל וְאֵבֶל",
+        "עֲדִיפוּת",
+        "נִתָּן לִמְנִיעָה"
+      ],
+      "correct_answer": "נִתָּן לִמְנִיעָה",
+      "explanation_hebrew": "“avoidable” פֵּרוּשוֹ נִתָּן לִמְנִיעָה."
+    },
+    {
+      "id": "A-q6",
+      "word": "injuries",
+      "type": "hebrew_to_english",
+      "question": "What is the English word for “פְּצִיעוֹת”?",
+      "options": [
+        "bereavement",
+        "trial",
+        "priority",
+        "injuries"
+      ],
+      "correct_answer": "injuries",
+      "explanation_hebrew": "המילה האנגלית ל“פְּצִיעוֹת” היא “injuries”."
+    },
+    {
+      "id": "A-q7",
+      "word": "priority",
+      "type": "english_to_hebrew",
+      "question": "What does “priority” mean?",
+      "options": [
+        "דְּאָגוֹת",
+        "נִסּוּי",
+        "עֲדִיפוּת",
+        "שְׁכוֹל וְאֵבֶל"
+      ],
+      "correct_answer": "עֲדִיפוּת",
+      "explanation_hebrew": "“priority” פֵּרוּשוֹ עֲדִיפוּת."
+    },
+    {
+      "id": "A-q8",
+      "word": "bereavement",
+      "type": "hebrew_to_english",
+      "question": "What is the English word for “שְׁכוֹל וְאֵבֶל”?",
+      "options": [
+        "bereavement",
+        "trial",
+        "rapid",
+        "concerns"
+      ],
+      "correct_answer": "bereavement",
+      "explanation_hebrew": "המילה האנגלית ל“שְׁכוֹל וְאֵבֶל” היא “bereavement”."
+    },
+    {
+      "id": "A-q9",
+      "word": "trial",
+      "type": "english_to_hebrew",
+      "question": "What does “trial” mean?",
+      "options": [
+        "הַעֲרָכוֹת",
+        "דְּאָגוֹת",
+        "נִסּוּי",
+        "מָהִיר"
+      ],
+      "correct_answer": "נִסּוּי",
+      "explanation_hebrew": "“trial” פֵּרוּשוֹ נִסּוּי."
+    },
+    {
+      "id": "A-q10",
+      "word": "concerns",
+      "type": "hebrew_to_english",
+      "question": "What is the English word for “דְּאָגוֹת”?",
+      "options": [
+        "triage",
+        "rapid",
+        "assessments",
+        "concerns"
+      ],
+      "correct_answer": "concerns",
+      "explanation_hebrew": "המילה האנגלית ל“דְּאָגוֹת” היא “concerns”."
+    },
+    {
+      "id": "A-q11",
+      "word": "rapid",
+      "type": "english_to_hebrew",
+      "question": "What does “rapid” mean?",
+      "options": [
+        "מִיּוּן רְפוּאִי",
+        "מָהִיר",
+        "הַעֲרָכוֹת",
+        "מִתְקָנִים"
+      ],
+      "correct_answer": "מָהִיר",
+      "explanation_hebrew": "“rapid” פֵּרוּשוֹ מָהִיר."
+    },
+    {
+      "id": "A-q12",
+      "word": "assessments",
+      "type": "hebrew_to_english",
+      "question": "What is the English word for “הַעֲרָכוֹת”?",
+      "options": [
+        "facilities",
+        "triage",
+        "assessments",
+        "taskforce"
+      ],
+      "correct_answer": "assessments",
+      "explanation_hebrew": "המילה האנגלית ל“הַעֲרָכוֹת” היא “assessments”."
+    },
+    {
+      "id": "A-q13",
+      "word": "triage",
+      "type": "english_to_hebrew",
+      "question": "What does “triage” mean?",
+      "options": [
+        "צֶוֶת מְשִׂימָה",
+        "מִתְקָנִים",
+        "חֲקִירוֹת",
+        "מִיּוּן רְפוּאִי"
+      ],
+      "correct_answer": "מִיּוּן רְפוּאִי",
+      "explanation_hebrew": "“triage” פֵּרוּשוֹ מִיּוּן רְפוּאִי."
+    },
+    {
+      "id": "A-q14",
+      "word": "facilities",
+      "type": "hebrew_to_english",
+      "question": "What is the English word for “מִתְקָנִים”?",
+      "options": [
+        "investigations",
+        "facilities",
+        "uncovered",
+        "taskforce"
+      ],
+      "correct_answer": "facilities",
+      "explanation_hebrew": "המילה האנגלית ל“מִתְקָנִים” היא “facilities”."
+    },
+    {
+      "id": "A-q15",
+      "word": "taskforce",
+      "type": "english_to_hebrew",
+      "question": "What does “taskforce” mean?",
+      "options": [
+        "מַשְׁמָעוּתִי",
+        "חָשַׂף",
+        "חֲקִירוֹת",
+        "צֶוֶת מְשִׂימָה"
+      ],
+      "correct_answer": "צֶוֶת מְשִׂימָה",
+      "explanation_hebrew": "“taskforce” פֵּרוּשוֹ צֶוֶת מְשִׂימָה."
+    },
+    {
+      "id": "A-q16",
+      "word": "investigations",
+      "type": "hebrew_to_english",
+      "question": "What is the English word for “חֲקִירוֹת”?",
+      "options": [
+        "failings",
+        "investigations",
+        "significant",
+        "uncovered"
+      ],
+      "correct_answer": "investigations",
+      "explanation_hebrew": "המילה האנגלית ל“חֲקִירוֹת” היא “investigations”."
+    },
+    {
+      "id": "A-q17",
+      "word": "uncovered",
+      "type": "english_to_hebrew",
+      "question": "What does “uncovered” mean?",
+      "options": [
+        "וַעֲדַת חֲקִירָה",
+        "חָשַׂף",
+        "מַשְׁמָעוּתִי",
+        "כְּשָׁלִים"
+      ],
+      "correct_answer": "חָשַׂף",
+      "explanation_hebrew": "“uncovered” פֵּרוּשוֹ חָשַׂף."
+    },
+    {
+      "id": "A-q18",
+      "word": "significant",
+      "type": "hebrew_to_english",
+      "question": "What is the English word for “מַשְׁמָעוּתִי”?",
+      "options": [
+        "interim",
+        "failings",
+        "inquiry",
+        "significant"
+      ],
+      "correct_answer": "significant",
+      "explanation_hebrew": "המילה האנגלית ל“מַשְׁמָעוּתִי” היא “significant”."
+    },
+    {
+      "id": "A-q19",
+      "word": "failings",
+      "type": "english_to_hebrew",
+      "question": "What does “failings” mean?",
+      "options": [
+        "בֵּינַיִים",
+        "כְּשָׁלִים",
+        "וַעֲדַת חֲקִירָה",
+        "מִמְצָאִים"
+      ],
+      "correct_answer": "כְּשָׁלִים",
+      "explanation_hebrew": "“failings” פֵּרוּשוֹ כְּשָׁלִים."
+    },
+    {
+      "id": "A-q20",
+      "word": "inquiry",
+      "type": "hebrew_to_english",
+      "question": "What is the English word for “וַעֲדַת חֲקִירָה”?",
+      "options": [
+        "findings",
+        "proposals",
+        "inquiry",
+        "interim"
+      ],
+      "correct_answer": "inquiry",
+      "explanation_hebrew": "המילה האנגלית ל“וַעֲדַת חֲקִירָה” היא “inquiry”."
+    },
+    {
+      "id": "A-q21",
+      "word": "interim",
+      "type": "english_to_hebrew",
+      "question": "What does “interim” mean?",
+      "options": [
+        "מִמְצָאִים",
+        "הַצָּעוֹת",
+        "בֵּינַיִים",
+        "מִימוּן"
+      ],
+      "correct_answer": "בֵּינַיִים",
+      "explanation_hebrew": "“interim” פֵּרוּשוֹ בֵּינַיִים."
+    },
+    {
+      "id": "A-q22",
+      "word": "findings",
+      "type": "hebrew_to_english",
+      "question": "What is the English word for “מִמְצָאִים”?",
+      "options": [
+        "findings",
+        "proposals",
+        "implications",
+        "funding"
+      ],
+      "correct_answer": "findings",
+      "explanation_hebrew": "המילה האנגלית ל“מִמְצָאִים” היא “findings”."
+    },
+    {
+      "id": "A-q23",
+      "word": "proposals",
+      "type": "english_to_hebrew",
+      "question": "What does “proposals” mean?",
+      "options": [
+        "שִׁדּוּד מַעֲרָכוֹת",
+        "מִימוּן",
+        "הַצָּעוֹת",
+        "הַשְׁלָכוֹת"
+      ],
+      "correct_answer": "הַצָּעוֹת",
+      "explanation_hebrew": "“proposals” פֵּרוּשוֹ הַצָּעוֹת."
+    },
+    {
+      "id": "A-q24",
+      "word": "funding",
+      "type": "hebrew_to_english",
+      "question": "What is the English word for “מִימוּן”?",
+      "options": [
+        "implications",
+        "pregnancy",
+        "funding",
+        "overhaul"
+      ],
+      "correct_answer": "funding",
+      "explanation_hebrew": "המילה האנגלית ל“מִימוּן” היא “funding”."
+    },
+    {
+      "id": "A-q25",
+      "word": "implications",
+      "type": "english_to_hebrew",
+      "question": "What does “implications” mean?",
+      "options": [
+        "הַשְׁלָכוֹת",
+        "שִׁדּוּד מַעֲרָכוֹת",
+        "הַשְׁקָעָה",
+        "הֵרָיוֹן"
+      ],
+      "correct_answer": "הַשְׁלָכוֹת",
+      "explanation_hebrew": "“implications” פֵּרוּשוֹ הַשְׁלָכוֹת."
+    }
+  ]
+}
