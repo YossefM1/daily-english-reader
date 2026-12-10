@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-10",
+  "article_id": "A",
+  "article_title": "Named midwife for every woman in England maternity overhaul",
+  "article_url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo",
+  "article_level": "A",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level A; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "A1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the main purpose of the government's maternity plan?",
+      "difficulty": "A",
+      "options": [
+        "To improve safety and continuity of care for women and babies",
+        "To replace midwives with hospital doctors",
+        "To close all smaller maternity units",
+        "To move maternity care outside the NHS"
+      ],
+      "correct_answer": "To improve safety and continuity of care for women and babies",
+      "explanation_hebrew": "התוכנית נועדה לשפר את בטיחות הטיפול ואת הרצף שלו באמצעות מיילדת קבועה, תמיכה ומענה מהיר יותר."
+    },
+    {
+      "id": "A2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How much new investment did the government announce for maternity care?",
+      "difficulty": "A",
+      "options": [
+        "£95 million",
+        "£70 million",
+        "£1.8 billion",
+        "£10 million"
+      ],
+      "correct_answer": "£70 million",
+      "explanation_hebrew": "בכתבה נאמר שהממשלה הכריזה על השקעה של 70 מיליון ליש״ט."
+    },
+    {
+      "id": "A3",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "In the article, what does “continuity of carer” mean?",
+      "difficulty": "A",
+      "options": [
+        "Receiving treatment only in emergencies",
+        "Being transferred between several hospitals",
+        "Having a named midwife during pregnancy and after birth",
+        "Choosing whether to avoid maternity services"
+      ],
+      "correct_answer": "Having a named midwife during pregnancy and after birth",
+      "explanation_hebrew": "המונח מתאר טיפול רציף בידי מיילדת מזוהה לאורך ההיריון ולאחר הלידה."
+    },
+    {
+      "id": "A4",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What rapid-care trial is included in the plans?",
+      "difficulty": "A",
+      "options": [
+        "A 15-minute appointment for women with pregnancy worries",
+        "A 15-day hospital stay after every birth",
+        "A weekly home visit for every family",
+        "A same-day public inquiry into every complaint"
+      ],
+      "correct_answer": "A 15-minute appointment for women with pregnancy worries",
+      "explanation_hebrew": "הניסוי נועד לאפשר לנשים עם חששות בהיריון לקבל תור בתוך 15 דקות."
+    },
+    {
+      "id": "A5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why did Emily Barley criticise the proposals?",
+      "difficulty": "A",
+      "options": [
+        "She believed they repeated earlier ideas without ensuring safer care",
+        "She opposed recruiting additional midwives",
+        "She wanted all maternity spending controlled by local shops",
+        "She believed bereavement support was unnecessary"
+      ],
+      "correct_answer": "She believed they repeated earlier ideas without ensuring safer care",
+      "explanation_hebrew": "ברלי כינתה את ההצעות חזרה על ניסיונות קודמים וטענה שאינה רואה בהן דבר שיבטיח טיפול בטוח יותר."
+    },
+    {
+      "id": "A6",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "By what year does Yvette Cooper aim to roll out named-midwife care across England?",
+      "difficulty": "A",
+      "options": [
+        "2027",
+        "2028",
+        "2030",
+        "2029"
+      ],
+      "correct_answer": "2029",
+      "explanation_hebrew": "קופר אמרה שהיעד לפריסה ברחבי אנגליה הוא 2029."
+    },
+    {
+      "id": "A7",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise the maternity overhaul in two or three sentences.",
+      "difficulty": "A",
+      "rubric_hebrew": "סיכום מלא יציין את המיילדת הקבועה, ההשקעה והמטרה לשפר בטיחות, וכן ביקורת מרכזית אחת.",
+      "expected_points": [
+        "Named midwife during pregnancy and after birth",
+        "£70m investment and safety measures",
+        "Critics say the plan may repeat earlier failed efforts"
+      ]
+    },
+    {
+      "id": "A8",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Name two additional improvements that the £70m is intended to fund besides named-midwife care.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לציין שני צעדים מדויקים מתוך הכתבה.",
+      "expected_points": [
+        "Any two of: improved bereavement support, new safety standards, better emergency care or rapid assessment facilities"
+      ]
+    },
+    {
+      "id": "A9",
+      "category": "inference",
+      "type": "written_response",
+      "prompt": "Why does the article mention that black mothers are nearly three times more likely to die during pregnancy or childbirth?",
+      "difficulty": "A",
+      "rubric_hebrew": "התשובה צריכה לקשר את הנתון לאי־שוויון וליעדי התוכנית.",
+      "expected_points": [
+        "Shows a serious racial inequality in maternity outcomes",
+        "Explains the need for targeted five-year goals",
+        "Connects to the aim of closing the gap within a decade"
+      ]
+    },
+    {
+      "id": "A10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Using evidence from the article, explain one reason to support the plan and one reason to doubt it.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש להציג טיעון בעד וטיעון נגד, כשכל אחד מבוסס על פרט מהכתבה.",
+      "expected_points": [
+        "Support: continuity, rapid assessment, safety standards or extra midwives",
+        "Doubt: previous plan was never fully implemented, staffing/funding unclear or campaigners' criticism",
+        "Clear comparison using article evidence"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-10",
+  "article_id": "C",
+  "article_title": "Militarised and fractured: 20 years of Mexico's drug war",
+  "article_url": "https://www.bbc.co.uk/news/articles/ck4gn8yd39qpo",
+  "article_level": "C",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level C; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "C1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What central argument does the article make about Mexico's modern drug war?",
+      "difficulty": "C",
+      "options": [
+        "It ended cartel violence soon after 2006",
+        "It is mainly a dispute about one missing person",
+        "Two decades of militarisation and cartel fragmentation have left continuing violence",
+        "Mexico's cartels remained under one group's monopoly"
+      ],
+      "correct_answer": "Two decades of militarisation and cartel fragmentation have left continuing violence",
+      "explanation_hebrew": "הכתבה מציגה עשרים שנות מיליטריזציה, פיצול ארגוני הפשיעה ואלימות מתמשכת שלא נפתרה."
+    },
+    {
+      "id": "C2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What event is widely treated as the launch of Mexico's modern drug war?",
+      "difficulty": "C",
+      "options": [
+        "The arrest of Guadalajara Cartel leaders in 1985",
+        "The 2010 massacre of 72 migrants",
+        "The 2018 rise to more than 36,000 murders",
+        "Joint Operation Michoacán beginning on 11 December 2006"
+      ],
+      "correct_answer": "Joint Operation Michoacán beginning on 11 December 2006",
+      "explanation_hebrew": "מבצע מיצ'ואקאן המשותף החל ב־11 בדצמבר 2006 ונחשב לנקודת הפתיחה של המלחמה המודרנית."
+    },
+    {
+      "id": "C3",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What does “fragmentation” mean in the account of the Guadalajara Cartel?",
+      "difficulty": "C",
+      "options": [
+        "The breakup of one dominant cartel into competing groups",
+        "The strengthening of a single state-controlled monopoly",
+        "The end of all internal turf wars",
+        "The merger of the military and the DEA"
+      ],
+      "correct_answer": "The breakup of one dominant cartel into competing groups",
+      "explanation_hebrew": "המונח מתאר התפרקות של ארגון דומיננטי לקבוצות מתחרות ולארגוני פיצול."
+    },
+    {
+      "id": "C4",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How did Mexico's annual murder rate change between 2006 and 2018?",
+      "difficulty": "C",
+      "options": [
+        "It fell from 36,000 to about 10,000",
+        "It remained near 10,000 in both years",
+        "It rose from about 10,000 to more than 36,000",
+        "It rose from 130,000 to 460,000"
+      ],
+      "correct_answer": "It rose from about 10,000 to more than 36,000",
+      "explanation_hebrew": "הכתבה מציינת עלייה מכ־10,000 מקרי רצח בשנה ב־2006 ליותר מ־36,000 ב־2018."
+    },
+    {
+      "id": "C5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why does the article focus on Vanessa Gamez and her missing daughter?",
+      "difficulty": "C",
+      "options": [
+        "To show the personal uncertainty behind statistics on violence and disappearances",
+        "To prove every missing person was recruited by a cartel",
+        "To explain why hiking was banned near Mexico City",
+        "To defend the Attorney General's response"
+      ],
+      "correct_answer": "To show the personal uncertainty behind statistics on violence and disappearances",
+      "explanation_hebrew": "הסיפור האישי ממחיש את הסבל והאי־ודאות שמאחורי הנתון של 130 אלף נעדרים."
+    },
+    {
+      "id": "C6",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "What tension surrounds Claudia Sheinbaum's security record?",
+      "difficulty": "C",
+      "options": [
+        "She rejects intelligence work but supports unilateral US drone strikes",
+        "She cites improving statistics, while critics say US pressure is driving immediate results",
+        "She has restored Calderón's policy without any changes",
+        "She says cartel funding cannot be targeted"
+      ],
+      "correct_answer": "She cites improving statistics, while critics say US pressure is driving immediate results",
+      "explanation_hebrew": "הנשיאה מצביעה על שיפור בנתונים, אך מבקריה מייחסים חלק מהפעולה ללחץ אמריקאי, במיוחד בנושא פנטניל."
+    },
+    {
+      "id": "C7",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise how the article explains the origins and consequences of Mexico's modern drug war.",
+      "difficulty": "C",
+      "rubric_hebrew": "הסיכום צריך לקשור בין הפיצול ההיסטורי, פריסת הצבא ב־2006 והתוצאות האנושיות.",
+      "expected_points": [
+        "Fragmentation followed the fall of the dominant Guadalajara Cartel",
+        "Calderón deployed forces in Michoacán in 2006",
+        "Homicides, disappearances and militarisation continued across later governments"
+      ]
+    },
+    {
+      "id": "C8",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Identify two figures from the article that show the human cost of the conflict, and explain what each measures.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לציין שני נתונים מספריים ולתאר במדויק למה הם מתייחסים.",
+      "expected_points": [
+        "Examples: 460,000 homicides since 2006; estimates above 500,000 killed; 130,000 missing people",
+        "Each figure is correctly linked to homicides, estimated deaths or disappearances"
+      ]
+    },
+    {
+      "id": "C9",
+      "category": "inference",
+      "type": "written_response",
+      "prompt": "Compare Guillermo Valdés's defence of Calderón with the criticism of Calderón described in the article.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש להציג את שתי העמדות ואת ההיגיון שמאחוריהן.",
+      "expected_points": [
+        "Valdés says governors requested help and Calderón inherited a severe security crisis",
+        "Critics say Calderón militarised the country and underestimated the consequences",
+        "Recognises the disputed election as part of the political criticism"
+      ]
+    },
+    {
+      "id": "C10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Using the article's evidence, assess whether Mexico's security strategy has fundamentally changed over four presidencies.",
+      "difficulty": "C",
+      "rubric_hebrew": "התשובה צריכה לשקול שינוי לצד המשכיות ולהשתמש לפחות בשתי ראיות.",
+      "expected_points": [
+        "Changes ranged from iron-fist policy to 'hugs, not bullets' and Sheinbaum's intelligence-based plan",
+        "Continuity: Mexico remains highly militarised and violence persists",
+        "Balanced conclusion supported by article evidence"
+      ]
+    }
+  ]
+}

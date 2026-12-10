@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-10",
+  "article_id": "B",
+  "article_title": "Fake cosmetics: How to avoid buying counterfeit make-up online",
+  "article_url": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo",
+  "article_level": "B",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level B; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "B1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the article mainly trying to help readers do?",
+      "difficulty": "B",
+      "options": [
+        "Find the cheapest beauty trends on social media",
+        "Recognise and avoid counterfeit cosmetics bought online",
+        "Make foundation at home from safe ingredients",
+        "Choose a career in cosmetic toxicology"
+      ],
+      "correct_answer": "Recognise and avoid counterfeit cosmetics bought online",
+      "explanation_hebrew": "הכתבה מסבירה את הסכנות שבמוצרי קוסמטיקה מזויפים ואת הדרכים לזהות ולהימנע מהם."
+    },
+    {
+      "id": "B2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What first happened after Roberta applied the foundation bought online?",
+      "difficulty": "B",
+      "options": [
+        "Her skin became oily after several weeks",
+        "The bottle broke during delivery",
+        "She felt burning around her jawline and cheek",
+        "The serial number disappeared"
+      ],
+      "correct_answer": "She felt burning around her jawline and cheek",
+      "explanation_hebrew": "לפי הכתבה, תחושת הצריבה הופיעה בתוך דקות באזור קו הלסת והלחי."
+    },
+    {
+      "id": "B3",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What does “a fraction of the price” mean in the discussion of counterfeit products?",
+      "difficulty": "B",
+      "options": [
+        "A much lower price than the genuine product",
+        "A price divided into monthly payments",
+        "A price fixed by the official brand",
+        "A slightly higher price for faster delivery"
+      ],
+      "correct_answer": "A much lower price than the genuine product",
+      "explanation_hebrew": "הביטוי מתאר מחיר נמוך בהרבה ממחיר המוצר המקורי."
+    },
+    {
+      "id": "B4",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Which dangerous substance did authorities find in some skincare products?",
+      "difficulty": "B",
+      "options": [
+        "Methanol only in shampoo",
+        "Nicotine in foundation",
+        "Silver in face cream",
+        "Mercury in skincare"
+      ],
+      "correct_answer": "Mercury in skincare",
+      "explanation_hebrew": "הלן בארנום ציינה שנמצא כספית במוצרי טיפוח לעור."
+    },
+    {
+      "id": "B5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why can an authentic product image on a marketplace be misleading?",
+      "difficulty": "B",
+      "options": [
+        "An independent seller may use it to advertise a counterfeit",
+        "Official brands never photograph their products",
+        "Marketplace images always show used products",
+        "A genuine image proves the ingredients are unsafe"
+      ],
+      "correct_answer": "An independent seller may use it to advertise a counterfeit",
+      "explanation_hebrew": "הכתבה מזהירה שמוכר עצמאי יכול להשתמש בתמונה מקורית כדי למכור מוצר מזויף."
+    },
+    {
+      "id": "B6",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What should someone do if a suspected fake causes blistering or swelling?",
+      "difficulty": "B",
+      "options": [
+        "Keep using it to test the reaction",
+        "Remove it immediately and contact a GP",
+        "Send it back before washing the skin",
+        "Cover it with another cosmetic"
+      ],
+      "correct_answer": "Remove it immediately and contact a GP",
+      "explanation_hebrew": "ההמלצה היא להסיר מיד את המוצר ולפנות לרופא המשפחה."
+    },
+    {
+      "id": "B7",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise Giorgia Aloi's experience and the action it inspired.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לתאר את תגובת האם, ההשוואה למוצר אמיתי והקמת Safe Glam.",
+      "expected_points": [
+        "Roberta experienced burning after using online foundation",
+        "Aloi compared it with a legitimate product and noticed differences",
+        "She created the Safe Glam educational website"
+      ]
+    },
+    {
+      "id": "B8",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Give three warning signs that a cosmetic bought online may be counterfeit.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לציין שלושה סימני אזהרה קונקרטיים מהכתבה.",
+      "expected_points": [
+        "Any three of: unusually low price, suspicious seller, poor reviews/photos, spelling or font errors, different serial number, unusual smell, colour or consistency, incomplete ingredient list"
+      ]
+    },
+    {
+      "id": "B9",
+      "category": "inference",
+      "type": "written_response",
+      "prompt": "Why are young consumers especially vulnerable to buying fake trending cosmetics, according to the article?",
+      "difficulty": "B",
+      "rubric_hebrew": "יש להסביר את השילוב בין לחץ חברתי למחיר.",
+      "expected_points": [
+        "Social-media trends and desire for acceptance increase demand",
+        "Genuine popular products may be expensive",
+        "Cheap counterfeits appear to offer access to the same trend"
+      ]
+    },
+    {
+      "id": "B10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Write a short safety checklist for buying cosmetics online, based only on the article.",
+      "difficulty": "B",
+      "rubric_hebrew": "הרשימה צריכה לכלול לפחות ארבע פעולות מעשיות מן הכתבה.",
+      "expected_points": [
+        "Compare the price with the official site",
+        "Check who the seller is and review listing photos/reviews",
+        "Inspect packaging, ingredients, smell and consistency",
+        "Do not use a suspected fake; report it to Trading Standards"
+      ]
+    }
+  ]
+}
