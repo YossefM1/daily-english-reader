@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "id": "B",
   "level": "B",
   "level_label": "B — Intermediate English",
-  "title": "Fake cosmetics: How to avoid buying counterfeit make-up online",
+  "title": "Should you always go to work socials?",
   "source": "BBC",
-  "url": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo",
-  "published_at": "2026-12-10T01:28:27+00:00",
-  "age_hours_at_selection": 0.78,
-  "word_count": 853,
-  "generated_at": "2026-12-10T02:15:05.704628+00:00",
-  "difficulty_reason": "A practical consumer explainer with moderate sentence complexity and useful B1/B2/C1 vocabulary; some everyday background knowledge about online shopping helps.",
+  "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo",
+  "published_at": "2026-12-11T00:01:36+00:00",
+  "age_hours_at_selection": 2.18,
+  "word_count": 702,
+  "generated_at": "2026-12-11T02:12:18.004157+00:00",
+  "difficulty_reason": "Moderate-length feature with several quoted voices and everyday B1/B2/C1 workplace vocabulary; clear but not too simple.",
   "settings": {
     "source_mode": "BBC-only",
     "freshness_limit_hours": 12.0,
@@ -20,581 +20,581 @@
   },
   "words": [
     {
-      "word": "campaign",
-      "lemma": "campaign",
-      "level": "B2",
-      "hebrew": "מַסָּע / קַמְפֵּיין",
-      "explanation_hebrew": "פעילות מאורגנת למטרה מסוימת",
-      "pronunciation_hebrew": "קַמְפֵּיין",
-      "example": "She started a campaign against fake products."
-    },
-    {
-      "word": "frightening",
-      "lemma": "frightening",
+      "word": "informal",
+      "lemma": "informal",
       "level": "B1",
-      "hebrew": "מַפְחִיד",
-      "explanation_hebrew": "גורם לפחד",
-      "pronunciation_hebrew": "פְרַייטְנִינְג",
-      "example": "It was a frightening experience."
+      "hebrew": "לא רשמי",
+      "explanation_hebrew": "נינוח ולא פורמלי",
+      "pronunciation_hebrew": "אִינְפוֹרְמֶל",
+      "example": "They met for an informal drink after work."
     },
     {
-      "word": "marketplace",
-      "lemma": "marketplace",
-      "level": "B2",
-      "hebrew": "זִירַת מִסְחָר",
-      "explanation_hebrew": "מקום או אתר שבו קונים ומוכרים",
-      "pronunciation_hebrew": "מַארְקֶטְפְּלֵייס",
-      "example": "She bought it from an online marketplace."
-    },
-    {
-      "word": "purchase",
-      "lemma": "purchase",
-      "level": "B2",
-      "hebrew": "לִרְכּוֹשׁ",
-      "explanation_hebrew": "לקנות משהו",
-      "pronunciation_hebrew": "פֶּרְצֶ'ס",
-      "example": "She decided to purchase it online."
-    },
-    {
-      "word": "legitimate",
-      "lemma": "legitimate",
-      "level": "C1",
-      "hebrew": "חוּקִי וַאֲמִתִּי",
-      "explanation_hebrew": "אמיתי וחוקי, לא מזויף",
-      "pronunciation_hebrew": "לֶגִ'יטִימֶט",
-      "example": "Buy only from legitimate sellers."
-    },
-    {
-      "word": "counterfeit",
-      "lemma": "counterfeit",
-      "level": "C1",
-      "hebrew": "מְזֻיָּף",
-      "explanation_hebrew": "חיקוי מזויף של מוצר אמיתי",
-      "pronunciation_hebrew": "קַאוּנְטֶרְפִיט",
-      "example": "The counterfeit make-up was dangerous."
-    },
-    {
-      "word": "fraction",
-      "lemma": "fraction",
-      "level": "B2",
-      "hebrew": "חֵלֶק קָטָן",
-      "explanation_hebrew": "חלק קטן מאוד מסך הכול",
-      "pronunciation_hebrew": "פְרַקְשֶׁן",
-      "example": "It costs a fraction of the real price."
-    },
-    {
-      "word": "popularity",
-      "lemma": "popularity",
-      "level": "B2",
-      "hebrew": "פּוֹפּוּלָרִיּוּת",
-      "explanation_hebrew": "מידת החיבה או הביקוש למשהו",
-      "pronunciation_hebrew": "פּוֹפְּיוּלָרִיטִי",
-      "example": "The product's popularity grew online."
-    },
-    {
-      "word": "tempted",
-      "lemma": "tempt",
-      "level": "B2",
-      "hebrew": "מְפֻתֶּה",
-      "explanation_hebrew": "מרגיש רצון חזק לעשות משהו",
-      "pronunciation_hebrew": "טֶמְפְּטֶד",
-      "example": "People are tempted by low prices."
-    },
-    {
-      "word": "trending",
-      "lemma": "trend",
-      "level": "B2",
-      "hebrew": "בְּמְגַמַּת עֲלִיָּה",
-      "explanation_hebrew": "פופולרי מאוד כרגע ברשת",
-      "pronunciation_hebrew": "טְרֶנְדִינְג",
-      "example": "Everyone wants the trending product."
-    },
-    {
-      "word": "acceptance",
-      "lemma": "acceptance",
-      "level": "B2",
-      "hebrew": "קַבָּלָה חֶבְרָתִית",
-      "explanation_hebrew": "הרגשה שמקבלים אותך בחברה",
-      "pronunciation_hebrew": "אָקְסֶפְּטֶנְס",
-      "example": "They seek social acceptance from friends."
-    },
-    {
-      "word": "seized",
-      "lemma": "seize",
-      "level": "C1",
-      "hebrew": "הֶחְרִים / תָּפַס",
-      "explanation_hebrew": "לקח משהו ברשות החוק",
-      "pronunciation_hebrew": "סִיזְד",
-      "example": "Authorities seized the fake goods."
-    },
-    {
-      "word": "authorities",
-      "lemma": "authority",
-      "level": "B2",
-      "hebrew": "רָשֻׁיּוֹת",
-      "explanation_hebrew": "גופים רשמיים עם סמכות",
-      "pronunciation_hebrew": "אוֹתוֹרִיטִיז",
-      "example": "The authorities warned shoppers."
-    },
-    {
-      "word": "harmful",
-      "lemma": "harmful",
-      "level": "B2",
-      "hebrew": "מַזִּיק",
-      "explanation_hebrew": "גורם נזק",
-      "pronunciation_hebrew": "הַארְמְפוּל",
-      "example": "The products contained harmful substances."
-    },
-    {
-      "word": "substances",
-      "lemma": "substance",
-      "level": "B2",
-      "hebrew": "חוֹמָרִים",
-      "explanation_hebrew": "חומרים כימיים או טבעיים",
-      "pronunciation_hebrew": "סַבְּסְטֶנְסִיז",
-      "example": "Some substances can damage the skin."
-    },
-    {
-      "word": "substitutes",
-      "lemma": "substitute",
-      "level": "B2",
-      "hebrew": "תַּחֲלִיפִים",
-      "explanation_hebrew": "דברים שמשמשים במקום אחרים",
-      "pronunciation_hebrew": "סַבְּסְטִיטְיוּטְס",
-      "example": "Cheap substitutes were used instead."
-    },
-    {
-      "word": "ingredients",
-      "lemma": "ingredient",
+      "word": "colleagues",
+      "lemma": "colleague",
       "level": "B1",
-      "hebrew": "מַרְכִּיבִים",
-      "explanation_hebrew": "החומרים שמהם עשוי מוצר",
-      "pronunciation_hebrew": "אִינְגְרִידְיֶנְטְס",
-      "example": "Check the full list of ingredients."
+      "hebrew": "עמיתים לעבודה",
+      "explanation_hebrew": "אנשים שעובדים איתך",
+      "pronunciation_hebrew": "קוֹלִיגְז",
+      "example": "She enjoys spending time with her colleagues."
     },
     {
-      "word": "blindness",
-      "lemma": "blindness",
+      "word": "divide",
+      "lemma": "divide",
       "level": "B2",
-      "hebrew": "עִוָּרוֹן",
-      "explanation_hebrew": "אובדן היכולת לראות",
-      "pronunciation_hebrew": "בְּלַיינְדְנֶס",
-      "example": "The chemical can cause blindness."
+      "hebrew": "לחלק / לפלג",
+      "explanation_hebrew": "לגרום לדעות שונות ומנוגדות",
+      "pronunciation_hebrew": "דִיוַוייד",
+      "example": "Work parties can divide opinion."
     },
     {
-      "word": "composed",
-      "lemma": "compose",
+      "word": "graduating",
+      "lemma": "graduate",
       "level": "B2",
-      "hebrew": "מֻרְכָּב מִ-",
-      "explanation_hebrew": "עשוי או בנוי מחלקים",
-      "pronunciation_hebrew": "קוֹמְפּוֹזְד",
-      "example": "The perfume was composed mostly of methanol."
+      "hebrew": "מסיים לימודים",
+      "explanation_hebrew": "מקבל תואר בסיום לימודים",
+      "pronunciation_hebrew": "גְרַדְג'וּאֵייטִינְג",
+      "example": "She started the job after graduating."
     },
     {
-      "word": "quantify",
-      "lemma": "quantify",
+      "word": "corporate",
+      "lemma": "corporate",
+      "level": "B2",
+      "hebrew": "תאגידי / עסקי",
+      "explanation_hebrew": "קשור לחברות וארגונים גדולים",
+      "pronunciation_hebrew": "קוֹרְפֶּרֶט",
+      "example": "He was new to life in corporate America."
+    },
+    {
+      "word": "socialise",
+      "lemma": "socialise",
+      "level": "B2",
+      "hebrew": "לבלות בחברה",
+      "explanation_hebrew": "לבלות זמן עם אנשים אחרים",
+      "pronunciation_hebrew": "סוֹשַלַייז",
+      "example": "It is easier to socialise with people your age."
+    },
+    {
+      "word": "obliged",
+      "lemma": "oblige",
+      "level": "B2",
+      "hebrew": "מחויב",
+      "explanation_hebrew": "מרגיש שחייב לעשות משהו",
+      "pronunciation_hebrew": "אוֹבְּלַייגְ'ד",
+      "example": "Nobody should feel obliged to attend every event."
+    },
+    {
+      "word": "etiquette",
+      "lemma": "etiquette",
       "level": "C1",
-      "hebrew": "לְכַמֵּת",
-      "explanation_hebrew": "למדוד או לבטא במספרים",
-      "pronunciation_hebrew": "קְווֹנְטִיפַיי",
-      "example": "It is hard to quantify the risk."
+      "hebrew": "כללי נימוס",
+      "explanation_hebrew": "כללי התנהגות מקובלים בחברה",
+      "pronunciation_hebrew": "אֶטִיקֶט",
+      "example": "An etiquette coach gave advice on manners."
     },
     {
-      "word": "genuine",
-      "lemma": "genuine",
+      "word": "pressurised",
+      "lemma": "pressurise",
       "level": "B2",
-      "hebrew": "אֲמִתִּי / מְקוֹרִי",
-      "explanation_hebrew": "אמיתי, לא מזויף",
-      "pronunciation_hebrew": "גֶ'נְיוּאִין",
-      "example": "Make sure the product is genuine."
+      "hebrew": "לחוץ",
+      "explanation_hebrew": "מורגש בו לחץ חברתי או נפשי",
+      "pronunciation_hebrew": "פְּרֶשַרַייזְד",
+      "example": "A coffee meeting can feel more pressurised."
     },
     {
-      "word": "authentic",
-      "lemma": "authentic",
+      "word": "lively",
+      "lemma": "lively",
       "level": "B2",
-      "hebrew": "אוֹתֶנְטִי",
-      "explanation_hebrew": "אמיתי ומקורי",
-      "pronunciation_hebrew": "אוֹתֶנְטִיק",
-      "example": "They used an authentic image to trick buyers."
+      "hebrew": "תוסס / שוקק",
+      "explanation_hebrew": "מלא אנרגיה ופעילות",
+      "pronunciation_hebrew": "לַייוְולִי",
+      "example": "A lively party lets you slip away easily."
     },
     {
-      "word": "prompted",
-      "lemma": "prompt",
+      "word": "disrupting",
+      "lemma": "disrupt",
+      "level": "B2",
+      "hebrew": "משבש / קוטע",
+      "explanation_hebrew": "עוצר או מפריע למהלך רגיל",
+      "pronunciation_hebrew": "דִיסְרַפְּטִינְג",
+      "example": "You can leave without disrupting the evening."
+    },
+    {
+      "word": "bond",
+      "lemma": "bond",
+      "level": "B2",
+      "hebrew": "ליצור קשר",
+      "explanation_hebrew": "לפתח קרבה וקשר עם מישהו",
+      "pronunciation_hebrew": "בּוֹנְד",
+      "example": "Colleagues can bond during the working day."
+    },
+    {
+      "word": "meaningful",
+      "lemma": "meaningful",
+      "level": "B2",
+      "hebrew": "משמעותי",
+      "explanation_hebrew": "בעל ערך וחשיבות אמיתיים",
+      "pronunciation_hebrew": "מִינִינְגְפוּל",
+      "example": "They built meaningful friendships at work."
+    },
+    {
+      "word": "workmates",
+      "lemma": "workmate",
+      "level": "B2",
+      "hebrew": "חברים לעבודה",
+      "explanation_hebrew": "אנשים שעובדים יחד איתך",
+      "pronunciation_hebrew": "ווֹרְקְמֵייטְס",
+      "example": "He went out with his workmates on Friday."
+    },
+    {
+      "word": "relax",
+      "lemma": "relax",
+      "level": "B1",
+      "hebrew": "להירגע",
+      "explanation_hebrew": "להרפות ולהיות נינוח",
+      "pronunciation_hebrew": "רִילַקְס",
+      "example": "It is hard to fully relax at a work event."
+    },
+    {
+      "word": "quarterly",
+      "lemma": "quarterly",
+      "level": "B2",
+      "hebrew": "רבעוני",
+      "explanation_hebrew": "שקורה פעם בשלושה חודשים",
+      "pronunciation_hebrew": "קְווֹרְטֶרְלִי",
+      "example": "The firm holds quarterly socials for staff."
+    },
+    {
+      "word": "competitive",
+      "lemma": "competitive",
+      "level": "B2",
+      "hebrew": "תחרותי",
+      "explanation_hebrew": "כרוך בתחרות בין אנשים",
+      "pronunciation_hebrew": "קוֹמְפֶּטִיטִיב",
+      "example": "They played competitive games at the social."
+    },
+    {
+      "word": "consultancy",
+      "lemma": "consultancy",
       "level": "C1",
-      "hebrew": "גָּרַם לְ-",
-      "explanation_hebrew": "הניע מישהו לעשות משהו",
-      "pronunciation_hebrew": "פְּרוֹמְפְּטֶד",
-      "example": "The incident prompted her to act."
+      "hebrew": "חברת ייעוץ",
+      "explanation_hebrew": "עסק שנותן ייעוץ מקצועי",
+      "pronunciation_hebrew": "קוֹנְסַלְטֶנְסִי",
+      "example": "He is the head of a consultancy."
     },
     {
-      "word": "packaging",
-      "lemma": "packaging",
+      "word": "maintaining",
+      "lemma": "maintain",
       "level": "B2",
-      "hebrew": "אֲרִיזָה",
-      "explanation_hebrew": "החומר שבו עטוף המוצר",
-      "pronunciation_hebrew": "פַּקִגִ'ינְג",
-      "example": "Check the packaging for spelling mistakes."
+      "hebrew": "לשמור על",
+      "explanation_hebrew": "להמשיך לקיים משהו לאורך זמן",
+      "pronunciation_hebrew": "מֵיינְטֵיינִינְג",
+      "example": "Planning helps in maintaining your boundaries."
     },
     {
-      "word": "discrepancies",
-      "lemma": "discrepancy",
+      "word": "boundaries",
+      "lemma": "boundary",
+      "level": "B2",
+      "hebrew": "גבולות",
+      "explanation_hebrew": "הגבול בין דברים, למשל עבודה וחיים אישיים",
+      "pronunciation_hebrew": "בַּאוּנְדֶרִיז",
+      "example": "She sets clear boundaries around her free time."
+    },
+    {
+      "word": "merge",
+      "lemma": "merge",
+      "level": "B2",
+      "hebrew": "להתמזג / להתלכד",
+      "explanation_hebrew": "להתחבר ולהפוך לקבוצה אחת",
+      "pronunciation_hebrew": "מֶרְג'",
+      "example": "People talk more as groups merge."
+    },
+    {
+      "word": "shift",
+      "lemma": "shift",
+      "level": "B2",
+      "hebrew": "לזוז / להשתנות",
+      "explanation_hebrew": "לנוע או להשתנות בהדרגה",
+      "pronunciation_hebrew": "שִיפְט",
+      "example": "Conversations shift as the evening goes on."
+    },
+    {
+      "word": "confines",
+      "lemma": "confine",
       "level": "C1",
-      "hebrew": "אִי-הַתְאָמוֹת",
-      "explanation_hebrew": "הבדלים שלא אמורים להיות",
-      "pronunciation_hebrew": "דִיסְקְרֶפֶּנְסִיז",
-      "example": "There were font discrepancies on the box."
+      "hebrew": "מסגרת / גבולות",
+      "explanation_hebrew": "המסגרת הסגורה והמגבילה של מקום",
+      "pronunciation_hebrew": "קוֹנְפַיינְז",
+      "example": "It is good to chat outside the confines of the office."
+    },
+    {
+      "word": "opportunity",
+      "lemma": "opportunity",
+      "level": "B1",
+      "hebrew": "הזדמנות",
+      "explanation_hebrew": "מצב טוב לעשות בו משהו",
+      "pronunciation_hebrew": "אוֹפּוֹרְטְיוּנִיטִי",
+      "example": "Use the social as an opportunity to meet people."
+    },
+    {
+      "word": "recommends",
+      "lemma": "recommend",
+      "level": "B1",
+      "hebrew": "ממליץ",
+      "explanation_hebrew": "מציע משהו כרעיון טוב",
+      "pronunciation_hebrew": "רֶקוֹמֶנְדְז",
+      "example": "He recommends sitting near people you know."
     }
   ],
   "quiz": [
     {
       "id": "B-q1",
-      "word": "campaign",
+      "word": "informal",
       "type": "english_to_hebrew",
-      "question": "What does “campaign” mean?",
+      "question": "What does “informal” mean?",
       "options": [
-        "מַפְחִיד",
-        "לִרְכּוֹשׁ",
-        "זִירַת מִסְחָר",
-        "מַסָּע / קַמְפֵּיין"
+        "לא רשמי",
+        "לחוץ",
+        "עמיתים לעבודה",
+        "משמעותי"
       ],
-      "correct_answer": "מַסָּע / קַמְפֵּיין",
-      "explanation_hebrew": "“campaign” פֵּרוּשוֹ מַסָּע / קַמְפֵּיין."
+      "correct_answer": "לא רשמי",
+      "explanation_hebrew": "“informal” וזה בעברית: לא רשמי."
     },
     {
       "id": "B-q2",
-      "word": "frightening",
+      "word": "colleagues",
       "type": "hebrew_to_english",
-      "question": "What is the English word for “מַפְחִיד”?",
+      "question": "איזו מילה באנגלית מתאימה ל: “עמיתים לעבודה”?",
       "options": [
-        "marketplace",
-        "purchase",
-        "legitimate",
-        "frightening"
+        "socialise",
+        "corporate",
+        "colleagues",
+        "boundaries"
       ],
-      "correct_answer": "frightening",
-      "explanation_hebrew": "המילה האנגלית ל“מַפְחִיד” היא “frightening”."
+      "correct_answer": "colleagues",
+      "explanation_hebrew": "המילה “colleagues” פירושה עמיתים לעבודה."
     },
     {
       "id": "B-q3",
-      "word": "marketplace",
+      "word": "divide",
       "type": "english_to_hebrew",
-      "question": "What does “marketplace” mean?",
+      "question": "What does “divide” mean?",
       "options": [
-        "חוּקִי וַאֲמִתִּי",
-        "לִרְכּוֹשׁ",
-        "זִירַת מִסְחָר",
-        "מְזֻיָּף"
+        "לחלק / לפלג",
+        "גבולות",
+        "לא רשמי",
+        "לחוץ"
       ],
-      "correct_answer": "זִירַת מִסְחָר",
-      "explanation_hebrew": "“marketplace” פֵּרוּשוֹ זִירַת מִסְחָר."
+      "correct_answer": "לחלק / לפלג",
+      "explanation_hebrew": "“divide” וזה בעברית: לחלק / לפלג."
     },
     {
       "id": "B-q4",
-      "word": "purchase",
+      "word": "graduating",
       "type": "hebrew_to_english",
-      "question": "What is the English word for “לִרְכּוֹשׁ”?",
+      "question": "איזו מילה באנגלית מתאימה ל: “מסיים לימודים”?",
       "options": [
-        "legitimate",
-        "purchase",
-        "counterfeit",
-        "fraction"
+        "graduating",
+        "lively",
+        "merge",
+        "pressurised"
       ],
-      "correct_answer": "purchase",
-      "explanation_hebrew": "המילה האנגלית ל“לִרְכּוֹשׁ” היא “purchase”."
+      "correct_answer": "graduating",
+      "explanation_hebrew": "המילה “graduating” פירושה מסיים לימודים."
     },
     {
       "id": "B-q5",
-      "word": "legitimate",
+      "word": "corporate",
       "type": "english_to_hebrew",
-      "question": "What does “legitimate” mean?",
+      "question": "What does “corporate” mean?",
       "options": [
-        "מְזֻיָּף",
-        "חֵלֶק קָטָן",
-        "חוּקִי וַאֲמִתִּי",
-        "פּוֹפּוּלָרִיּוּת"
+        "תאגידי / עסקי",
+        "לזוז / להשתנות",
+        "חברת ייעוץ",
+        "לבלות בחברה"
       ],
-      "correct_answer": "חוּקִי וַאֲמִתִּי",
-      "explanation_hebrew": "“legitimate” פֵּרוּשוֹ חוּקִי וַאֲמִתִּי."
+      "correct_answer": "תאגידי / עסקי",
+      "explanation_hebrew": "“corporate” וזה בעברית: תאגידי / עסקי."
     },
     {
       "id": "B-q6",
-      "word": "counterfeit",
+      "word": "socialise",
       "type": "hebrew_to_english",
-      "question": "What is the English word for “מְזֻיָּף”?",
+      "question": "איזו מילה באנגלית מתאימה ל: “לבלות בחברה”?",
       "options": [
-        "popularity",
-        "fraction",
-        "counterfeit",
-        "tempted"
+        "socialise",
+        "opportunity",
+        "recommends",
+        "graduating"
       ],
-      "correct_answer": "counterfeit",
-      "explanation_hebrew": "המילה האנגלית ל“מְזֻיָּף” היא “counterfeit”."
+      "correct_answer": "socialise",
+      "explanation_hebrew": "המילה “socialise” פירושה לבלות בחברה."
     },
     {
       "id": "B-q7",
-      "word": "fraction",
+      "word": "obliged",
       "type": "english_to_hebrew",
-      "question": "What does “fraction” mean?",
+      "question": "What does “obliged” mean?",
       "options": [
-        "פּוֹפּוּלָרִיּוּת",
-        "בְּמְגַמַּת עֲלִיָּה",
-        "מְפֻתֶּה",
-        "חֵלֶק קָטָן"
+        "ממליץ",
+        "מחויב",
+        "תאגידי / עסקי",
+        "מסיים לימודים"
       ],
-      "correct_answer": "חֵלֶק קָטָן",
-      "explanation_hebrew": "“fraction” פֵּרוּשוֹ חֵלֶק קָטָן."
+      "correct_answer": "מחויב",
+      "explanation_hebrew": "“obliged” וזה בעברית: מחויב."
     },
     {
       "id": "B-q8",
-      "word": "popularity",
+      "word": "etiquette",
       "type": "hebrew_to_english",
-      "question": "What is the English word for “פּוֹפּוּלָרִיּוּת”?",
+      "question": "איזו מילה באנגלית מתאימה ל: “כללי נימוס”?",
       "options": [
-        "tempted",
-        "trending",
-        "popularity",
-        "acceptance"
+        "colleagues",
+        "corporate",
+        "boundaries",
+        "etiquette"
       ],
-      "correct_answer": "popularity",
-      "explanation_hebrew": "המילה האנגלית ל“פּוֹפּוּלָרִיּוּת” היא “popularity”."
+      "correct_answer": "etiquette",
+      "explanation_hebrew": "המילה “etiquette” פירושה כללי נימוס."
     },
     {
       "id": "B-q9",
-      "word": "tempted",
+      "word": "pressurised",
       "type": "english_to_hebrew",
-      "question": "What does “tempted” mean?",
+      "question": "What does “pressurised” mean?",
       "options": [
-        "הֶחְרִים / תָּפַס",
-        "מְפֻתֶּה",
-        "קַבָּלָה חֶבְרָתִית",
-        "בְּמְגַמַּת עֲלִיָּה"
+        "משבש / קוטע",
+        "ליצור קשר",
+        "לחוץ",
+        "כללי נימוס"
       ],
-      "correct_answer": "מְפֻתֶּה",
-      "explanation_hebrew": "“tempted” פֵּרוּשוֹ מְפֻתֶּה."
+      "correct_answer": "לחוץ",
+      "explanation_hebrew": "“pressurised” וזה בעברית: לחוץ."
     },
     {
       "id": "B-q10",
-      "word": "trending",
+      "word": "lively",
       "type": "hebrew_to_english",
-      "question": "What is the English word for “בְּמְגַמַּת עֲלִיָּה”?",
+      "question": "איזו מילה באנגלית מתאימה ל: “תוסס / שוקק”?",
       "options": [
-        "acceptance",
-        "trending",
-        "authorities",
-        "seized"
+        "lively",
+        "maintaining",
+        "competitive",
+        "recommends"
       ],
-      "correct_answer": "trending",
-      "explanation_hebrew": "המילה האנגלית ל“בְּמְגַמַּת עֲלִיָּה” היא “trending”."
+      "correct_answer": "lively",
+      "explanation_hebrew": "המילה “lively” פירושה תוסס / שוקק."
     },
     {
       "id": "B-q11",
-      "word": "acceptance",
+      "word": "disrupting",
       "type": "english_to_hebrew",
-      "question": "What does “acceptance” mean?",
+      "question": "What does “disrupting” mean?",
       "options": [
-        "קַבָּלָה חֶבְרָתִית",
-        "רָשֻׁיּוֹת",
-        "מַזִּיק",
-        "הֶחְרִים / תָּפַס"
+        "עמיתים לעבודה",
+        "משמעותי",
+        "חברים לעבודה",
+        "משבש / קוטע"
       ],
-      "correct_answer": "קַבָּלָה חֶבְרָתִית",
-      "explanation_hebrew": "“acceptance” פֵּרוּשוֹ קַבָּלָה חֶבְרָתִית."
+      "correct_answer": "משבש / קוטע",
+      "explanation_hebrew": "“disrupting” וזה בעברית: משבש / קוטע."
     },
     {
       "id": "B-q12",
-      "word": "seized",
+      "word": "bond",
       "type": "hebrew_to_english",
-      "question": "What is the English word for “הֶחְרִים / תָּפַס”?",
+      "question": "איזו מילה באנגלית מתאימה ל: “ליצור קשר”?",
       "options": [
-        "substances",
-        "harmful",
-        "authorities",
-        "seized"
+        "merge",
+        "meaningful",
+        "obliged",
+        "bond"
       ],
-      "correct_answer": "seized",
-      "explanation_hebrew": "המילה האנגלית ל“הֶחְרִים / תָּפַס” היא “seized”."
+      "correct_answer": "bond",
+      "explanation_hebrew": "המילה “bond” פירושה ליצור קשר."
     },
     {
       "id": "B-q13",
-      "word": "authorities",
+      "word": "meaningful",
       "type": "english_to_hebrew",
-      "question": "What does “authorities” mean?",
+      "question": "What does “meaningful” mean?",
       "options": [
-        "תַּחֲלִיפִים",
-        "מַזִּיק",
-        "חוֹמָרִים",
-        "רָשֻׁיּוֹת"
+        "לא רשמי",
+        "לשמור על",
+        "להתמזג / להתלכד",
+        "משמעותי"
       ],
-      "correct_answer": "רָשֻׁיּוֹת",
-      "explanation_hebrew": "“authorities” פֵּרוּשוֹ רָשֻׁיּוֹת."
+      "correct_answer": "משמעותי",
+      "explanation_hebrew": "“meaningful” וזה בעברית: משמעותי."
     },
     {
       "id": "B-q14",
-      "word": "harmful",
+      "word": "workmates",
       "type": "hebrew_to_english",
-      "question": "What is the English word for “מַזִּיק”?",
+      "question": "איזו מילה באנגלית מתאימה ל: “חברים לעבודה”?",
       "options": [
-        "harmful",
-        "substitutes",
-        "ingredients",
-        "substances"
+        "confines",
+        "workmates",
+        "corporate",
+        "disrupting"
       ],
-      "correct_answer": "harmful",
-      "explanation_hebrew": "המילה האנגלית ל“מַזִּיק” היא “harmful”."
+      "correct_answer": "workmates",
+      "explanation_hebrew": "המילה “workmates” פירושה חברים לעבודה."
     },
     {
       "id": "B-q15",
-      "word": "substances",
+      "word": "relax",
       "type": "english_to_hebrew",
-      "question": "What does “substances” mean?",
+      "question": "What does “relax” mean?",
       "options": [
-        "עִוָּרוֹן",
-        "חוֹמָרִים",
-        "מַרְכִּיבִים",
-        "תַּחֲלִיפִים"
+        "עמיתים לעבודה",
+        "להירגע",
+        "משמעותי",
+        "גבולות"
       ],
-      "correct_answer": "חוֹמָרִים",
-      "explanation_hebrew": "“substances” פֵּרוּשוֹ חוֹמָרִים."
+      "correct_answer": "להירגע",
+      "explanation_hebrew": "“relax” וזה בעברית: להירגע."
     },
     {
       "id": "B-q16",
-      "word": "substitutes",
+      "word": "quarterly",
       "type": "hebrew_to_english",
-      "question": "What is the English word for “תַּחֲלִיפִים”?",
+      "question": "איזו מילה באנגלית מתאימה ל: “רבעוני”?",
       "options": [
-        "substitutes",
-        "composed",
-        "ingredients",
-        "blindness"
+        "shift",
+        "quarterly",
+        "relax",
+        "informal"
       ],
-      "correct_answer": "substitutes",
-      "explanation_hebrew": "המילה האנגלית ל“תַּחֲלִיפִים” היא “substitutes”."
+      "correct_answer": "quarterly",
+      "explanation_hebrew": "המילה “quarterly” פירושה רבעוני."
     },
     {
       "id": "B-q17",
-      "word": "ingredients",
+      "word": "competitive",
       "type": "english_to_hebrew",
-      "question": "What does “ingredients” mean?",
+      "question": "What does “competitive” mean?",
       "options": [
-        "מַרְכִּיבִים",
-        "לְכַמֵּת",
-        "עִוָּרוֹן",
-        "מֻרְכָּב מִ-"
+        "חברים לעבודה",
+        "משבש / קוטע",
+        "לבלות בחברה",
+        "תחרותי"
       ],
-      "correct_answer": "מַרְכִּיבִים",
-      "explanation_hebrew": "“ingredients” פֵּרוּשוֹ מַרְכִּיבִים."
+      "correct_answer": "תחרותי",
+      "explanation_hebrew": "“competitive” וזה בעברית: תחרותי."
     },
     {
       "id": "B-q18",
-      "word": "blindness",
+      "word": "consultancy",
       "type": "hebrew_to_english",
-      "question": "What is the English word for “עִוָּרוֹן”?",
+      "question": "איזו מילה באנגלית מתאימה ל: “חברת ייעוץ”?",
       "options": [
-        "quantify",
-        "composed",
-        "genuine",
-        "blindness"
+        "consultancy",
+        "etiquette",
+        "confines",
+        "obliged"
       ],
-      "correct_answer": "blindness",
-      "explanation_hebrew": "המילה האנגלית ל“עִוָּרוֹן” היא “blindness”."
+      "correct_answer": "consultancy",
+      "explanation_hebrew": "המילה “consultancy” פירושה חברת ייעוץ."
     },
     {
       "id": "B-q19",
-      "word": "composed",
+      "word": "maintaining",
       "type": "english_to_hebrew",
-      "question": "What does “composed” mean?",
+      "question": "What does “maintaining” mean?",
       "options": [
-        "אֲמִתִּי / מְקוֹרִי",
-        "לְכַמֵּת",
-        "אוֹתֶנְטִי",
-        "מֻרְכָּב מִ-"
+        "מסגרת / גבולות",
+        "מסיים לימודים",
+        "רבעוני",
+        "לשמור על"
       ],
-      "correct_answer": "מֻרְכָּב מִ-",
-      "explanation_hebrew": "“composed” פֵּרוּשוֹ מֻרְכָּב מִ-."
+      "correct_answer": "לשמור על",
+      "explanation_hebrew": "“maintaining” וזה בעברית: לשמור על."
     },
     {
       "id": "B-q20",
-      "word": "quantify",
+      "word": "boundaries",
       "type": "hebrew_to_english",
-      "question": "What is the English word for “לְכַמֵּת”?",
+      "question": "איזו מילה באנגלית מתאימה ל: “גבולות”?",
       "options": [
-        "prompted",
-        "genuine",
-        "quantify",
-        "authentic"
+        "relax",
+        "boundaries",
+        "disrupting",
+        "etiquette"
       ],
-      "correct_answer": "quantify",
-      "explanation_hebrew": "המילה האנגלית ל“לְכַמֵּת” היא “quantify”."
+      "correct_answer": "boundaries",
+      "explanation_hebrew": "המילה “boundaries” פירושה גבולות."
     },
     {
       "id": "B-q21",
-      "word": "genuine",
+      "word": "merge",
       "type": "english_to_hebrew",
-      "question": "What does “genuine” mean?",
+      "question": "What does “merge” mean?",
       "options": [
-        "אֲמִתִּי / מְקוֹרִי",
-        "אֲרִיזָה",
-        "אוֹתֶנְטִי",
-        "גָּרַם לְ-"
+        "להתמזג / להתלכד",
+        "מחויב",
+        "לשמור על",
+        "ממליץ"
       ],
-      "correct_answer": "אֲמִתִּי / מְקוֹרִי",
-      "explanation_hebrew": "“genuine” פֵּרוּשוֹ אֲמִתִּי / מְקוֹרִי."
+      "correct_answer": "להתמזג / להתלכד",
+      "explanation_hebrew": "“merge” וזה בעברית: להתמזג / להתלכד."
     },
     {
       "id": "B-q22",
-      "word": "authentic",
+      "word": "shift",
       "type": "hebrew_to_english",
-      "question": "What is the English word for “אוֹתֶנְטִי”?",
+      "question": "איזו מילה באנגלית מתאימה ל: “לזוז / להשתנות”?",
       "options": [
-        "authentic",
-        "prompted",
-        "discrepancies",
-        "packaging"
+        "socialise",
+        "shift",
+        "boundaries",
+        "opportunity"
       ],
-      "correct_answer": "authentic",
-      "explanation_hebrew": "המילה האנגלית ל“אוֹתֶנְטִי” היא “authentic”."
+      "correct_answer": "shift",
+      "explanation_hebrew": "המילה “shift” פירושה לזוז / להשתנות."
     },
     {
       "id": "B-q23",
-      "word": "prompted",
+      "word": "confines",
       "type": "english_to_hebrew",
-      "question": "What does “prompted” mean?",
+      "question": "What does “confines” mean?",
       "options": [
-        "אֲרִיזָה",
-        "מַסָּע / קַמְפֵּיין",
-        "גָּרַם לְ-",
-        "אִי-הַתְאָמוֹת"
+        "לא רשמי",
+        "לבלות בחברה",
+        "מסגרת / גבולות",
+        "ממליץ"
       ],
-      "correct_answer": "גָּרַם לְ-",
-      "explanation_hebrew": "“prompted” פֵּרוּשוֹ גָּרַם לְ-."
+      "correct_answer": "מסגרת / גבולות",
+      "explanation_hebrew": "“confines” וזה בעברית: מסגרת / גבולות."
     },
     {
       "id": "B-q24",
-      "word": "packaging",
+      "word": "opportunity",
       "type": "hebrew_to_english",
-      "question": "What is the English word for “אֲרִיזָה”?",
+      "question": "איזו מילה באנגלית מתאימה ל: “הזדמנות”?",
       "options": [
-        "packaging",
-        "campaign",
-        "discrepancies",
-        "frightening"
+        "opportunity",
+        "maintaining",
+        "colleagues",
+        "confines"
       ],
-      "correct_answer": "packaging",
-      "explanation_hebrew": "המילה האנגלית ל“אֲרִיזָה” היא “packaging”."
+      "correct_answer": "opportunity",
+      "explanation_hebrew": "המילה “opportunity” פירושה הזדמנות."
     },
     {
       "id": "B-q25",
-      "word": "discrepancies",
+      "word": "recommends",
       "type": "english_to_hebrew",
-      "question": "What does “discrepancies” mean?",
+      "question": "What does “recommends” mean?",
       "options": [
-        "אִי-הַתְאָמוֹת",
-        "מַפְחִיד",
-        "מַסָּע / קַמְפֵּיין",
-        "זִירַת מִסְחָר"
+        "ממליץ",
+        "ליצור קשר",
+        "לבלות בחברה",
+        "לחוץ"
       ],
-      "correct_answer": "אִי-הַתְאָמוֹת",
-      "explanation_hebrew": "“discrepancies” פֵּרוּשוֹ אִי-הַתְאָמוֹת."
+      "correct_answer": "ממליץ",
+      "explanation_hebrew": "“recommends” וזה בעברית: ממליץ."
     }
   ]
 }

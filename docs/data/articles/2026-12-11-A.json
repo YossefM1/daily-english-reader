@@ -1,0 +1,600 @@
+{
+  "date": "2026-12-11",
+  "id": "A",
+  "level": "A",
+  "level_label": "A — Easier English",
+  "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+  "source": "BBC",
+  "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo",
+  "published_at": "2026-12-11T00:00:21+00:00",
+  "age_hours_at_selection": 2.2,
+  "word_count": 495,
+  "generated_at": "2026-12-11T02:12:18.004157+00:00",
+  "difficulty_reason": "Short, direct news report with a clear consumer story and mostly B1/B2 vocabulary, needing little background knowledge.",
+  "settings": {
+    "source_mode": "BBC-only",
+    "freshness_limit_hours": 12.0,
+    "history_exclusion": true,
+    "vocabulary_count": 25,
+    "quiz_enabled": true
+  },
+  "words": [
+    {
+      "word": "retailers",
+      "lemma": "retailer",
+      "level": "B2",
+      "hebrew": "קמעונאים",
+      "explanation_hebrew": "עסקים שמוכרים מוצרים ישירות לצרכנים",
+      "pronunciation_hebrew": "רִיטֵיילֶרְז",
+      "example": "Several retailers in the area sell the same fuel."
+    },
+    {
+      "word": "regulator",
+      "lemma": "regulator",
+      "level": "B2",
+      "hebrew": "רגולטור / גוף פיקוח",
+      "explanation_hebrew": "גוף רשמי שמפקח על ענף או שוק",
+      "pronunciation_hebrew": "רֶגְיוּלֵייטֶר",
+      "example": "The regulator warned companies about unfair prices."
+    },
+    {
+      "word": "warned",
+      "lemma": "warn",
+      "level": "B1",
+      "hebrew": "הזהיר",
+      "explanation_hebrew": "אמר למישהו על סכנה או בעיה אפשרית",
+      "pronunciation_hebrew": "ווֹרְנְד",
+      "example": "The agency warned drivers about rising costs."
+    },
+    {
+      "word": "advised",
+      "lemma": "advise",
+      "level": "B1",
+      "hebrew": "המליץ / ייעץ",
+      "explanation_hebrew": "נתן עצה או הציע מה כדאי לעשות",
+      "pronunciation_hebrew": "אֶדְוַייזְד",
+      "example": "She advised us to compare prices first."
+    },
+    {
+      "word": "comparison",
+      "lemma": "comparison",
+      "level": "B1",
+      "hebrew": "השוואה",
+      "explanation_hebrew": "בדיקה של ההבדלים בין דברים",
+      "pronunciation_hebrew": "קוֹמְפֶּרִיסֹן",
+      "example": "A quick comparison shows one shop is cheaper."
+    },
+    {
+      "word": "devastating",
+      "lemma": "devastating",
+      "level": "B2",
+      "hebrew": "הרסני / מוחץ",
+      "explanation_hebrew": "גורם נזק חמור או ביקורת חריפה מאוד",
+      "pronunciation_hebrew": "דֶוַוסְטֵייטִינְג",
+      "example": "The report was a devastating blow to the company."
+    },
+    {
+      "word": "indictment",
+      "lemma": "indictment",
+      "level": "C1",
+      "hebrew": "כתב אישום / גינוי חריף",
+      "explanation_hebrew": "הצהרה שמראה שמשהו שגוי או אשם",
+      "pronunciation_hebrew": "אִינְדַייטְמֶנְט",
+      "example": "The findings were an indictment of the whole system."
+    },
+    {
+      "word": "disappointing",
+      "lemma": "disappointing",
+      "level": "B1",
+      "hebrew": "מאכזב",
+      "explanation_hebrew": "פחות טוב ממה שקיווינו",
+      "pronunciation_hebrew": "דִיסַפּוֹינְטִינְג",
+      "example": "The results were disappointing for everyone."
+    },
+    {
+      "word": "findings",
+      "lemma": "finding",
+      "level": "B2",
+      "hebrew": "ממצאים",
+      "explanation_hebrew": "המידע או התוצאות שהתגלו במחקר",
+      "pronunciation_hebrew": "פַיְינְדִינְגְז",
+      "example": "The findings showed big price differences."
+    },
+    {
+      "word": "ongoing",
+      "lemma": "ongoing",
+      "level": "B2",
+      "hebrew": "מתמשך",
+      "explanation_hebrew": "שעדיין קורה וטרם הסתיים",
+      "pronunciation_hebrew": "אוֹנְגוֹאִינְג",
+      "example": "There is an ongoing squeeze on family budgets."
+    },
+    {
+      "word": "squeeze",
+      "lemma": "squeeze",
+      "level": "B2",
+      "hebrew": "לחץ / מצוקה",
+      "explanation_hebrew": "לחץ כלכלי שמקשה על אנשים",
+      "pronunciation_hebrew": "סְקְווִיז",
+      "example": "Households feel a real squeeze on their money."
+    },
+    {
+      "word": "dispersed",
+      "lemma": "disperse",
+      "level": "C1",
+      "hebrew": "מפוזר",
+      "explanation_hebrew": "פרוס או מפוזר על פני שטח רחב",
+      "pronunciation_hebrew": "דִיסְפֶּרְסְד",
+      "example": "The problem is dispersed across many regions."
+    },
+    {
+      "word": "concentrated",
+      "lemma": "concentrate",
+      "level": "B2",
+      "hebrew": "מרוכז",
+      "explanation_hebrew": "מצוי בעיקר במקום אחד",
+      "pronunciation_hebrew": "קוֹנְסֶנְטְרֵייטֶד",
+      "example": "The shops are concentrated in the city centre."
+    },
+    {
+      "word": "remote",
+      "lemma": "remote",
+      "level": "B1",
+      "hebrew": "מרוחק",
+      "explanation_hebrew": "רחוק ומבודד מאזורים מרכזיים",
+      "pronunciation_hebrew": "רִימוֹוט",
+      "example": "Fuel can cost more in remote areas."
+    },
+    {
+      "word": "populated",
+      "lemma": "populated",
+      "level": "B2",
+      "hebrew": "מאוכלס",
+      "explanation_hebrew": "שיש בו תושבים רבים",
+      "pronunciation_hebrew": "פּוֹפְּיוּלֵייטֶד",
+      "example": "Even in populated towns prices can be high."
+    },
+    {
+      "word": "wholesale",
+      "lemma": "wholesale",
+      "level": "B2",
+      "hebrew": "סיטונאי",
+      "explanation_hebrew": "מחיר שבו סוחרים קונים בכמות גדולה",
+      "pronunciation_hebrew": "הוֹולְסֵייל",
+      "example": "The wholesale cost of fuel was the same for all."
+    },
+    {
+      "word": "disparities",
+      "lemma": "disparity",
+      "level": "C1",
+      "hebrew": "פערים",
+      "explanation_hebrew": "הבדלים גדולים בין דברים",
+      "pronunciation_hebrew": "דִיסְפַּרִיטִיז",
+      "example": "There were clear price disparities between stores."
+    },
+    {
+      "word": "significant",
+      "lemma": "significant",
+      "level": "B2",
+      "hebrew": "משמעותי",
+      "explanation_hebrew": "גדול או חשוב מספיק כדי להשפיע",
+      "pronunciation_hebrew": "סִיגְנִיפִיקֶנְט",
+      "example": "Drivers can make significant savings each year."
+    },
+    {
+      "word": "influenced",
+      "lemma": "influence",
+      "level": "B1",
+      "hebrew": "הושפע / הושפעו",
+      "explanation_hebrew": "נקבע או שונה בגלל גורם אחר",
+      "pronunciation_hebrew": "אִינְפְלוּאֶנְסְד",
+      "example": "Prices are influenced by local competition."
+    },
+    {
+      "word": "boost",
+      "lemma": "boost",
+      "level": "B2",
+      "hebrew": "להגדיל / לחזק",
+      "explanation_hebrew": "להעלות או לשפר משהו",
+      "pronunciation_hebrew": "בּוּסְט",
+      "example": "They raised prices to boost their profits."
+    },
+    {
+      "word": "margins",
+      "lemma": "margin",
+      "level": "B2",
+      "hebrew": "שולי רווח",
+      "explanation_hebrew": "ההפרש בין עלות למחיר המכירה",
+      "pronunciation_hebrew": "מַארְג'ִינְז",
+      "example": "Weak competition lets shops widen their margins."
+    },
+    {
+      "word": "assume",
+      "lemma": "assume",
+      "level": "B2",
+      "hebrew": "להניח",
+      "explanation_hebrew": "לחשוב שמשהו נכון בלי לבדוק",
+      "pronunciation_hebrew": "אַסְיוּם",
+      "example": "Do not assume the supermarket is always cheapest."
+    },
+    {
+      "word": "monitors",
+      "lemma": "monitor",
+      "level": "B2",
+      "hebrew": "מנטר / עוקב",
+      "explanation_hebrew": "בודק ועוקב אחרי משהו באופן שוטף",
+      "pronunciation_hebrew": "מוֹנִיטֶרְז",
+      "example": "The scheme monitors live fuel prices."
+    },
+    {
+      "word": "calculates",
+      "lemma": "calculate",
+      "level": "B1",
+      "hebrew": "מחשב",
+      "explanation_hebrew": "עובד ומגיע לתוצאה מספרית",
+      "pronunciation_hebrew": "קַלְקְיוּלֵייטְס",
+      "example": "The report calculates the yearly saving."
+    },
+    {
+      "word": "soaring",
+      "lemma": "soar",
+      "level": "C1",
+      "hebrew": "מרקיע / מזנק",
+      "explanation_hebrew": "עולה במהירות ובחדות",
+      "pronunciation_hebrew": "סוֹרִינְג",
+      "example": "The conflict sent oil prices soaring."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "A-q1",
+      "word": "retailers",
+      "type": "english_to_hebrew",
+      "question": "What does “retailers” mean?",
+      "options": [
+        "פערים",
+        "השוואה",
+        "הרסני / מוחץ",
+        "קמעונאים"
+      ],
+      "correct_answer": "קמעונאים",
+      "explanation_hebrew": "“retailers” וזה בעברית: קמעונאים."
+    },
+    {
+      "id": "A-q2",
+      "word": "regulator",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “רגולטור / גוף פיקוח”?",
+      "options": [
+        "populated",
+        "regulator",
+        "devastating",
+        "assume"
+      ],
+      "correct_answer": "regulator",
+      "explanation_hebrew": "המילה “regulator” פירושה רגולטור / גוף פיקוח."
+    },
+    {
+      "id": "A-q3",
+      "word": "warned",
+      "type": "english_to_hebrew",
+      "question": "What does “warned” mean?",
+      "options": [
+        "פערים",
+        "מאכזב",
+        "הזהיר",
+        "מרקיע / מזנק"
+      ],
+      "correct_answer": "הזהיר",
+      "explanation_hebrew": "“warned” וזה בעברית: הזהיר."
+    },
+    {
+      "id": "A-q4",
+      "word": "advised",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “המליץ / ייעץ”?",
+      "options": [
+        "disparities",
+        "concentrated",
+        "advised",
+        "devastating"
+      ],
+      "correct_answer": "advised",
+      "explanation_hebrew": "המילה “advised” פירושה המליץ / ייעץ."
+    },
+    {
+      "id": "A-q5",
+      "word": "comparison",
+      "type": "english_to_hebrew",
+      "question": "What does “comparison” mean?",
+      "options": [
+        "רגולטור / גוף פיקוח",
+        "לחץ / מצוקה",
+        "השוואה",
+        "מרוכז"
+      ],
+      "correct_answer": "השוואה",
+      "explanation_hebrew": "“comparison” וזה בעברית: השוואה."
+    },
+    {
+      "id": "A-q6",
+      "word": "devastating",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “הרסני / מוחץ”?",
+      "options": [
+        "indictment",
+        "devastating",
+        "soaring",
+        "calculates"
+      ],
+      "correct_answer": "devastating",
+      "explanation_hebrew": "המילה “devastating” פירושה הרסני / מוחץ."
+    },
+    {
+      "id": "A-q7",
+      "word": "indictment",
+      "type": "english_to_hebrew",
+      "question": "What does “indictment” mean?",
+      "options": [
+        "כתב אישום / גינוי חריף",
+        "מרקיע / מזנק",
+        "פערים",
+        "לחץ / מצוקה"
+      ],
+      "correct_answer": "כתב אישום / גינוי חריף",
+      "explanation_hebrew": "“indictment” וזה בעברית: כתב אישום / גינוי חריף."
+    },
+    {
+      "id": "A-q8",
+      "word": "disappointing",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “מאכזב”?",
+      "options": [
+        "remote",
+        "disappointing",
+        "disparities",
+        "indictment"
+      ],
+      "correct_answer": "disappointing",
+      "explanation_hebrew": "המילה “disappointing” פירושה מאכזב."
+    },
+    {
+      "id": "A-q9",
+      "word": "findings",
+      "type": "english_to_hebrew",
+      "question": "What does “findings” mean?",
+      "options": [
+        "משמעותי",
+        "לחץ / מצוקה",
+        "ממצאים",
+        "פערים"
+      ],
+      "correct_answer": "ממצאים",
+      "explanation_hebrew": "“findings” וזה בעברית: ממצאים."
+    },
+    {
+      "id": "A-q10",
+      "word": "ongoing",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “מתמשך”?",
+      "options": [
+        "findings",
+        "ongoing",
+        "disparities",
+        "dispersed"
+      ],
+      "correct_answer": "ongoing",
+      "explanation_hebrew": "המילה “ongoing” פירושה מתמשך."
+    },
+    {
+      "id": "A-q11",
+      "word": "squeeze",
+      "type": "english_to_hebrew",
+      "question": "What does “squeeze” mean?",
+      "options": [
+        "כתב אישום / גינוי חריף",
+        "לחץ / מצוקה",
+        "מאכזב",
+        "קמעונאים"
+      ],
+      "correct_answer": "לחץ / מצוקה",
+      "explanation_hebrew": "“squeeze” וזה בעברית: לחץ / מצוקה."
+    },
+    {
+      "id": "A-q12",
+      "word": "dispersed",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “מפוזר”?",
+      "options": [
+        "dispersed",
+        "populated",
+        "squeeze",
+        "soaring"
+      ],
+      "correct_answer": "dispersed",
+      "explanation_hebrew": "המילה “dispersed” פירושה מפוזר."
+    },
+    {
+      "id": "A-q13",
+      "word": "concentrated",
+      "type": "english_to_hebrew",
+      "question": "What does “concentrated” mean?",
+      "options": [
+        "הזהיר",
+        "להגדיל / לחזק",
+        "מאוכלס",
+        "מרוכז"
+      ],
+      "correct_answer": "מרוכז",
+      "explanation_hebrew": "“concentrated” וזה בעברית: מרוכז."
+    },
+    {
+      "id": "A-q14",
+      "word": "remote",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “מרוחק”?",
+      "options": [
+        "remote",
+        "ongoing",
+        "findings",
+        "wholesale"
+      ],
+      "correct_answer": "remote",
+      "explanation_hebrew": "המילה “remote” פירושה מרוחק."
+    },
+    {
+      "id": "A-q15",
+      "word": "populated",
+      "type": "english_to_hebrew",
+      "question": "What does “populated” mean?",
+      "options": [
+        "מאוכלס",
+        "מנטר / עוקב",
+        "מאכזב",
+        "מרקיע / מזנק"
+      ],
+      "correct_answer": "מאוכלס",
+      "explanation_hebrew": "“populated” וזה בעברית: מאוכלס."
+    },
+    {
+      "id": "A-q16",
+      "word": "wholesale",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “סיטונאי”?",
+      "options": [
+        "disappointing",
+        "remote",
+        "wholesale",
+        "significant"
+      ],
+      "correct_answer": "wholesale",
+      "explanation_hebrew": "המילה “wholesale” פירושה סיטונאי."
+    },
+    {
+      "id": "A-q17",
+      "word": "disparities",
+      "type": "english_to_hebrew",
+      "question": "What does “disparities” mean?",
+      "options": [
+        "כתב אישום / גינוי חריף",
+        "לחץ / מצוקה",
+        "מחשב",
+        "פערים"
+      ],
+      "correct_answer": "פערים",
+      "explanation_hebrew": "“disparities” וזה בעברית: פערים."
+    },
+    {
+      "id": "A-q18",
+      "word": "significant",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “משמעותי”?",
+      "options": [
+        "margins",
+        "warned",
+        "significant",
+        "disappointing"
+      ],
+      "correct_answer": "significant",
+      "explanation_hebrew": "המילה “significant” פירושה משמעותי."
+    },
+    {
+      "id": "A-q19",
+      "word": "influenced",
+      "type": "english_to_hebrew",
+      "question": "What does “influenced” mean?",
+      "options": [
+        "מרקיע / מזנק",
+        "מפוזר",
+        "מרוחק",
+        "הושפע / הושפעו"
+      ],
+      "correct_answer": "הושפע / הושפעו",
+      "explanation_hebrew": "“influenced” וזה בעברית: הושפע / הושפעו."
+    },
+    {
+      "id": "A-q20",
+      "word": "boost",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “להגדיל / לחזק”?",
+      "options": [
+        "warned",
+        "monitors",
+        "boost",
+        "ongoing"
+      ],
+      "correct_answer": "boost",
+      "explanation_hebrew": "המילה “boost” פירושה להגדיל / לחזק."
+    },
+    {
+      "id": "A-q21",
+      "word": "margins",
+      "type": "english_to_hebrew",
+      "question": "What does “margins” mean?",
+      "options": [
+        "מתמשך",
+        "להניח",
+        "מנטר / עוקב",
+        "שולי רווח"
+      ],
+      "correct_answer": "שולי רווח",
+      "explanation_hebrew": "“margins” וזה בעברית: שולי רווח."
+    },
+    {
+      "id": "A-q22",
+      "word": "assume",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “להניח”?",
+      "options": [
+        "margins",
+        "assume",
+        "concentrated",
+        "boost"
+      ],
+      "correct_answer": "assume",
+      "explanation_hebrew": "המילה “assume” פירושה להניח."
+    },
+    {
+      "id": "A-q23",
+      "word": "monitors",
+      "type": "english_to_hebrew",
+      "question": "What does “monitors” mean?",
+      "options": [
+        "כתב אישום / גינוי חריף",
+        "רגולטור / גוף פיקוח",
+        "מאכזב",
+        "מנטר / עוקב"
+      ],
+      "correct_answer": "מנטר / עוקב",
+      "explanation_hebrew": "“monitors” וזה בעברית: מנטר / עוקב."
+    },
+    {
+      "id": "A-q24",
+      "word": "calculates",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “מחשב”?",
+      "options": [
+        "calculates",
+        "retailers",
+        "disparities",
+        "soaring"
+      ],
+      "correct_answer": "calculates",
+      "explanation_hebrew": "המילה “calculates” פירושה מחשב."
+    },
+    {
+      "id": "A-q25",
+      "word": "soaring",
+      "type": "english_to_hebrew",
+      "question": "What does “soaring” mean?",
+      "options": [
+        "מרקיע / מזנק",
+        "רגולטור / גוף פיקוח",
+        "הרסני / מוחץ",
+        "שולי רווח"
+      ],
+      "correct_answer": "מרקיע / מזנק",
+      "explanation_hebrew": "“soaring” וזה בעברית: מרקיע / מזנק."
+    }
+  ]
+}
