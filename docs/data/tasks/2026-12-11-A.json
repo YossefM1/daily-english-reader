@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-11",
+  "article_id": "A",
+  "article_title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+  "article_url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo",
+  "article_level": "A",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level A; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "A1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the main finding of the CMA report?",
+      "difficulty": "A",
+      "options": [
+        "Fuel is always cheaper at supermarkets",
+        "Drivers in areas with weak competition can pay much more for fuel",
+        "Wholesale petrol costs differ greatly by UK region",
+        "Remote petrol stations have stopped selling diesel"
+      ],
+      "correct_answer": "Drivers in areas with weak competition can pay much more for fuel",
+      "explanation_hebrew": "ה־CMA מצא שבאזורים שבהם יש פחות תחרות נהגים עלולים לשלם 10–12 פני יותר לליטר."
+    },
+    {
+      "id": "A2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How much more per litre were some drivers being charged in fuel-price “blackspots”?",
+      "difficulty": "A",
+      "options": [
+        "5 to 7 pence",
+        "10 to 12 pence",
+        "15 to 20 pence",
+        "About 25 pence"
+      ],
+      "correct_answer": "10 to 12 pence",
+      "explanation_hebrew": "בכתבה מצוין פער של 10 עד 12 פני לליטר."
+    },
+    {
+      "id": "A3",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What does “postcode lottery” mean in this article?",
+      "difficulty": "A",
+      "options": [
+        "Fuel quality is decided by a national draw",
+        "Petrol stations choose prices at random each day",
+        "The price drivers pay depends strongly on where they live or fill up",
+        "Drivers receive discounts by entering their postcode"
+      ],
+      "correct_answer": "The price drivers pay depends strongly on where they live or fill up",
+      "explanation_hebrew": "הביטוי מתאר מצב שבו המחיר משתנה מאוד לפי המיקום הגאוגרפי של הנהג."
+    },
+    {
+      "id": "A4",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What annual saving did the CMA estimate for a petrol driver who switches from a high-priced station?",
+      "difficulty": "A",
+      "options": [
+        "About £200",
+        "About £145",
+        "About £50",
+        "About £500"
+      ],
+      "correct_answer": "About £200",
+      "explanation_hebrew": "ה־CMA העריך חיסכון ממוצע של כ־200 ליש״ט בשנה לנהגי בנזין."
+    },
+    {
+      "id": "A5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why does the article say drivers should not assume a supermarket is always cheapest?",
+      "difficulty": "A",
+      "options": [
+        "Supermarkets use a different wholesale fuel supply",
+        "Some other retailers are cheaper at certain times, even where all four supermarkets operate",
+        "Supermarkets do not publish pump prices",
+        "Only independent stations appear in Fuel Finder"
+      ],
+      "correct_answer": "Some other retailers are cheaper at certain times, even where all four supermarkets operate",
+      "explanation_hebrew": "הכתבה מסבירה שגם באזורים עם ארבע רשתות הסופרמרקטים, קמעונאים אחרים היו לעיתים הזולים ביותר."
+    },
+    {
+      "id": "A6",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What government-backed service provides live pump-price information?",
+      "difficulty": "A",
+      "options": [
+        "Price Cap Monitor",
+        "Postcode Petrol Lottery",
+        "Fuel Finder",
+        "National Garage Register"
+      ],
+      "correct_answer": "Fuel Finder",
+      "explanation_hebrew": "Fuel Finder הוא המיזם הממשלתי שעוקב אחר מחירי משאבות חיים בתחנות שונות."
+    },
+    {
+      "id": "A7",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise why fuel-price blackspots exist and what drivers can do about them.",
+      "difficulty": "A",
+      "rubric_hebrew": "סיכום מלא צריך לציין תחרות מקומית חלשה, מחירים גבוהים והשוואת מחירים או מעבר לתחנה זולה.",
+      "expected_points": [
+        "Fewer local retailers weaken competition",
+        "Retailers can raise prices despite similar wholesale costs",
+        "Drivers can compare live prices and consider a cheaper garage nearby"
+      ]
+    },
+    {
+      "id": "A8",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Give two examples from the article showing that blackspots are not limited to isolated rural areas.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לציין שני פרטים מדויקים המראים את הפיזור הגאוגרפי.",
+      "expected_points": [
+        "Blackspots appear in most UK regions",
+        "They include populated places such as Braintree in Essex and Hull"
+      ]
+    },
+    {
+      "id": "A9",
+      "category": "inference",
+      "type": "written_response",
+      "prompt": "Why might wider use of price-comparison tools reduce prices as well as save individual drivers money?",
+      "difficulty": "A",
+      "rubric_hebrew": "התשובה צריכה להסביר את הקשר בין בחירת הצרכנים ללחץ תחרותי.",
+      "expected_points": [
+        "Drivers can move their business to cheaper stations",
+        "Retailers face pressure to offer better deals",
+        "Stronger comparison reduces the advantage of weak local competition"
+      ]
+    },
+    {
+      "id": "A10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Using figures from the article, write a short practical recommendation for a driver who regularly uses an expensive station.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לתת המלצה ברורה ולשלב לפחות שני נתונים מן הכתבה.",
+      "expected_points": [
+        "Use Fuel Finder or another comparison tool each time",
+        "Consider a cheaper garage within a 10-minute drive",
+        "Possible average saving: about £200 for petrol or £145 for diesel per year"
+      ]
+    }
+  ]
+}

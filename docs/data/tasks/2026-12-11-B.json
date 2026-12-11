@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-11",
+  "article_id": "B",
+  "article_title": "Should you always go to work socials?",
+  "article_url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo",
+  "article_level": "B",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level B; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "B1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the article's overall advice about attending work socials?",
+      "difficulty": "B",
+      "options": [
+        "Employees should attend every event",
+        "Work socials should be compulsory for new staff",
+        "People can choose selectively while maintaining workplace relationships",
+        "Socialising should happen only during office hours"
+      ],
+      "correct_answer": "People can choose selectively while maintaining workplace relationships",
+      "explanation_hebrew": "הכתבה מציעה שאין חובה להגיע לכל אירוע, אך השתתפות מדי פעם יכולה לסייע בקשרים בעבודה."
+    },
+    {
+      "id": "B2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Why did Kaya Moran find it easier to socialise with colleagues on the analyst programme?",
+      "difficulty": "B",
+      "options": [
+        "They were similar in age and interests",
+        "All events took place during paid working hours",
+        "Her manager required everyone to attend",
+        "She was already friends with them before joining"
+      ],
+      "correct_answer": "They were similar in age and interests",
+      "explanation_hebrew": "קאיה אמרה שקל יותר להתרועע כאשר לעמיתים יש תחומי עניין דומים והם בגיל דומה."
+    },
+    {
+      "id": "B3",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What does William Hanson mean by a “serial-refuser”?",
+      "difficulty": "B",
+      "options": [
+        "Someone who repeatedly declines work-social invitations",
+        "Someone who organises too many office events",
+        "A colleague who leaves every event too late",
+        "A manager who refuses to pay event costs"
+      ],
+      "correct_answer": "Someone who repeatedly declines work-social invitations",
+      "explanation_hebrew": "הביטוי מתאר אדם שמסרב שוב ושוב להזמנות לאירועים חברתיים של העבודה."
+    },
+    {
+      "id": "B4",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How has James Thomlinson changed his company's quarterly socials?",
+      "difficulty": "B",
+      "options": [
+        "He has cancelled them completely",
+        "He holds them only in employees' homes",
+        "He has moved them from pubs to broader activities or experiences",
+        "He asks staff to pay for evening meals"
+      ],
+      "correct_answer": "He has moved them from pubs to broader activities or experiences",
+      "explanation_hebrew": "ג׳יימס העביר את האירועים מהפאב לפעילויות וחוויות מגוונות יותר, לעיתים בשעות היום."
+    },
+    {
+      "id": "B5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why can daytime, company-funded activities be more inclusive?",
+      "difficulty": "B",
+      "options": [
+        "They eliminate the need for colleagues to speak",
+        "They reduce cost and the conflict between team time and family time",
+        "They guarantee that everyone enjoys competitive games",
+        "They allow managers to monitor staff more closely"
+      ],
+      "correct_answer": "They reduce cost and the conflict between team time and family time",
+      "explanation_hebrew": "כאשר החברה משלמת והפעילות מתקיימת ביום, כסף והבחירה בין המשפחה לצוות הופכים לפחות משמעותיים."
+    },
+    {
+      "id": "B6",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What schedule does Sarah Cook suggest for someone who wants boundaries but still wants to participate?",
+      "difficulty": "B",
+      "options": [
+        "Every evening after work",
+        "Once a month or once a quarter",
+        "Only the annual Christmas party",
+        "One event every working week"
+      ],
+      "correct_answer": "Once a month or once a quarter",
+      "explanation_hebrew": "שרה קוק מציעה לבחור מראש להשתתף פעם בחודש או פעם ברבעון."
+    },
+    {
+      "id": "B7",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise the contrasting views of Kaya Moran and Charissa Akinfenwa on work socials.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש להציג את החוויה החיובית־מסויגת של קאיה ואת העדפתה של צ׳ריסה לקשר במהלך יום העבודה.",
+      "expected_points": [
+        "Kaya enjoyed socialising more with similar-age colleagues but feels events have many unwritten rules",
+        "Charissa questions spending more time with colleagues after work",
+        "Charissa believes meaningful friendships can form during the working day"
+      ]
+    },
+    {
+      "id": "B8",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "List three social rules or pressures Kaya says she considers at a work event.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לציין שלושה מן השיקולים שקאיה מתארת.",
+      "expected_points": [
+        "Not drinking too much",
+        "Not leaving too early",
+        "Not staying too late",
+        "Not being too loud"
+      ]
+    },
+    {
+      "id": "B9",
+      "category": "inference",
+      "type": "written_response",
+      "prompt": "Why does Hanson suggest briefly attending a lively event rather than meeting one colleague for coffee?",
+      "difficulty": "B",
+      "rubric_hebrew": "התשובה צריכה להסביר מדוע הסביבה העמוסה יכולה להפחית לחץ.",
+      "expected_points": [
+        "A lively setting lets someone show their face without carrying the whole conversation",
+        "The person can leave after a quick drink without disrupting the event",
+        "Groups naturally merge and shift, creating easier introductions"
+      ]
+    },
+    {
+      "id": "B10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Write a balanced plan for an employee who dislikes work socials but does not want to feel excluded.",
+      "difficulty": "B",
+      "rubric_hebrew": "התוכנית צריכה לכבד גבולות ולשלב לפחות שלוש עצות מן הכתבה.",
+      "expected_points": [
+        "Choose selected events in advance rather than attending all of them",
+        "Stay briefly or choose daytime/non-alcohol activities",
+        "Begin near trusted colleagues and gradually meet others",
+        "Use occasional events to speak with managers outside the office"
+      ]
+    }
+  ]
+}
