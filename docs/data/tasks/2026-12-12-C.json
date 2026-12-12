@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-12",
+  "article_id": "C",
+  "article_title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+  "article_url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+  "article_level": "C",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level C; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "C1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What central problem does the article identify in Jensen Huang's account of his security clearance?",
+      "difficulty": "C",
+      "options": [
+        "He openly refused to complete any government forms",
+        "His claimed uncertainty is difficult to reconcile with the thorough clearance process and his responsibilities",
+        "Nvidia had no contact with the US government",
+        "Civilian executives cannot legally receive high-level clearance"
+      ],
+      "correct_answer": "His claimed uncertainty is difficult to reconcile with the thorough clearance process and his responsibilities",
+      "explanation_hebrew": "הכתבה מדגישה שקשה ליישב את חוסר הזיכרון של הואנג עם תהליך אישור יסודי ועם חובות דיווח והדרכה."
+    },
+    {
+      "id": "C2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What level of clearance did media reports say Huang held?",
+      "difficulty": "C",
+      "options": [
+        "A Q-level clearance equivalent to Top Secret",
+        "A basic visitor pass for government buildings",
+        "A confidential clearance issued by Nvidia",
+        "No clearance of any kind"
+      ],
+      "correct_answer": "A Q-level clearance equivalent to Top Secret",
+      "explanation_hebrew": "לפי דיווחים, הואנג החזיק באישור Q של משרד האנרגיה, המקביל ל־Top Secret."
+    },
+    {
+      "id": "C3",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "Why does Dan Meyer call Huang's situation a “conundrum”?",
+      "difficulty": "C",
+      "options": [
+        "It is a puzzling contradiction that someone could hold clearance without knowing its details",
+        "It is a legal term for cancelling a clearance",
+        "It describes the cost of Nvidia's chips",
+        "It means the government must reveal every investigation"
+      ],
+      "correct_answer": "It is a puzzling contradiction that someone could hold clearance without knowing its details",
+      "explanation_hebrew": "המילה מתארת תעלומה או סתירה שקשה להסביר: אדם בעל אישור ביטחוני בכיר שטוען שלא ידע עליו."
+    },
+    {
+      "id": "C4",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What is one requirement of the security-clearance application process mentioned in the article?",
+      "difficulty": "C",
+      "options": [
+        "Completing a 136-page form",
+        "Selling all foreign investments",
+        "Moving to Washington for one year",
+        "Passing a public Senate vote"
+      ],
+      "correct_answer": "Completing a 136-page form",
+      "explanation_hebrew": "הכתבה מציינת שהתהליך כולל מילוי טופס בן 136 עמודים."
+    },
+    {
+      "id": "C5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why did experts find Nvidia's “basic” training programme inadequate in Huang's case?",
+      "difficulty": "C",
+      "options": [
+        "It applied only to junior employees",
+        "It focused on travel to China, while Huang ignored its advice to use loaner devices and broader annual compliance duties existed",
+        "It prohibited all international travel",
+        "It required staff to use personal phones abroad"
+      ],
+      "correct_answer": "It focused on travel to China, while Huang ignored its advice to use loaner devices and broader annual compliance duties existed",
+      "explanation_hebrew": "ההדרכה הייתה בסיסית וממוקדת בנסיעות, והואנג גם לא פעל לפי ההמלצה להשתמש במכשירי השאלה."
+    },
+    {
+      "id": "C6",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What does a “three hop” review examine?",
+      "difficulty": "C",
+      "options": [
+        "Only the applicant's three closest relatives",
+        "The applicant's contacts, their contacts and a third tier of contacts",
+        "Three years of tax returns",
+        "Three separate levels of computer-chip access"
+      ],
+      "correct_answer": "The applicant's contacts, their contacts and a third tier of contacts",
+      "explanation_hebrew": "הבדיקה עוברת מן המועמד לאנשי הקשר שלו, לאנשי הקשר שלהם ולדרגה שלישית של קשרים."
+    },
+    {
+      "id": "C7",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise the evidence that makes Huang's uncertainty about his clearance difficult to explain.",
+      "difficulty": "C",
+      "rubric_hebrew": "הסיכום צריך לשלב את היקף התהליך, חובות ההדרכה וחוסר הזיכרון שהציג בעדות.",
+      "expected_points": [
+        "Clearance normally requires a lengthy form and intrusive investigation",
+        "Companies with cleared employees must provide annual compliance training",
+        "Huang could not recall the application, timing, level or training despite reports of Q-level clearance"
+      ]
+    },
+    {
+      "id": "C8",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Identify three areas of a person's life that investigators may examine during a security-clearance review.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לציין שלושה תחומים מדויקים מתוך הכתבה.",
+      "expected_points": [
+        "Finances",
+        "Drug use",
+        "Romantic relationships",
+        "Foreign contacts",
+        "Networks of known contacts"
+      ]
+    },
+    {
+      "id": "C9",
+      "category": "inference",
+      "type": "written_response",
+      "prompt": "According to the experts, how could responsibility for the security failures be shared among Huang, Nvidia and the US government?",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לחלק את האחריות בין הפרט, החברה והממשלה ולהסתמך על הכתבה.",
+      "expected_points": [
+        "Huang had a duty to protect devices and report a relevant relationship",
+        "Nvidia appears to have had limited training and needed stronger processes",
+        "Government agencies control clearance information and may choose not to warn a person while tracing a network"
+      ]
+    },
+    {
+      "id": "C10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Assess Huang's claim that he was not told his partner was suspected of espionage. Does that remove his reporting duty?",
+      "difficulty": "C",
+      "rubric_hebrew": "התשובה צריכה להבחין בין חובת הממשלה למסור מידע לבין חובת בעל האישור לדווח.",
+      "expected_points": [
+        "Government was not necessarily obliged to give him a defensive briefing",
+        "Clearance guidelines let the government decide what to disclose",
+        "Experts said Huang still had a duty to report the relationship once it began",
+        "Balanced conclusion distinguishing knowledge of espionage from reporting and security obligations"
+      ]
+    }
+  ]
+}

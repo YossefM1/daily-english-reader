@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-12",
+  "article_id": "B",
+  "article_title": "Move over, James Bond: Canada finally gets its own real-life spies",
+  "article_url": "https://www.bbc.co.uk/news/articles/ckx28v2x3vzvo?at_medium=RSS&at_campaign=rss",
+  "article_level": "B",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level B; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "B1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "Why is Canada developing a dedicated foreign human-intelligence network?",
+      "difficulty": "B",
+      "options": [
+        "To replace all cooperation with Five Eyes allies",
+        "To fill a long-standing gap and reduce reliance on increasingly uncertain allies",
+        "To train actors for Canadian spy films",
+        "To move CSIS operations entirely outside Canada"
+      ],
+      "correct_answer": "To fill a long-standing gap and reduce reliance on increasingly uncertain allies",
+      "explanation_hebrew": "קנדה מבקשת לסגור פער באיסוף מודיעין אנושי מחוץ למדינה ולהפחית תלות בבעלות ברית, במיוחד בארה״ב."
+    },
+    {
+      "id": "B2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What made Canada unusual among G7 countries before Mark Carney's announcement?",
+      "difficulty": "B",
+      "options": [
+        "It had no signals-intelligence agency",
+        "It had never participated in Five Eyes",
+        "It lacked a dedicated foreign human-intelligence agency",
+        "It prohibited intelligence work inside its borders"
+      ],
+      "correct_answer": "It lacked a dedicated foreign human-intelligence agency",
+      "explanation_hebrew": "עד להכרזה, קנדה הייתה מדינת ה־G7 היחידה ללא סוכנות ייעודית למודיעין אנושי בחו״ל."
+    },
+    {
+      "id": "B3",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What does Thomas Juneau mean by calling Canada an “easy rider”?",
+      "difficulty": "B",
+      "options": [
+        "Canada could neglect some defence and intelligence work while benefiting from US protection",
+        "Canada paid more than allies for shared intelligence",
+        "Canadian agents travelled abroad without passports",
+        "Canada secretly led every Five Eyes operation"
+      ],
+      "correct_answer": "Canada could neglect some defence and intelligence work while benefiting from US protection",
+      "explanation_hebrew": "הביטוי מתאר מצב שבו קנדה יכלה להזניח חלק מיכולותיה ועדיין ליהנות מהגנה אמריקאית."
+    },
+    {
+      "id": "B4",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What was Camp X during the Second World War?",
+      "difficulty": "B",
+      "options": [
+        "A film studio for James Bond productions",
+        "A covert rescue centre in Tehran",
+        "An Ontario school that trained agents in espionage and sabotage skills",
+        "A Soviet intelligence post in Ottawa"
+      ],
+      "correct_answer": "An Ontario school that trained agents in espionage and sabotage skills",
+      "explanation_hebrew": "Camp X היה בית ספר באונטריו שהכשיר סוכנים בפריצת מנעולים, קשר רדיו, חומרי נפץ וחבלה."
+    },
+    {
+      "id": "B5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why did the film Argo cause complaints from some Canadians?",
+      "difficulty": "B",
+      "options": [
+        "It suggested Canada had no historical links to espionage",
+        "It portrayed the Canadian Caper mainly as a CIA achievement and reduced Canada's role",
+        "It revealed the names of active Canadian officers",
+        "It claimed the rescue took place during the Second World War"
+      ],
+      "correct_answer": "It portrayed the Canadian Caper mainly as a CIA achievement and reduced Canada's role",
+      "explanation_hebrew": "הביקורת הייתה שהסרט הפך את המבצע לסיפור גבורה של ה־CIA והמעיט בתרומה הקנדית."
+    },
+    {
+      "id": "B6",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Which countries did Chris Costa name as possible targets of more aggressive Canadian intelligence collection?",
+      "difficulty": "B",
+      "options": [
+        "France and Germany",
+        "Iran and Cuba",
+        "India and Mexico",
+        "China and Russia"
+      ],
+      "correct_answer": "China and Russia",
+      "explanation_hebrew": "קוסטה ציין במפורש את סין ורוסיה כמדינות שאיסוף מודיעין נגדן כרוך גם בסיכון רב."
+    },
+    {
+      "id": "B7",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise why Canada is changing its approach to overseas intelligence.",
+      "difficulty": "B",
+      "rubric_hebrew": "הסיכום צריך לציין את התלות הקודמת בבעלות ברית, המתח עם ארה״ב והקמת יכולת מודיעין אנושי עצמאית.",
+      "expected_points": [
+        "Canada relied heavily on Five Eyes partners, especially the CIA and MI6",
+        "Tensions with Washington made that reliance appear more vulnerable",
+        "A dedicated overseas human-intelligence network aims to protect Canadian interests more directly"
+      ]
+    },
+    {
+      "id": "B8",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Give three examples from the article of Canada's historical involvement in espionage.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לציין שלוש דוגמאות היסטוריות מדויקות.",
+      "expected_points": [
+        "Sir William Stephenson countered Nazi agents in the Americas",
+        "Camp X trained agents during the Second World War",
+        "A Soviet spy ring in Ottawa was exposed after a 1945 defection",
+        "Canada helped organise the 1980 Canadian Caper"
+      ]
+    },
+    {
+      "id": "B9",
+      "category": "inference",
+      "type": "written_response",
+      "prompt": "Why might building an overseas spy service increase both Canada's influence and its risks?",
+      "difficulty": "B",
+      "rubric_hebrew": "התשובה צריכה להציג תועלת וסיכון על בסיס דברי המומחים.",
+      "expected_points": [
+        "Canada can collect intelligence tailored to its own interests and act more independently",
+        "Operations against powerful states can endanger officers, assets and agents",
+        "An intelligence failure or public 'flap' could create political and diplomatic consequences"
+      ]
+    },
+    {
+      "id": "B10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Explain how the article uses references to James Bond and Canadian actors to frame a serious policy change.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לנתח את השימוש בהומור ובתרבות פופולרית לצד הדיון במדיניות אמיתית.",
+      "expected_points": [
+        "Opening references make the unfamiliar intelligence topic accessible",
+        "Historical link through Stephenson and Ian Fleming connects fiction with Canadian espionage",
+        "The contrast highlights Canada's move from fictional spies to a real overseas service"
+      ]
+    }
+  ]
+}

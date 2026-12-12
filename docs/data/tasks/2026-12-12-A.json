@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-12",
+  "article_id": "A",
+  "article_title": "Outdated 'no water' advice for surgery patients scrapped by NHS",
+  "article_url": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss",
+  "article_level": "A",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level A; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "A1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the main change in the new NHS surgery guidance?",
+      "difficulty": "A",
+      "options": [
+        "Patients must stop drinking six hours before every operation",
+        "Most patients may sip water until they go under anaesthesia",
+        "Only children may drink before surgery",
+        "Hospitals will replace water with medication"
+      ],
+      "correct_answer": "Most patients may sip water until they go under anaesthesia",
+      "explanation_hebrew": "ההנחיה החדשה מאפשרת לרוב המטופלים ללגום מים עד להרדמה, במקום להפסיק את כל השתייה שעתיים קודם."
+    },
+    {
+      "id": "A2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Why did the NHS previously advise patients not to drink before surgery?",
+      "difficulty": "A",
+      "options": [
+        "To prevent stomach contents entering the lungs under anaesthesia",
+        "To make patients sleep more deeply",
+        "To reduce the need for hospital beds",
+        "To prepare patients for nutritional drinks"
+      ],
+      "correct_answer": "To prevent stomach contents entering the lungs under anaesthesia",
+      "explanation_hebrew": "ההמלצה הישנה נועדה לצמצם את הסיכון שתוכן הקיבה ייכנס לריאות בזמן הרדמה."
+    },
+    {
+      "id": "A3",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "In the article, what does “carb-load” mean?",
+      "difficulty": "A",
+      "options": [
+        "Avoid all food after an operation",
+        "Drink only plain water for a week",
+        "Consume special nutritional drinks before surgery to build strength",
+        "Exercise heavily before entering hospital"
+      ],
+      "correct_answer": "Consume special nutritional drinks before surgery to build strength",
+      "explanation_hebrew": "המונח מתאר צריכת משקאות תזונתיים מיוחדים לפני הניתוח כדי לחזק את הגוף."
+    },
+    {
+      "id": "A4",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How many people have planned operations in England each year, according to the article?",
+      "difficulty": "A",
+      "options": [
+        "About 1.8 million",
+        "About 3.5 million",
+        "About 10.8 million",
+        "About 18 million"
+      ],
+      "correct_answer": "About 10.8 million",
+      "explanation_hebrew": "בכתבה נאמר שכ־10.8 מיליון בני אדם עוברים ניתוחים מתוכננים באנגליה מדי שנה."
+    },
+    {
+      "id": "A5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why can encouraging patients to eat, drink and walk sooner help the NHS as well as the patient?",
+      "difficulty": "A",
+      "options": [
+        "It removes the need for anaesthesia",
+        "It can speed recovery, shorten stays and free beds for others",
+        "It guarantees that every operation is painless",
+        "It allows hospitals to cancel follow-up care"
+      ],
+      "correct_answer": "It can speed recovery, shorten stays and free beds for others",
+      "explanation_hebrew": "התאוששות מהירה יותר עשויה לאפשר שחרור מוקדם ולפנות מיטות למטופלים אחרים."
+    },
+    {
+      "id": "A6",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What happened to the average hospital stay for routine hip-replacement patients in one NHS trust?",
+      "difficulty": "A",
+      "options": [
+        "It rose from 1.8 to 3.5 days",
+        "It stayed at three days",
+        "It fell from three days to two",
+        "It fell from 3.5 days to 1.8 days"
+      ],
+      "correct_answer": "It fell from 3.5 days to 1.8 days",
+      "explanation_hebrew": "לאחר שעודדו תנועה מוקדמת, משך האשפוז הממוצע ירד מ־3.5 ימים ל־1.8 ימים."
+    },
+    {
+      "id": "A7",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise the NHS's new approach to recovery before and after planned surgery.",
+      "difficulty": "A",
+      "rubric_hebrew": "הסיכום צריך לציין שתיית מים עד ההרדמה, תזונה מוקדמת ותנועה מוקדמת, וכן את מטרת ההתאוששות המהירה.",
+      "expected_points": [
+        "Small sips of water are allowed until anaesthesia for most patients",
+        "Some patients may use nutritional drinks before surgery and eat soon afterwards",
+        "Early walking and hydration aim to reduce complications and shorten hospital stays"
+      ]
+    },
+    {
+      "id": "A8",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Give three reasons from the article why walking soon after surgery can aid recovery.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לציין שלוש השפעות בריאותיות מדויקות של תנועה מוקדמת.",
+      "expected_points": [
+        "Improves blood flow and reduces the risk of blood clots",
+        "Helps the lungs and reduces chest problems",
+        "Activates muscles",
+        "Aids digestion"
+      ]
+    },
+    {
+      "id": "A9",
+      "category": "inference",
+      "type": "written_response",
+      "prompt": "Why might “retreat rooms” encourage recovery more effectively than leaving patients in bed?",
+      "difficulty": "A",
+      "rubric_hebrew": "התשובה צריכה לקשר בין סביבת החדר, פעילות חברתית ותנועה.",
+      "expected_points": [
+        "Patients can eat meals away from their beds",
+        "They can socialise and take part in mobility-focused activities",
+        "The space encourages patients to get upright and moving sooner"
+      ]
+    },
+    {
+      "id": "A10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Using evidence from the article, explain why the old blanket ban on water was described as outdated.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש להסביר את הסיבה להנחיה הישנה ואת הראיות או היתרונות שהובילו לשינוי.",
+      "expected_points": [
+        "Old rule was based on concern about stomach contents entering the lungs",
+        "Evidence shows small sips of water are safe for most patients",
+        "Good hydration supports recovery and may help patients leave hospital sooner"
+      ]
+    }
+  ]
+}
