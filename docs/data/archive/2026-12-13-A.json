@@ -1,0 +1,600 @@
+{
+  "date": "2026-12-13",
+  "id": "A",
+  "level": "A",
+  "level_label": "A — Easier English",
+  "title": "Senate passes funding bill to avert US government shutdown",
+  "source": "BBC",
+  "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+  "published_at": "2026-12-12T18:35:31+00:00",
+  "age_hours_at_selection": 7.61,
+  "word_count": 493,
+  "generated_at": "2026-12-13T02:11:49.016874+00:00",
+  "difficulty_reason": "Short, direct news report with a clear story and mostly B1/B2 political vocabulary; low background knowledge needed.",
+  "settings": {
+    "source_mode": "BBC-only",
+    "freshness_limit_hours": 12.0,
+    "history_exclusion": true,
+    "vocabulary_count": 25,
+    "quiz_enabled": true
+  },
+  "words": [
+    {
+      "word": "avert",
+      "lemma": "avert",
+      "level": "B2",
+      "hebrew": "למנוע",
+      "explanation_hebrew": "למנוע משהו רע מלקרות, בעיקר ברגע האחרון",
+      "pronunciation_hebrew": "אַוֶוארְט",
+      "example": "The deal helped avert a crisis."
+    },
+    {
+      "word": "approve",
+      "lemma": "approve",
+      "level": "B1",
+      "hebrew": "לאשר",
+      "explanation_hebrew": "לתת הסכמה רשמית למשהו",
+      "pronunciation_hebrew": "אַפְּרוּב",
+      "example": "The council must approve the plan."
+    },
+    {
+      "word": "package",
+      "lemma": "package",
+      "level": "B1",
+      "hebrew": "חבילה",
+      "explanation_hebrew": "קבוצה של דברים או הצעות שמוצגים יחד",
+      "pronunciation_hebrew": "פַּקִיג'",
+      "example": "They offered a support package."
+    },
+    {
+      "word": "legislation",
+      "lemma": "legislation",
+      "level": "B2",
+      "hebrew": "חקיקה",
+      "explanation_hebrew": "חוקים שנעשים על ידי הממשלה",
+      "pronunciation_hebrew": "לֶגִ'יסְלֵיישֶן",
+      "example": "New legislation was introduced."
+    },
+    {
+      "word": "federal",
+      "lemma": "federal",
+      "level": "B2",
+      "hebrew": "פדרלי",
+      "explanation_hebrew": "הקשור לממשלה המרכזית של מדינה",
+      "pronunciation_hebrew": "פֶדֶרַל",
+      "example": "Federal law applies everywhere."
+    },
+    {
+      "word": "agencies",
+      "lemma": "agency",
+      "level": "B2",
+      "hebrew": "סוכנויות",
+      "explanation_hebrew": "גופים רשמיים שמבצעים תפקידים ממשלתיים",
+      "pronunciation_hebrew": "אֵיגֶ'נְסִיז",
+      "example": "Government agencies handle this."
+    },
+    {
+      "word": "negotiate",
+      "lemma": "negotiate",
+      "level": "B2",
+      "hebrew": "לנהל משא ומתן",
+      "explanation_hebrew": "לדון כדי להגיע להסכם",
+      "pronunciation_hebrew": "נֶגוֹשִיאֵייט",
+      "example": "They will negotiate a new deal."
+    },
+    {
+      "word": "agreement",
+      "lemma": "agreement",
+      "level": "B1",
+      "hebrew": "הסכם",
+      "explanation_hebrew": "הבנה משותפת בין צדדים",
+      "pronunciation_hebrew": "אַגְרִימֶנְט",
+      "example": "The two sides reached an agreement."
+    },
+    {
+      "word": "measure",
+      "lemma": "measure",
+      "level": "B2",
+      "hebrew": "צעד / אמצעי",
+      "explanation_hebrew": "פעולה רשמית שננקטת למטרה מסוימת",
+      "pronunciation_hebrew": "מֶז'ֶר",
+      "example": "The measure was passed quickly."
+    },
+    {
+      "word": "avoiding",
+      "lemma": "avoid",
+      "level": "B1",
+      "hebrew": "הימנעות מ",
+      "explanation_hebrew": "למנוע משהו מלקרות",
+      "pronunciation_hebrew": "אַבוֹידִינְג",
+      "example": "They succeeded in avoiding a fight."
+    },
+    {
+      "word": "funded",
+      "lemma": "fund",
+      "level": "B2",
+      "hebrew": "ממומן",
+      "explanation_hebrew": "שקיבל כסף למימון פעילות",
+      "pronunciation_hebrew": "פַנְדֶד",
+      "example": "The project is fully funded."
+    },
+    {
+      "word": "provide",
+      "lemma": "provide",
+      "level": "B1",
+      "hebrew": "לספק",
+      "explanation_hebrew": "לתת משהו שנדרש",
+      "pronunciation_hebrew": "פְּרוֹבַייד",
+      "example": "Schools provide free books."
+    },
+    {
+      "word": "military",
+      "lemma": "military",
+      "level": "B1",
+      "hebrew": "צבאי",
+      "explanation_hebrew": "הקשור לכוחות המזוינים",
+      "pronunciation_hebrew": "מִילִיטֶרִי",
+      "example": "Military spending increased."
+    },
+    {
+      "word": "construction",
+      "lemma": "construction",
+      "level": "B1",
+      "hebrew": "בנייה",
+      "explanation_hebrew": "תהליך של בניית מבנים",
+      "pronunciation_hebrew": "קוֹנְסְטְרַקְשֶן",
+      "example": "The construction took two years."
+    },
+    {
+      "word": "legislative",
+      "lemma": "legislative",
+      "level": "C1",
+      "hebrew": "מחוקק",
+      "explanation_hebrew": "הקשור לרשות שמחוקקת חוקים",
+      "pronunciation_hebrew": "לֶגִ'יסְלֵייטִיב",
+      "example": "The legislative branch makes laws."
+    },
+    {
+      "word": "fiscal",
+      "lemma": "fiscal",
+      "level": "C1",
+      "hebrew": "פיסקלי / תקציבי",
+      "explanation_hebrew": "הקשור לכספי הממשלה ולמסים",
+      "pronunciation_hebrew": "פִיסְקַל",
+      "example": "The fiscal year ends in March."
+    },
+    {
+      "word": "restrictions",
+      "lemma": "restriction",
+      "level": "B2",
+      "hebrew": "הגבלות",
+      "explanation_hebrew": "כללים שמגבילים פעולות",
+      "pronunciation_hebrew": "רֶסְטְרִיקְשֶנְז",
+      "example": "New restrictions were announced."
+    },
+    {
+      "word": "strikes",
+      "lemma": "strike",
+      "level": "B2",
+      "hebrew": "מתקפות",
+      "explanation_hebrew": "פגיעות צבאיות על מטרות",
+      "pronunciation_hebrew": "סְטְרַייקְס",
+      "example": "The strikes hit several targets."
+    },
+    {
+      "word": "disappointed",
+      "lemma": "disappoint",
+      "level": "B1",
+      "hebrew": "מאוכזב",
+      "explanation_hebrew": "מרגיש עצב כי משהו לא קרה כמצופה",
+      "pronunciation_hebrew": "דִיסַאְפּוֹינְטֶד",
+      "example": "She was disappointed by the result."
+    },
+    {
+      "word": "merely",
+      "lemma": "merely",
+      "level": "B2",
+      "hebrew": "רק / בסך הכל",
+      "explanation_hebrew": "שום דבר יותר מ-",
+      "pronunciation_hebrew": "מִירְלִי",
+      "example": "It was merely a small change."
+    },
+    {
+      "word": "confirmed",
+      "lemma": "confirm",
+      "level": "B1",
+      "hebrew": "אישר",
+      "explanation_hebrew": "אמר שמשהו נכון בוודאות",
+      "pronunciation_hebrew": "קוֹנְפֶרְמְד",
+      "example": "He confirmed the news."
+    },
+    {
+      "word": "remain",
+      "lemma": "remain",
+      "level": "B1",
+      "hebrew": "להישאר",
+      "explanation_hebrew": "להמשיך להיות במצב מסוים",
+      "pronunciation_hebrew": "רִימֵיין",
+      "example": "The shops remain open."
+    },
+    {
+      "word": "divided",
+      "lemma": "divide",
+      "level": "B1",
+      "hebrew": "חלוק",
+      "explanation_hebrew": "לא מסכים, מפוצל בדעות",
+      "pronunciation_hebrew": "דִיבַיידֶד",
+      "example": "The group was divided on the issue."
+    },
+    {
+      "word": "priorities",
+      "lemma": "priority",
+      "level": "B2",
+      "hebrew": "סדרי עדיפויות",
+      "explanation_hebrew": "הדברים החשובים ביותר לטפל בהם",
+      "pronunciation_hebrew": "פְּרַייוֹרִיטִיז",
+      "example": "We must set clear priorities."
+    },
+    {
+      "word": "procedural",
+      "lemma": "procedural",
+      "level": "C1",
+      "hebrew": "נוהלי",
+      "explanation_hebrew": "הקשור לכללים ולנהלים רשמיים",
+      "pronunciation_hebrew": "פְּרוֹסִיגֶ'רַל",
+      "example": "It failed on a procedural vote."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "A-q1",
+      "word": "avert",
+      "type": "english_to_hebrew",
+      "question": "What does “avert” mean?",
+      "options": [
+        "חבילה",
+        "למנוע",
+        "לאשר",
+        "חקיקה"
+      ],
+      "correct_answer": "למנוע",
+      "explanation_hebrew": "“avert” פירושו למנוע."
+    },
+    {
+      "id": "A-q2",
+      "word": "approve",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “לאשר”?",
+      "options": [
+        "package",
+        "legislation",
+        "federal",
+        "approve"
+      ],
+      "correct_answer": "approve",
+      "explanation_hebrew": "המילה “approve” פירושה לאשר."
+    },
+    {
+      "id": "A-q3",
+      "word": "package",
+      "type": "english_to_hebrew",
+      "question": "What does “package” mean?",
+      "options": [
+        "חבילה",
+        "סוכנויות",
+        "חקיקה",
+        "פדרלי"
+      ],
+      "correct_answer": "חבילה",
+      "explanation_hebrew": "“package” פירושו חבילה."
+    },
+    {
+      "id": "A-q4",
+      "word": "legislation",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “חקיקה”?",
+      "options": [
+        "legislation",
+        "negotiate",
+        "federal",
+        "agencies"
+      ],
+      "correct_answer": "legislation",
+      "explanation_hebrew": "המילה “legislation” פירושה חקיקה."
+    },
+    {
+      "id": "A-q5",
+      "word": "federal",
+      "type": "english_to_hebrew",
+      "question": "What does “federal” mean?",
+      "options": [
+        "הסכם",
+        "סוכנויות",
+        "פדרלי",
+        "לנהל משא ומתן"
+      ],
+      "correct_answer": "פדרלי",
+      "explanation_hebrew": "“federal” פירושו פדרלי."
+    },
+    {
+      "id": "A-q6",
+      "word": "agencies",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “סוכנויות”?",
+      "options": [
+        "negotiate",
+        "agreement",
+        "agencies",
+        "measure"
+      ],
+      "correct_answer": "agencies",
+      "explanation_hebrew": "המילה “agencies” פירושה סוכנויות."
+    },
+    {
+      "id": "A-q7",
+      "word": "negotiate",
+      "type": "english_to_hebrew",
+      "question": "What does “negotiate” mean?",
+      "options": [
+        "צעד / אמצעי",
+        "הסכם",
+        "הימנעות מ",
+        "לנהל משא ומתן"
+      ],
+      "correct_answer": "לנהל משא ומתן",
+      "explanation_hebrew": "“negotiate” פירושו לנהל משא ומתן."
+    },
+    {
+      "id": "A-q8",
+      "word": "agreement",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “הסכם”?",
+      "options": [
+        "avoiding",
+        "agreement",
+        "funded",
+        "measure"
+      ],
+      "correct_answer": "agreement",
+      "explanation_hebrew": "המילה “agreement” פירושה הסכם."
+    },
+    {
+      "id": "A-q9",
+      "word": "measure",
+      "type": "english_to_hebrew",
+      "question": "What does “measure” mean?",
+      "options": [
+        "צעד / אמצעי",
+        "לספק",
+        "ממומן",
+        "הימנעות מ"
+      ],
+      "correct_answer": "צעד / אמצעי",
+      "explanation_hebrew": "“measure” פירושו צעד / אמצעי."
+    },
+    {
+      "id": "A-q10",
+      "word": "avoiding",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “הימנעות מ”?",
+      "options": [
+        "avoiding",
+        "military",
+        "provide",
+        "funded"
+      ],
+      "correct_answer": "avoiding",
+      "explanation_hebrew": "המילה “avoiding” פירושה הימנעות מ."
+    },
+    {
+      "id": "A-q11",
+      "word": "funded",
+      "type": "english_to_hebrew",
+      "question": "What does “funded” mean?",
+      "options": [
+        "ממומן",
+        "בנייה",
+        "צבאי",
+        "לספק"
+      ],
+      "correct_answer": "ממומן",
+      "explanation_hebrew": "“funded” פירושו ממומן."
+    },
+    {
+      "id": "A-q12",
+      "word": "provide",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “לספק”?",
+      "options": [
+        "provide",
+        "military",
+        "construction",
+        "legislative"
+      ],
+      "correct_answer": "provide",
+      "explanation_hebrew": "המילה “provide” פירושה לספק."
+    },
+    {
+      "id": "A-q13",
+      "word": "military",
+      "type": "english_to_hebrew",
+      "question": "What does “military” mean?",
+      "options": [
+        "מחוקק",
+        "בנייה",
+        "פיסקלי / תקציבי",
+        "צבאי"
+      ],
+      "correct_answer": "צבאי",
+      "explanation_hebrew": "“military” פירושו צבאי."
+    },
+    {
+      "id": "A-q14",
+      "word": "construction",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “בנייה”?",
+      "options": [
+        "restrictions",
+        "construction",
+        "fiscal",
+        "legislative"
+      ],
+      "correct_answer": "construction",
+      "explanation_hebrew": "המילה “construction” פירושה בנייה."
+    },
+    {
+      "id": "A-q15",
+      "word": "legislative",
+      "type": "english_to_hebrew",
+      "question": "What does “legislative” mean?",
+      "options": [
+        "פיסקלי / תקציבי",
+        "מחוקק",
+        "הגבלות",
+        "מתקפות"
+      ],
+      "correct_answer": "מחוקק",
+      "explanation_hebrew": "“legislative” פירושו מחוקק."
+    },
+    {
+      "id": "A-q16",
+      "word": "fiscal",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “פיסקלי / תקציבי”?",
+      "options": [
+        "restrictions",
+        "disappointed",
+        "fiscal",
+        "strikes"
+      ],
+      "correct_answer": "fiscal",
+      "explanation_hebrew": "המילה “fiscal” פירושה פיסקלי / תקציבי."
+    },
+    {
+      "id": "A-q17",
+      "word": "restrictions",
+      "type": "english_to_hebrew",
+      "question": "What does “restrictions” mean?",
+      "options": [
+        "רק / בסך הכל",
+        "מאוכזב",
+        "מתקפות",
+        "הגבלות"
+      ],
+      "correct_answer": "הגבלות",
+      "explanation_hebrew": "“restrictions” פירושו הגבלות."
+    },
+    {
+      "id": "A-q18",
+      "word": "strikes",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מתקפות”?",
+      "options": [
+        "strikes",
+        "confirmed",
+        "merely",
+        "disappointed"
+      ],
+      "correct_answer": "strikes",
+      "explanation_hebrew": "המילה “strikes” פירושה מתקפות."
+    },
+    {
+      "id": "A-q19",
+      "word": "disappointed",
+      "type": "english_to_hebrew",
+      "question": "What does “disappointed” mean?",
+      "options": [
+        "מאוכזב",
+        "להישאר",
+        "אישר",
+        "רק / בסך הכל"
+      ],
+      "correct_answer": "מאוכזב",
+      "explanation_hebrew": "“disappointed” פירושו מאוכזב."
+    },
+    {
+      "id": "A-q20",
+      "word": "merely",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “רק / בסך הכל”?",
+      "options": [
+        "merely",
+        "divided",
+        "remain",
+        "confirmed"
+      ],
+      "correct_answer": "merely",
+      "explanation_hebrew": "המילה “merely” פירושה רק / בסך הכל."
+    },
+    {
+      "id": "A-q21",
+      "word": "confirmed",
+      "type": "english_to_hebrew",
+      "question": "What does “confirmed” mean?",
+      "options": [
+        "אישר",
+        "להישאר",
+        "סדרי עדיפויות",
+        "חלוק"
+      ],
+      "correct_answer": "אישר",
+      "explanation_hebrew": "“confirmed” פירושו אישר."
+    },
+    {
+      "id": "A-q22",
+      "word": "remain",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “להישאר”?",
+      "options": [
+        "procedural",
+        "divided",
+        "priorities",
+        "remain"
+      ],
+      "correct_answer": "remain",
+      "explanation_hebrew": "המילה “remain” פירושה להישאר."
+    },
+    {
+      "id": "A-q23",
+      "word": "divided",
+      "type": "english_to_hebrew",
+      "question": "What does “divided” mean?",
+      "options": [
+        "סדרי עדיפויות",
+        "נוהלי",
+        "חלוק",
+        "למנוע"
+      ],
+      "correct_answer": "חלוק",
+      "explanation_hebrew": "“divided” פירושו חלוק."
+    },
+    {
+      "id": "A-q24",
+      "word": "priorities",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “סדרי עדיפויות”?",
+      "options": [
+        "avert",
+        "procedural",
+        "priorities",
+        "approve"
+      ],
+      "correct_answer": "priorities",
+      "explanation_hebrew": "המילה “priorities” פירושה סדרי עדיפויות."
+    },
+    {
+      "id": "A-q25",
+      "word": "procedural",
+      "type": "english_to_hebrew",
+      "question": "What does “procedural” mean?",
+      "options": [
+        "למנוע",
+        "נוהלי",
+        "חבילה",
+        "לאשר"
+      ],
+      "correct_answer": "נוהלי",
+      "explanation_hebrew": "“procedural” פירושו נוהלי."
+    }
+  ]
+}
