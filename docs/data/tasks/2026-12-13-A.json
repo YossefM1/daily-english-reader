@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-13",
+  "article_id": "A",
+  "article_title": "Senate passes funding bill to avert US government shutdown",
+  "article_url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+  "article_level": "A",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level A; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "A1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What did the US Senate achieve by passing the spending package?",
+      "difficulty": "A",
+      "options": [
+        "It prevented an immediate government shutdown",
+        "It funded every federal agency until September",
+        "It ended the conflict with Iran",
+        "It gave Democrats control of Congress"
+      ],
+      "correct_answer": "It prevented an immediate government shutdown",
+      "explanation_hebrew": "הסנאט אישר את חבילת המימון שעות לפני המועד האחרון וכך מנע השבתה מיידית של הממשל."
+    },
+    {
+      "id": "A2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Until what date does the package fund most federal agencies?",
+      "difficulty": "A",
+      "options": [
+        "Until the end of December",
+        "Until 19 March",
+        "Until 30 September",
+        "Until the next presidential election"
+      ],
+      "correct_answer": "Until 19 March",
+      "explanation_hebrew": "לפי הכתבה, רוב הסוכנויות הפדרליות ימומנו עד 19 במרץ."
+    },
+    {
+      "id": "A3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How did the Senate vote on the spending package?",
+      "difficulty": "A",
+      "options": [
+        "60–40",
+        "74–26",
+        "82–14",
+        "100–0"
+      ],
+      "correct_answer": "82–14",
+      "explanation_hebrew": "הכתבה מציינת שההצעה עברה בסנאט ברוב של 82 מול 14."
+    },
+    {
+      "id": "A4",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Which parts of government receive funding through 30 September?",
+      "difficulty": "A",
+      "options": [
+        "The agriculture and transport departments",
+        "All federal agencies",
+        "Only the White House",
+        "Veterans' affairs, military construction and the legislative branch"
+      ],
+      "correct_answer": "Veterans' affairs, military construction and the legislative branch",
+      "explanation_hebrew": "שלושת התחומים האלה קיבלו מימון עד סוף שנת התקציב, 30 בספטמבר."
+    },
+    {
+      "id": "A5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why did Senate leader John Thune switch to the House-approved measure?",
+      "difficulty": "A",
+      "options": [
+        "The larger Senate package failed a procedural vote",
+        "The House refused to vote on any funding",
+        "The president vetoed the Senate package",
+        "Democrats had already taken control of the Senate"
+      ],
+      "correct_answer": "The larger Senate package failed a procedural vote",
+      "explanation_hebrew": "לאחר שהחבילה הרחבה יותר נכשלה בהצבעה פרוצדורלית, ת'ון עבר להצעה שכבר עברה בבית הנבחרים."
+    },
+    {
+      "id": "A6",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "In this article, what does “avert” mean?",
+      "difficulty": "A",
+      "options": [
+        "Delay a vote",
+        "Support a proposal",
+        "Prevent something bad from happening",
+        "Pay for a programme"
+      ],
+      "correct_answer": "Prevent something bad from happening",
+      "explanation_hebrew": "בהקשר של הכותרת, avert פירושו למנוע אירוע שלילי — כאן, השבתת ממשל."
+    },
+    {
+      "id": "A7",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise what the bill funds now and what Congress must do next.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לציין שהחוק מונע השבתה, שרוב המימון נמשך עד 19 במרץ, ושבהמשך יהיה צורך במשא ומתן על תקציב ארוך טווח.",
+      "expected_points": [
+        "The package avoids an immediate shutdown",
+        "Most federal agencies are funded until 19 March",
+        "Congress and the White House will need to negotiate longer-term funding"
+      ]
+    },
+    {
+      "id": "A8",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Name two policy priorities that Senate Republicans wanted in their larger package.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לציין שניים מתוך שלושת הנושאים המופיעים בכתבה.",
+      "expected_points": [
+        "A farm bill",
+        "Federal Aviation Administration funding",
+        "An extension of the Foreign Intelligence Surveillance Act"
+      ]
+    },
+    {
+      "id": "A9",
+      "category": "inference",
+      "type": "written_response",
+      "prompt": "Why was Senator Adam Schiff dissatisfied even though the funding bill passed?",
+      "difficulty": "A",
+      "rubric_hebrew": "יש להסביר שההצעה מימנה את הממשלה אך לא כללה את ההגבלה על המלחמה באיראן או הצבעה לסיומה.",
+      "expected_points": [
+        "The bill prevented a shutdown",
+        "It did not restrict funding for the war in Iran",
+        "Schiff wanted a vote aimed at ending the war"
+      ]
+    },
+    {
+      "id": "A10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Explain why the March deadline could change the balance of the next funding negotiation.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לקשר בין תאריך הסיום של המימון לבין שינוי השליטה בקונגרס.",
+      "expected_points": [
+        "Most agency funding expires on 19 March",
+        "Democrats are expected to control both chambers by then",
+        "They will be able to negotiate longer-term spending with the White House"
+      ]
+    }
+  ]
+}

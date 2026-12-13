@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-13",
+  "article_id": "C",
+  "article_title": "Why Indian Ocean search for Malaysia Airlines flight MH370 matters",
+  "article_url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o",
+  "article_level": "C",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level C; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "C1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "Why does the renewed search for MH370 matter most, according to the article?",
+      "difficulty": "C",
+      "options": [
+        "It could explain the disappearance and offer relatives some closure",
+        "It will reopen the Kuala Lumpur–Beijing route",
+        "It will prove satellite communication is unreliable",
+        "It will automatically lead to new aircraft designs"
+      ],
+      "correct_answer": "It could explain the disappearance and offer relatives some closure",
+      "explanation_hebrew": "החיפוש עשוי לספק תשובות על ההיעלמות ולתת למשפחות מידה של סגירת מעגל."
+    },
+    {
+      "id": "C2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What showed that MH370 continued flying for about six hours after disappearing from air-traffic-control screens?",
+      "difficulty": "C",
+      "options": [
+        "Signals from its identification transponders",
+        "Automated satellite “handshakes”",
+        "A continuous cockpit radio call",
+        "Images from a rescue aircraft"
+      ],
+      "correct_answer": "Automated satellite “handshakes”",
+      "explanation_hebrew": "הודעות דיגיטליות אוטומטיות בין המטוס לתחנות לוויין הראו שהוא המשיך לטוס כשש שעות."
+    },
+    {
+      "id": "C3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What evidence later supported the conclusion that the aircraft ended its journey in the Indian Ocean?",
+      "difficulty": "C",
+      "options": [
+        "The flight crew sent coordinates",
+        "A passenger's phone connected to a tower",
+        "Parts of the Boeing 777 washed ashore in East Africa",
+        "The aircraft appeared on Vietnamese radar"
+      ],
+      "correct_answer": "Parts of the Boeing 777 washed ashore in East Africa",
+      "explanation_hebrew": "חלקים מן המטוס שנשטפו לחופי מזרח אפריקה חיזקו את מסקנת החוקרים."
+    },
+    {
+      "id": "C4",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What payment will Ocean Infinity receive if it finds the aircraft?",
+      "difficulty": "C",
+      "options": [
+        "£15m",
+        "$260m",
+        "A guaranteed annual contract",
+        "$70m"
+      ],
+      "correct_answer": "$70m",
+      "explanation_hebrew": "החברה פועלת במודל של סיכון מלא: היא תקבל 70 מיליון דולר אם תמצא את המטוס, ולא תקבל דבר אם תיכשל."
+    },
+    {
+      "id": "C5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why is finding a 64m-long airliner still extremely difficult?",
+      "difficulty": "C",
+      "options": [
+        "Its wreckage can be tiny relative to a vast, deep and rugged search area",
+        "Sonar cannot operate in salt water",
+        "The Indian Ocean is less than 100m deep",
+        "Investigators know the exact crash coordinates"
+      ],
+      "correct_answer": "Its wreckage can be tiny relative to a vast, deep and rugged search area",
+      "explanation_hebrew": "המטוס גדול, אך ביחס לאוקיינוס העצום ולעומק של כ־4,000 מטרים השרידים קטנים וקשים לאיתור."
+    },
+    {
+      "id": "C6",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What does the article mean by a “hostile and unforgiving” ocean environment?",
+      "difficulty": "C",
+      "options": [
+        "An area controlled by another country",
+        "A place where searches are prohibited",
+        "A place with harsh conditions that make searching very difficult",
+        "An ocean with no currents or seabed features"
+      ],
+      "correct_answer": "A place with harsh conditions that make searching very difficult",
+      "explanation_hebrew": "הביטוי מדגיש תנאים קשים — עומק רב, שטח עצום ותוואי קרקעית מחוספס — שמקשים מאוד על החיפוש."
+    },
+    {
+      "id": "C7",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise the chain of evidence used to estimate where MH370 ended its flight.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לתאר את רצף הראיות מן המכ״ם והלוויין ועד לשברים שנמצאו בחופים.",
+      "expected_points": [
+        "Radar showed the aircraft turned back across Malaysia and flew over the Andaman Sea",
+        "Satellite handshakes showed it continued for about six hours and travelled south",
+        "Debris found on East African beaches supported an Indian Ocean ending"
+      ]
+    },
+    {
+      "id": "C8",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "What information could each of MH370's two black-box recorders provide?",
+      "difficulty": "C",
+      "rubric_hebrew": "יש להבחין בין מקליט הקול בתא הטייס לבין מקליט נתוני הטיסה.",
+      "expected_points": [
+        "The cockpit voice recorder could contain sounds from the final two hours on the flight deck",
+        "The flight data recorder could show what the aircraft's controls and systems were doing",
+        "Together they might indicate mechanical failure or active piloting"
+      ]
+    },
+    {
+      "id": "C9",
+      "category": "inference",
+      "type": "written_response",
+      "prompt": "Why might finding the black boxes still fail to solve the mystery?",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לציין לפחות שתי סיבות המבוססות על הכתבה.",
+      "expected_points": [
+        "The recorders may have been disabled early in the flight",
+        "They have spent about 12 years underwater at great depth",
+        "The data may be damaged or unusable",
+        "The voice recorder may contain only silence and background noise"
+      ]
+    },
+    {
+      "id": "C10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Compare the current search theory with Richard Godfrey's alternative theory.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש להשוות בין מיקום החיפוש הנוכחי לבין המסלול והמיקום החלופיים שמציע גודפרי.",
+      "expected_points": [
+        "The current search focuses on a high-probability target zone derived from satellite data, aircraft dynamics, weather and currents",
+        "Godfrey argues that radio-signal disturbances indicate a deliberately erratic route",
+        "His model places the crash hundreds of miles north-east of the current search area"
+      ]
+    }
+  ]
+}

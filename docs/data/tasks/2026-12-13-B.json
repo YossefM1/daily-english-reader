@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-13",
+  "article_id": "B",
+  "article_title": "How to keep your parcels safe from thieves ahead of Christmas",
+  "article_url": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo",
+  "article_level": "B",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level B; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "B1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the article's main purpose?",
+      "difficulty": "B",
+      "options": [
+        "To compare the speed of delivery companies",
+        "To advise shoppers how to prevent parcel theft and seek redress",
+        "To argue that home delivery should be banned",
+        "To explain how retailers set Christmas prices"
+      ],
+      "correct_answer": "To advise shoppers how to prevent parcel theft and seek redress",
+      "explanation_hebrew": "הכתבה משלבת עצות למניעת גניבה עם הסבר על זכויות הצרכן במקרה שחבילה נעלמת."
+    },
+    {
+      "id": "B2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What change did Jo Bennett notice after installing a video doorbell?",
+      "difficulty": "B",
+      "options": [
+        "Couriers stopped visiting the building",
+        "Delivery fees fell",
+        "Parcel theft in the building decreased",
+        "Every parcel was moved to a post office"
+      ],
+      "correct_answer": "Parcel theft in the building decreased",
+      "explanation_hebrew": "ג'ו בנט אמרה שמספר הגניבות בבניין פחת לאחר התקנת פעמון הווידאו."
+    },
+    {
+      "id": "B3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Under the Consumer Rights Act, who is normally responsible for a parcel until it reaches the buyer?",
+      "difficulty": "B",
+      "options": [
+        "The retailer",
+        "The buyer's bank",
+        "The police",
+        "The buyer's neighbours"
+      ],
+      "correct_answer": "The retailer",
+      "explanation_hebrew": "לפי חוק זכויות הצרכן, האחריות למסירה היא של הקמעונאי עד שהחבילה מגיעה לקונה."
+    },
+    {
+      "id": "B4",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What may happen if a customer chooses an unattended “safe place” and the parcel is stolen?",
+      "difficulty": "B",
+      "options": [
+        "The courier must pay double compensation",
+        "Police automatically replace the parcel",
+        "The bank must issue an immediate refund",
+        "The customer may lose the right to a replacement or refund"
+      ],
+      "correct_answer": "The customer may lose the right to a replacement or refund",
+      "explanation_hebrew": "בחירה במקום בטוח ללא השגחה עלולה להעביר את הסיכון לצרכן ולפגוע בזכות להחזר או להחלפה."
+    },
+    {
+      "id": "B5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why is a staffed collection point safer for a valuable parcel than an unstaffed location?",
+      "difficulty": "B",
+      "options": [
+        "It always offers free delivery",
+        "There is clearer custody and theft is easier to establish",
+        "It makes the parcel lighter",
+        "It removes the retailer's legal duties"
+      ],
+      "correct_answer": "There is clearer custody and theft is easier to establish",
+      "explanation_hebrew": "בנקודה מאוישת יש מסירה מסודרת יותר, בעוד שבמקום לא מאויש קשה יותר להוכיח מה קרה."
+    },
+    {
+      "id": "B6",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "In the article, what does “fobbed off” mean?",
+      "difficulty": "B",
+      "options": [
+        "Given a more expensive product",
+        "Asked to collect a parcel early",
+        "Dismissed or passed to someone else instead of being helped",
+        "Protected by a security camera"
+      ],
+      "correct_answer": "Dismissed or passed to someone else instead of being helped",
+      "explanation_hebrew": "הביטוי מתאר מצב שבו הקמעונאי מנסה לדחות את הלקוח או להפנות אותו לשליח במקום לטפל בבעיה."
+    },
+    {
+      "id": "B7",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise three steps a shopper can take before delivery to reduce the risk of theft.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לכלול שלושה צעדי מניעה מעשיים מהכתבה.",
+      "expected_points": [
+        "Schedule or reschedule delivery for a time when someone is home",
+        "Track the parcel through the courier's website or app",
+        "Use a video doorbell or coordinate with neighbours",
+        "Choose a staffed Post Office or collection point"
+      ]
+    },
+    {
+      "id": "B8",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "What evidence should a customer keep if a parcel is reported delivered but cannot be found?",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לציין לפחות שלושה סוגי ראיות שהכתבה ממליצה לשמור.",
+      "expected_points": [
+        "Delivery notifications",
+        "Doorbell-camera footage",
+        "Delivery photographs",
+        "Messages with the retailer or courier"
+      ]
+    },
+    {
+      "id": "B9",
+      "category": "inference",
+      "type": "written_response",
+      "prompt": "Why should a victim report a parcel theft to police even if an arrest is unlikely?",
+      "difficulty": "B",
+      "rubric_hebrew": "יש להסביר את הערך המעשי של מספר אירוע ושל זיהוי דפוסי גניבה.",
+      "expected_points": [
+        "A crime reference number can support a claim to a retailer, card provider or insurer",
+        "Reports can help police identify patterns or repeat locations",
+        "Reporting creates an official record of the theft"
+      ]
+    },
+    {
+      "id": "B10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Explain the two payment-card routes mentioned for recovering money when a retailer does not resolve the problem.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש להבחין בין chargeback לבין הגנת סעיף 75 ולציין את טווח המחיר הרלוונטי.",
+      "expected_points": [
+        "A customer may ask their bank for a chargeback",
+        "Section 75 can protect credit-card purchases costing more than £100",
+        "Section 75 protection applies up to £30,000"
+      ]
+    }
+  ]
+}
