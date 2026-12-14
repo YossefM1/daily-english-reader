@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-14",
+  "article_id": "A",
+  "article_title": "‘There’s no stigma in asking’: How to split the cost of Christmas dinner without falling out",
+  "article_url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo",
+  "article_level": "A",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level A; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "A1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the article mainly advising Christmas hosts to do?",
+      "difficulty": "A",
+      "options": [
+        "Cancel large family meals",
+        "Discuss fair ways to share costs before spending begins",
+        "Charge every guest exactly the same amount",
+        "Buy all food without telling guests"
+      ],
+      "correct_answer": "Discuss fair ways to share costs before spending begins",
+      "explanation_hebrew": "הכתבה ממליצה לדבר מראש על התקציב והתרומות כדי לחלוק עלויות באופן הוגן ולמנוע מתח."
+    },
+    {
+      "id": "A2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Why does Jasmine Birtles say equal cash contributions may not be fair?",
+      "difficulty": "A",
+      "options": [
+        "Guests may arrive at different times",
+        "Some guests may dislike the menu",
+        "People have different amounts they can afford",
+        "Children eat more than adults"
+      ],
+      "correct_answer": "People have different amounts they can afford",
+      "explanation_hebrew": "בירְטלס מסבירה שיש להתאים את התרומות ליכולת של המשתתפים בעלי התקציב הנמוך ביותר."
+    },
+    {
+      "id": "A3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How much did Whitney Ainscough charge each adult for Christmas dinner?",
+      "difficulty": "A",
+      "options": [
+        "£10",
+        "£15",
+        "£25",
+        "£40"
+      ],
+      "correct_answer": "£25",
+      "explanation_hebrew": "ויטני איינסקו גבתה 25 ליש״ט מכל מבוגר ו־15 ליש״ט מכל ילד."
+    },
+    {
+      "id": "A4",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What does Ashleigh Cox usually bring when her parents host Christmas Day?",
+      "difficulty": "A",
+      "options": [
+        "Drinks",
+        "The main course",
+        "Money for electricity",
+        "Dessert"
+      ],
+      "correct_answer": "Dessert",
+      "explanation_hebrew": "אשלי קוקס אינה אוהבת לבקש כסף, אך היא תורמת בכך שהיא מביאה קינוח."
+    },
+    {
+      "id": "A5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why does Martyn James recommend agreeing in advance who brings each dish?",
+      "difficulty": "A",
+      "options": [
+        "It avoids duplication and arguments over similar dishes",
+        "It guarantees that nobody spends money",
+        "It allows the host to cancel the meal",
+        "It makes bill-splitting apps unnecessary"
+      ],
+      "correct_answer": "It avoids duplication and arguments over similar dishes",
+      "explanation_hebrew": "תיאום מראש מונע מצב שבו כמה אנשים מביאים אותו סוג מאכל ונוצר ויכוח או בזבוז."
+    },
+    {
+      "id": "A6",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "In the article, what does “chip in” mean?",
+      "difficulty": "A",
+      "options": [
+        "Complain about the food",
+        "Prepare the entire meal",
+        "Contribute money or help toward a shared cost",
+        "Leave before the bill arrives"
+      ],
+      "correct_answer": "Contribute money or help toward a shared cost",
+      "explanation_hebrew": "בהקשר הזה chip in פירושו להשתתף בעלות המשותפת או לתרום למאמץ."
+    },
+    {
+      "id": "A7",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise the article’s three main ways of sharing Christmas dinner costs.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לציין שיחה מוקדמת על כסף, חלוקת מנות בין האורחים ושימוש בתשלומים או באפליקציות לחלוקת חשבון.",
+      "expected_points": [
+        "Agree a fair budget or decide who pays for particular items",
+        "Ask guests to bring different dishes",
+        "Collect agreed payments in advance or use a bill-splitting app"
+      ]
+    },
+    {
+      "id": "A8",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Give two reasons Whitney Ainscough says her guests’ payments are justified.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לציין שתי הוצאות שהתרומה נועדה לכסות.",
+      "expected_points": [
+        "The cost of the food",
+        "The electricity used to prepare the meal",
+        "Guests receive an invitation to a hosted meal"
+      ]
+    },
+    {
+      "id": "A9",
+      "category": "inference",
+      "type": "written_response",
+      "prompt": "Why might asking guests to bring food feel less awkward than asking them for cash?",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לקשר בין השתתפות מעשית, תחושת מעורבות והימנעות מהפיכת האירוח לעסקה כספית.",
+      "expected_points": [
+        "Bringing a dish lets guests contribute without a direct cash request",
+        "It can make people feel involved in the celebration",
+        "Some people feel charging cash makes a home meal seem like a restaurant"
+      ]
+    },
+    {
+      "id": "A10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Explain how a host can keep cash contributions fair and transparent.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לכלול התאמה ליכולת הכלכלית, הסכמה מראש ושמירת קבלות או תיעוד ההוצאות.",
+      "expected_points": [
+        "Discuss contributions before shopping begins",
+        "Keep amounts within what the least well-off guests can manage",
+        "Agree a budget and keep receipts",
+        "Use transparent payments or a bill-splitting app"
+      ]
+    }
+  ]
+}

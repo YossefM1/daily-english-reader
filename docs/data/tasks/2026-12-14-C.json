@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-14",
+  "article_id": "C",
+  "article_title": "Should India’s bank customers be worried about their money?",
+  "article_url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o",
+  "article_level": "C",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level C; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "C1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the article’s central conclusion about risk to Indian bank customers?",
+      "difficulty": "C",
+      "options": [
+        "Banks face no meaningful cyber-risk",
+        "Only foreign banks are vulnerable",
+        "Threats are growing, and protection depends on banks, regulators and customers",
+        "Closing all digital-payment systems is the only solution"
+      ],
+      "correct_answer": "Threats are growing, and protection depends on banks, regulators and customers",
+      "explanation_hebrew": "הכתבה מציגה סיכונים מתפתחים ומדגישה שההגנה היא אחריות משותפת של הבנקים, הרגולטורים והלקוחות."
+    },
+    {
+      "id": "C2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What did Indian agencies warn AI-powered attackers could do?",
+      "difficulty": "C",
+      "options": [
+        "Target payment systems at machine speed by exploiting security gaps",
+        "Erase all physical currency in India",
+        "Force banks to close every branch",
+        "Replace the Reserve Bank of India"
+      ],
+      "correct_answer": "Target payment systems at machine speed by exploiting security gaps",
+      "explanation_hebrew": "הסוכנויות הזהירו שתקיפות מבוססות בינה מלאכותית עלולות לנצל פרצות ולפעול במהירות מכונה."
+    },
+    {
+      "id": "C3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What new requirements did the RBI framework place on financial organisations?",
+      "difficulty": "C",
+      "options": [
+        "They must stop using outside providers",
+        "They must close mobile banking",
+        "They must strengthen defences, report breaches faster and improve fraud monitoring",
+        "They must reimburse every disputed payment automatically"
+      ],
+      "correct_answer": "They must strengthen defences, report breaches faster and improve fraud monitoring",
+      "explanation_hebrew": "המסגרת החדשה דורשת חיזוק הגנות, דיווח מהיר יותר וניטור הונאות משופר."
+    },
+    {
+      "id": "C4",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How many fraud cases did Indian banks and financial institutions report for 2025–26?",
+      "difficulty": "C",
+      "options": [
+        "2,600",
+        "23,722",
+        "480.21 million",
+        "10,114"
+      ],
+      "correct_answer": "10,114",
+      "explanation_hebrew": "בדוח השנתי של ה־RBI נרשמו 10,114 מקרי הונאה בשנת 2025–26."
+    },
+    {
+      "id": "C5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why can fewer fraud cases still represent a worsening problem?",
+      "difficulty": "C",
+      "options": [
+        "The total amount lost increased despite the lower case count",
+        "Banks stopped reporting online fraud",
+        "Every case involved the same victim",
+        "The value of the rupee doubled"
+      ],
+      "correct_answer": "The total amount lost increased despite the lower case count",
+      "explanation_hebrew": "מספר המקרים ירד, אך הסכום הכולל המעורב עלה מ־328.03 ל־480.21 מיליארד רופי."
+    },
+    {
+      "id": "C6",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What does “resilience” mean when the article discusses banking systems?",
+      "difficulty": "C",
+      "options": [
+        "The ability to withstand disruption and continue operating",
+        "The speed of approving a loan",
+        "The number of customers at a branch",
+        "The value of a bank’s buildings"
+      ],
+      "correct_answer": "The ability to withstand disruption and continue operating",
+      "explanation_hebrew": "בהקשר של מערכות בנקאיות, resilience היא היכולת לעמוד בפני שיבוש ולהמשיך לתפקד."
+    },
+    {
+      "id": "C7",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise the two main kinds of cyber-related danger described in the article.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש להבחין בין תקיפות על תשתיות ומערכות לבין הונאות שמנצלות לקוחות ואמון.",
+      "expected_points": [
+        "Attackers may exploit technical weaknesses in banks, payment systems or connected providers",
+        "Social-engineering scams manipulate customers into transferring money or revealing access",
+        "Banks must defend both their technology and the wider ecosystem around it"
+      ]
+    },
+    {
+      "id": "C8",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Give four examples of scams mentioned in the article.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לציין ארבע שיטות הונאה קונקרטיות מן הכתבה.",
+      "expected_points": [
+        "Fake messages or emails",
+        "Fraudsters posing as bank officials or police",
+        "Fake investment schemes",
+        "Malicious apps that steal data",
+        "UPI fraud or fake QR codes",
+        "Digital-arrest scams",
+        "Recruiting people to move stolen money"
+      ]
+    },
+    {
+      "id": "C9",
+      "category": "inference",
+      "type": "written_response",
+      "prompt": "Why does Gaurav Gupta say a bank is only as secure as the ecosystem connected to it?",
+      "difficulty": "C",
+      "rubric_hebrew": "יש להסביר כיצד ספקים, חברות פיננסיות ומערכות מחוברות יכולים ליצור נקודות תורפה גם כשהבנק עצמו חזק.",
+      "expected_points": [
+        "Banks depend on external providers and connected payment platforms",
+        "Recent NBFC-linked breaches exposed weaknesses outside core banks",
+        "Attackers can enter through a compromised partner or service",
+        "Security therefore requires oversight across the whole network"
+      ]
+    },
+    {
+      "id": "C10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Explain how the Hyderabad branch employee illustrates the value of human judgement alongside technology.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לתאר את סימני האזהרה, ההתערבות ואת המסקנה לגבי תפקיד עובדי הבנק.",
+      "expected_points": [
+        "The employee recognised that a senior customer might be the target of impersonation fraud",
+        "The employee stopped a transfer of 2.6m rupees",
+        "The fraudsters were posing as a relative abroad",
+        "The case shows trained staff can interrupt scams that technical systems may not prevent"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-14",
+  "article_id": "B",
+  "article_title": "Canada’s former Prime Minister Paul Martin dies aged 88",
+  "article_url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o",
+  "article_level": "B",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level B; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "B1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "Which description best captures Paul Martin’s legacy in the article?",
+      "difficulty": "B",
+      "options": [
+        "A business leader who avoided public office",
+        "A politician associated with fiscal reform and social policy changes",
+        "A prime minister known mainly for military expansion",
+        "A lawyer who spent his career in court"
+      ],
+      "correct_answer": "A politician associated with fiscal reform and social policy changes",
+      "explanation_hebrew": "הכתבה מדגישה את הישגיו של מרטין בשיקום הכספים הציבוריים ובקידום מדיניות חברתית."
+    },
+    {
+      "id": "B2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Which government post did Martin hold before becoming prime minister?",
+      "difficulty": "B",
+      "options": [
+        "Foreign minister",
+        "Finance minister",
+        "Defence minister",
+        "Justice minister"
+      ],
+      "correct_answer": "Finance minister",
+      "explanation_hebrew": "לפני כהונתו כראש הממשלה, מרטין כיהן כשר האוצר של קנדה."
+    },
+    {
+      "id": "B3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What happened to Canada’s federal finances while Martin was finance minister?",
+      "difficulty": "B",
+      "options": [
+        "The deficit grew every year",
+        "The debt-to-GDP ratio doubled",
+        "The budget was balanced and five consecutive surpluses followed",
+        "Canada left the G7"
+      ],
+      "correct_answer": "The budget was balanced and five consecutive surpluses followed",
+      "explanation_hebrew": "לפי הכתבה, מרטין איזן את התקציב, השיג חמישה עודפים רצופים והפחית את החוב."
+    },
+    {
+      "id": "B4",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Which law did Martin bring forward to extend equality to same-sex couples?",
+      "difficulty": "B",
+      "options": [
+        "The Canada Pension Act",
+        "The Fiscal Responsibility Act",
+        "The Municipal Revenue Act",
+        "The Civil Marriage Act"
+      ],
+      "correct_answer": "The Civil Marriage Act",
+      "explanation_hebrew": "מרטין קידם את חוק הנישואים האזרחיים, שהרחיב שוויון לזוגות מאותו מין."
+    },
+    {
+      "id": "B5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why did Stephen Harper’s praise carry particular weight?",
+      "difficulty": "B",
+      "options": [
+        "He had served on the opposing side of Parliament",
+        "He was Martin’s business partner",
+        "He wrote the Civil Marriage Act",
+        "He appointed Martin finance minister"
+      ],
+      "correct_answer": "He had served on the opposing side of Parliament",
+      "explanation_hebrew": "הרפר היה יריב פוליטי, ולכן שבחו למחויבות ולכישורים של מרטין מדגיש הערכה שחצתה קווים מפלגתיים."
+    },
+    {
+      "id": "B6",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "In the article, what does “fiscal acumen” mean?",
+      "difficulty": "B",
+      "options": [
+        "Skill in managing public finances",
+        "Experience in shipping goods",
+        "Talent for election campaigning",
+        "Knowledge of constitutional law"
+      ],
+      "correct_answer": "Skill in managing public finances",
+      "explanation_hebrew": "המונח fiscal acumen מתאר הבנה וכישרון בניהול כספים ותקציבים ציבוריים."
+    },
+    {
+      "id": "B7",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise Martin’s path from business to Canada’s prime ministership.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לתאר בקצרה את הקריירה העסקית, הכניסה לפרלמנט, תפקיד שר האוצר והעלייה לראשות הממשלה.",
+      "expected_points": [
+        "He became successful in business, including at Canada Steamship Lines",
+        "He entered the House of Commons in 1988",
+        "He became finance minister after the 1993 election",
+        "He won the Liberal leadership and became prime minister"
+      ]
+    },
+    {
+      "id": "B8",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Name three long-term policies or agreements attributed to Martin in the article.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לציין שלושה הישגים מדיניים או חברתיים קונקרטיים.",
+      "expected_points": [
+        "A 10-year, $41bn health accord",
+        "National agreements on early learning and childcare",
+        "A permanent share of federal fuel-tax revenue for municipalities",
+        "The Civil Marriage Act",
+        "Strengthening the Canada Pension Plan"
+      ]
+    },
+    {
+      "id": "B9",
+      "category": "inference",
+      "type": "written_response",
+      "prompt": "How did the Quebec sponsorship scandal affect Martin’s government?",
+      "difficulty": "B",
+      "rubric_hebrew": "יש להסביר שהפרשה פגעה במעמד הציבורי של המפלגה בתקופה שבה כבר ניהלה ממשלת מיעוט.",
+      "expected_points": [
+        "The scandal involved a programme promoting the federal government in Quebec",
+        "It reduced the Liberal Party’s public standing",
+        "Martin was already leading a minority government",
+        "The Liberals later lost power to Stephen Harper"
+      ]
+    },
+    {
+      "id": "B10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Using evidence from the article, explain why later leaders described Martin as a builder of foundations.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לקשור בין צעדי התקציב שלו לבין היציבות הכלכלית והמדיניות הציבורית שבאו אחריהם.",
+      "expected_points": [
+        "He eliminated the federal deficit and produced repeated surpluses",
+        "He reduced debt and strengthened financial institutions",
+        "He secured the pension system and major social agreements",
+        "Later governments benefited from the fiscal position he helped create"
+      ]
+    }
+  ]
+}
