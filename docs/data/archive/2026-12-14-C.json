@@ -1,0 +1,600 @@
+{
+  "date": "2026-12-14",
+  "id": "C",
+  "level": "C",
+  "level_label": "C — Advanced English",
+  "title": "Should India’s bank customers be worried about their money?",
+  "source": "BBC",
+  "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o",
+  "published_at": "2026-12-13T23:34:11+00:00",
+  "age_hours_at_selection": 2.65,
+  "word_count": 1077,
+  "generated_at": "2026-12-14T02:13:10.505373+00:00",
+  "difficulty_reason": "A dense analytical report on cyber-security and finance with complex sentences, technical and economic terms, and more background knowledge required.",
+  "settings": {
+    "source_mode": "BBC-only",
+    "freshness_limit_hours": 12.0,
+    "history_exclusion": true,
+    "vocabulary_count": 25,
+    "quiz_enabled": true
+  },
+  "words": [
+    {
+      "word": "threats",
+      "lemma": "threat",
+      "level": "B2",
+      "hebrew": "אִיּוּמִים",
+      "explanation_hebrew": "סַכָּנוֹת אֶפְשָׁרִיּוֹת",
+      "pronunciation_hebrew": "תְרֶטְס",
+      "example": "The threats are constantly evolving."
+    },
+    {
+      "word": "scams",
+      "lemma": "scam",
+      "level": "B2",
+      "hebrew": "הוֹנָאוֹת",
+      "explanation_hebrew": "תַּרְמִיּוֹת לְגְּנֵבַת כֶּסֶף",
+      "pronunciation_hebrew": "סְקֵמְס",
+      "example": "Online scams are becoming more common."
+    },
+    {
+      "word": "peers",
+      "lemma": "peer",
+      "level": "B2",
+      "hebrew": "עֲמִיתִים",
+      "explanation_hebrew": "אֲנָשִׁים בְּמַעֲמָד אוֹ גִּיל דּוֹמֶה",
+      "pronunciation_hebrew": "פִּירְז",
+      "example": "Many of his peers chose one bank."
+    },
+    {
+      "word": "consolidate",
+      "lemma": "consolidate",
+      "level": "C1",
+      "hebrew": "לְאַחֵד / לְמַזֵּג",
+      "explanation_hebrew": "לְצָרֵף יַחַד לְיְחִידָה אַחַת",
+      "pronunciation_hebrew": "קוֹנְסוֹלִידֵייט",
+      "example": "Some retirees consolidate their accounts."
+    },
+    {
+      "word": "safeguard",
+      "lemma": "safeguard",
+      "level": "C1",
+      "hebrew": "אֶמְצַע הֲגָנָה",
+      "explanation_hebrew": "דֶּרֶךְ לְהָגֵן מִפְּנֵי סַכָּנָה",
+      "pronunciation_hebrew": "סֵייפְגַארְד",
+      "example": "He keeps several accounts as a safeguard."
+    },
+    {
+      "word": "withstand",
+      "lemma": "withstand",
+      "level": "C1",
+      "hebrew": "לַעֲמוֹד בִּפְנֵי",
+      "explanation_hebrew": "לְהַחְזִיק מַעֲמָד מוּל לַחַץ",
+      "pronunciation_hebrew": "וִידְסְטֵנְד",
+      "example": "Can the system withstand these risks?"
+    },
+    {
+      "word": "exploiting",
+      "lemma": "exploit",
+      "level": "C1",
+      "hebrew": "נִצּוּל",
+      "explanation_hebrew": "שִׁמּוּשׁ לְרָעָה בְּחוּלְשָׁה",
+      "pronunciation_hebrew": "אֶקְסְפְּלוֹיטִינְג",
+      "example": "Fraudsters are exploiting security gaps."
+    },
+    {
+      "word": "fraudsters",
+      "lemma": "fraudster",
+      "level": "C1",
+      "hebrew": "רַמַּאִים",
+      "explanation_hebrew": "אֲנָשִׁים שֶׁמְּבַצְּעִים הוֹנָאוֹת",
+      "pronunciation_hebrew": "פְרוֹדְסְטֶרְז",
+      "example": "Fraudsters posed as bank officials."
+    },
+    {
+      "word": "unauthorised",
+      "lemma": "unauthorised",
+      "level": "C1",
+      "hebrew": "לֹא מוּרְשֶׁה",
+      "explanation_hebrew": "לְלֹא רְשׁוּת מַתְאִימָה",
+      "pronunciation_hebrew": "אַנְאוֹתוֹרַייזְד",
+      "example": "They made unauthorised transfers."
+    },
+    {
+      "word": "cautioned",
+      "lemma": "caution",
+      "level": "C1",
+      "hebrew": "הִזְהִיר",
+      "explanation_hebrew": "נָתַן אַזְהָרָה",
+      "pronunciation_hebrew": "קוֹשֶׁנְד",
+      "example": "The authority cautioned about cyber risks."
+    },
+    {
+      "word": "prominent",
+      "lemma": "prominent",
+      "level": "C1",
+      "hebrew": "בּוֹלֵט",
+      "explanation_hebrew": "חָשׁוּב וְנִכָּר",
+      "pronunciation_hebrew": "פְּרוֹמִינֶנְט",
+      "example": "Cyber-threats remain prominent risks."
+    },
+    {
+      "word": "disruption",
+      "lemma": "disruption",
+      "level": "B2",
+      "hebrew": "שִׁבּוּשׁ",
+      "explanation_hebrew": "הַפְרָעָה לְפָעִילוּת רְגִילָה",
+      "pronunciation_hebrew": "דִיסְרַפְּשֶׁן",
+      "example": "The outage caused major disruption."
+    },
+    {
+      "word": "suspended",
+      "lemma": "suspend",
+      "level": "B2",
+      "hebrew": "הִשְׁעָה / הִפְסִיק זְמַנִּית",
+      "explanation_hebrew": "עָצַר שֵׁירוּת לִזְמַן מָה",
+      "pronunciation_hebrew": "סַסְפֶּנְדֶד",
+      "example": "The bank suspended its online services."
+    },
+    {
+      "word": "resilience",
+      "lemma": "resilience",
+      "level": "C1",
+      "hebrew": "חֹסֶן / עֲמִידוּת",
+      "explanation_hebrew": "יְכוֹלֶת לְהִתְאוֹשֵׁשׁ מִקּוֹשִׁי",
+      "pronunciation_hebrew": "רִיזִילְיֶנְס",
+      "example": "People worried about the system's resilience."
+    },
+    {
+      "word": "allegations",
+      "lemma": "allegation",
+      "level": "C1",
+      "hebrew": "טַעֲנוֹת",
+      "explanation_hebrew": "הַאֲשָׁמוֹת שֶׁטֶּרֶם הוּכְחוּ",
+      "pronunciation_hebrew": "אַלִיגֵ'ישֶׁנְז",
+      "example": "There were allegations of data exposure."
+    },
+    {
+      "word": "vulnerabilities",
+      "lemma": "vulnerability",
+      "level": "C1",
+      "hebrew": "נְקוּדּוֹת תּוֹרְפָּה",
+      "explanation_hebrew": "חוּלְשׁוֹת שֶׁנִּיתָּן לְנַצֵּל",
+      "pronunciation_hebrew": "וַולְנֶרַבִּילִיטִיז",
+      "example": "The breach exposed vulnerabilities."
+    },
+    {
+      "word": "compromised",
+      "lemma": "compromise",
+      "level": "C1",
+      "hebrew": "נִפְרַץ / נִפְגַּע",
+      "explanation_hebrew": "אָבַד עָלָיו הַבִּטָּחוֹן אוֹ הַשְּׁלֵמוּת",
+      "pronunciation_hebrew": "קוֹמְפְּרוֹמַייזְד",
+      "example": "Fraudsters used compromised platforms."
+    },
+    {
+      "word": "sophistication",
+      "lemma": "sophistication",
+      "level": "C2",
+      "hebrew": "תִּחְכּוּם",
+      "explanation_hebrew": "רָמָה גְּבוֹהָה שֶׁל מוּרְכָּבוּת",
+      "pronunciation_hebrew": "סוֹפִיסְטִיקֵיישֶׁן",
+      "example": "The crimes show growing sophistication."
+    },
+    {
+      "word": "framework",
+      "lemma": "framework",
+      "level": "C1",
+      "hebrew": "מִסְגֶּרֶת / מַעֲרֶכֶת כְּלָלִים",
+      "explanation_hebrew": "מִבְנֶה בְּסִיסִי שֶׁל חֻקִּים",
+      "pronunciation_hebrew": "פְרֵיימְוֶורְק",
+      "example": "The new framework tightened the rules."
+    },
+    {
+      "word": "breaches",
+      "lemma": "breach",
+      "level": "C1",
+      "hebrew": "פְּרִיצוֹת",
+      "explanation_hebrew": "מִקְרֵי חֲדִירָה אוֹ הֲפָרָה",
+      "pronunciation_hebrew": "בְּרִיצֶ'ז",
+      "example": "Banks must report security breaches faster."
+    },
+    {
+      "word": "emerging",
+      "lemma": "emerge",
+      "level": "B2",
+      "hebrew": "מִתְהַוֶּה / עוֹלֶה",
+      "explanation_hebrew": "מַתְחִיל לְהוֹפִיעַ אוֹ לְהִתְפַּתֵּחַ",
+      "pronunciation_hebrew": "אִימֶרְגִ'ינְג",
+      "example": "They use tools to detect emerging threats."
+    },
+    {
+      "word": "ecosystem",
+      "lemma": "ecosystem",
+      "level": "C1",
+      "hebrew": "מַעֲרֶכֶת אֵקוֹלוֹגִית / סְבִיבָה",
+      "explanation_hebrew": "רֶשֶׁת שֶׁל גּוֹרְמִים הַקְּשׁוּרִים זֶה בָּזֶה",
+      "pronunciation_hebrew": "אֵקוֹסִיסְטֶם",
+      "example": "A bank is only as secure as its ecosystem."
+    },
+    {
+      "word": "evolving",
+      "lemma": "evolve",
+      "level": "B2",
+      "hebrew": "מִתְפַּתֵּחַ",
+      "explanation_hebrew": "מִשְׁתַּנֶּה בְּהַדְרָגָה",
+      "pronunciation_hebrew": "אִיבוֹלְבִינְג",
+      "example": "The threats are evolving quickly."
+    },
+    {
+      "word": "navigate",
+      "lemma": "navigate",
+      "level": "C1",
+      "hebrew": "לְנַהֵל / לְנַווֵּט",
+      "explanation_hebrew": "לְהִתְמוֹדֵד עִם מַצָּב מוּרְכָּב",
+      "pronunciation_hebrew": "נֵבִיגֵייט",
+      "example": "Banks must navigate these new risks."
+    },
+    {
+      "word": "reliance",
+      "lemma": "reliance",
+      "level": "C1",
+      "hebrew": "הִסְתַּמְּכוּת",
+      "explanation_hebrew": "תְּלוּת בְּמַשֶּׁהוּ",
+      "pronunciation_hebrew": "רִילַייאֶנְס",
+      "example": "Growing reliance on digital banking brings risks."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "C-q1",
+      "word": "threats",
+      "type": "english_to_hebrew",
+      "question": "What does “threats” mean?",
+      "options": [
+        "הוֹנָאוֹת",
+        "עֲמִיתִים",
+        "אִיּוּמִים",
+        "לְאַחֵד / לְמַזֵּג"
+      ],
+      "correct_answer": "אִיּוּמִים",
+      "explanation_hebrew": "“threats” פירושו אִיּוּמִים – סַכָּנוֹת אֶפְשָׁרִיּוֹת."
+    },
+    {
+      "id": "C-q2",
+      "word": "scams",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “הוֹנָאוֹת”?",
+      "options": [
+        "peers",
+        "safeguard",
+        "scams",
+        "consolidate"
+      ],
+      "correct_answer": "scams",
+      "explanation_hebrew": "המילה “scams” פירושה הוֹנָאוֹת – תַּרְמִיּוֹת לְגְּנֵבַת כֶּסֶף."
+    },
+    {
+      "id": "C-q3",
+      "word": "peers",
+      "type": "english_to_hebrew",
+      "question": "What does “peers” mean?",
+      "options": [
+        "עֲמִיתִים",
+        "לְאַחֵד / לְמַזֵּג",
+        "אֶמְצַע הֲגָנָה",
+        "לַעֲמוֹד בִּפְנֵי"
+      ],
+      "correct_answer": "עֲמִיתִים",
+      "explanation_hebrew": "“peers” פירושו עֲמִיתִים – אֲנָשִׁים בְּמַעֲמָד אוֹ גִּיל דּוֹמֶה."
+    },
+    {
+      "id": "C-q4",
+      "word": "consolidate",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “לְאַחֵד / לְמַזֵּג”?",
+      "options": [
+        "consolidate",
+        "exploiting",
+        "safeguard",
+        "withstand"
+      ],
+      "correct_answer": "consolidate",
+      "explanation_hebrew": "המילה “consolidate” פירושה לְאַחֵד / לְמַזֵּג – לְצָרֵף יַחַד לְיְחִידָה אַחַת."
+    },
+    {
+      "id": "C-q5",
+      "word": "safeguard",
+      "type": "english_to_hebrew",
+      "question": "What does “safeguard” mean?",
+      "options": [
+        "לַעֲמוֹד בִּפְנֵי",
+        "אֶמְצַע הֲגָנָה",
+        "רַמַּאִים",
+        "נִצּוּל"
+      ],
+      "correct_answer": "אֶמְצַע הֲגָנָה",
+      "explanation_hebrew": "“safeguard” פירושו אֶמְצַע הֲגָנָה – דֶּרֶךְ לְהָגֵן מִפְּנֵי סַכָּנָה."
+    },
+    {
+      "id": "C-q6",
+      "word": "withstand",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “לַעֲמוֹד בִּפְנֵי”?",
+      "options": [
+        "unauthorised",
+        "fraudsters",
+        "exploiting",
+        "withstand"
+      ],
+      "correct_answer": "withstand",
+      "explanation_hebrew": "המילה “withstand” פירושה לַעֲמוֹד בִּפְנֵי – לְהַחְזִיק מַעֲמָד מוּל לַחַץ."
+    },
+    {
+      "id": "C-q7",
+      "word": "exploiting",
+      "type": "english_to_hebrew",
+      "question": "What does “exploiting” mean?",
+      "options": [
+        "לֹא מוּרְשֶׁה",
+        "נִצּוּל",
+        "רַמַּאִים",
+        "הִזְהִיר"
+      ],
+      "correct_answer": "נִצּוּל",
+      "explanation_hebrew": "“exploiting” פירושו נִצּוּל – שִׁמּוּשׁ לְרָעָה בְּחוּלְשָׁה."
+    },
+    {
+      "id": "C-q8",
+      "word": "fraudsters",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “רַמַּאִים”?",
+      "options": [
+        "prominent",
+        "fraudsters",
+        "cautioned",
+        "unauthorised"
+      ],
+      "correct_answer": "fraudsters",
+      "explanation_hebrew": "המילה “fraudsters” פירושה רַמַּאִים – אֲנָשִׁים שֶׁמְּבַצְּעִים הוֹנָאוֹת."
+    },
+    {
+      "id": "C-q9",
+      "word": "unauthorised",
+      "type": "english_to_hebrew",
+      "question": "What does “unauthorised” mean?",
+      "options": [
+        "לֹא מוּרְשֶׁה",
+        "הִזְהִיר",
+        "שִׁבּוּשׁ",
+        "בּוֹלֵט"
+      ],
+      "correct_answer": "לֹא מוּרְשֶׁה",
+      "explanation_hebrew": "“unauthorised” פירושו לֹא מוּרְשֶׁה – לְלֹא רְשׁוּת מַתְאִימָה."
+    },
+    {
+      "id": "C-q10",
+      "word": "cautioned",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “הִזְהִיר”?",
+      "options": [
+        "prominent",
+        "cautioned",
+        "suspended",
+        "disruption"
+      ],
+      "correct_answer": "cautioned",
+      "explanation_hebrew": "המילה “cautioned” פירושה הִזְהִיר – נָתַן אַזְהָרָה."
+    },
+    {
+      "id": "C-q11",
+      "word": "prominent",
+      "type": "english_to_hebrew",
+      "question": "What does “prominent” mean?",
+      "options": [
+        "בּוֹלֵט",
+        "הִשְׁעָה / הִפְסִיק זְמַנִּית",
+        "שִׁבּוּשׁ",
+        "חֹסֶן / עֲמִידוּת"
+      ],
+      "correct_answer": "בּוֹלֵט",
+      "explanation_hebrew": "“prominent” פירושו בּוֹלֵט – חָשׁוּב וְנִכָּר."
+    },
+    {
+      "id": "C-q12",
+      "word": "disruption",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “שִׁבּוּשׁ”?",
+      "options": [
+        "suspended",
+        "resilience",
+        "allegations",
+        "disruption"
+      ],
+      "correct_answer": "disruption",
+      "explanation_hebrew": "המילה “disruption” פירושה שִׁבּוּשׁ – הַפְרָעָה לְפָעִילוּת רְגִילָה."
+    },
+    {
+      "id": "C-q13",
+      "word": "suspended",
+      "type": "english_to_hebrew",
+      "question": "What does “suspended” mean?",
+      "options": [
+        "חֹסֶן / עֲמִידוּת",
+        "נְקוּדּוֹת תּוֹרְפָּה",
+        "הִשְׁעָה / הִפְסִיק זְמַנִּית",
+        "טַעֲנוֹת"
+      ],
+      "correct_answer": "הִשְׁעָה / הִפְסִיק זְמַנִּית",
+      "explanation_hebrew": "“suspended” פירושו הִשְׁעָה / הִפְסִיק זְמַנִּית – עָצַר שֵׁירוּת לִזְמַן מָה."
+    },
+    {
+      "id": "C-q14",
+      "word": "resilience",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “חֹסֶן / עֲמִידוּת”?",
+      "options": [
+        "allegations",
+        "compromised",
+        "vulnerabilities",
+        "resilience"
+      ],
+      "correct_answer": "resilience",
+      "explanation_hebrew": "המילה “resilience” פירושה חֹסֶן / עֲמִידוּת – יְכוֹלֶת לְהִתְאוֹשֵׁשׁ מִקּוֹשִׁי."
+    },
+    {
+      "id": "C-q15",
+      "word": "allegations",
+      "type": "english_to_hebrew",
+      "question": "What does “allegations” mean?",
+      "options": [
+        "טַעֲנוֹת",
+        "נְקוּדּוֹת תּוֹרְפָּה",
+        "נִפְרַץ / נִפְגַּע",
+        "תִּחְכּוּם"
+      ],
+      "correct_answer": "טַעֲנוֹת",
+      "explanation_hebrew": "“allegations” פירושו טַעֲנוֹת – הַאֲשָׁמוֹת שֶׁטֶּרֶם הוּכְחוּ."
+    },
+    {
+      "id": "C-q16",
+      "word": "vulnerabilities",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “נְקוּדּוֹת תּוֹרְפָּה”?",
+      "options": [
+        "vulnerabilities",
+        "framework",
+        "sophistication",
+        "compromised"
+      ],
+      "correct_answer": "vulnerabilities",
+      "explanation_hebrew": "המילה “vulnerabilities” פירושה נְקוּדּוֹת תּוֹרְפָּה – חוּלְשׁוֹת שֶׁנִּיתָּן לְנַצֵּל."
+    },
+    {
+      "id": "C-q17",
+      "word": "compromised",
+      "type": "english_to_hebrew",
+      "question": "What does “compromised” mean?",
+      "options": [
+        "נִפְרַץ / נִפְגַּע",
+        "פְּרִיצוֹת",
+        "תִּחְכּוּם",
+        "מִסְגֶּרֶת / מַעֲרֶכֶת כְּלָלִים"
+      ],
+      "correct_answer": "נִפְרַץ / נִפְגַּע",
+      "explanation_hebrew": "“compromised” פירושו נִפְרַץ / נִפְגַּע – אָבַד עָלָיו הַבִּטָּחוֹן אוֹ הַשְּׁלֵמוּת."
+    },
+    {
+      "id": "C-q18",
+      "word": "sophistication",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “תִּחְכּוּם”?",
+      "options": [
+        "emerging",
+        "framework",
+        "breaches",
+        "sophistication"
+      ],
+      "correct_answer": "sophistication",
+      "explanation_hebrew": "המילה “sophistication” פירושה תִּחְכּוּם – רָמָה גְּבוֹהָה שֶׁל מוּרְכָּבוּת."
+    },
+    {
+      "id": "C-q19",
+      "word": "framework",
+      "type": "english_to_hebrew",
+      "question": "What does “framework” mean?",
+      "options": [
+        "מַעֲרֶכֶת אֵקוֹלוֹגִית / סְבִיבָה",
+        "מִסְגֶּרֶת / מַעֲרֶכֶת כְּלָלִים",
+        "מִתְהַוֶּה / עוֹלֶה",
+        "פְּרִיצוֹת"
+      ],
+      "correct_answer": "מִסְגֶּרֶת / מַעֲרֶכֶת כְּלָלִים",
+      "explanation_hebrew": "“framework” פירושו מִסְגֶּרֶת / מַעֲרֶכֶת כְּלָלִים – מִבְנֶה בְּסִיסִי שֶׁל חֻקִּים."
+    },
+    {
+      "id": "C-q20",
+      "word": "breaches",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “פְּרִיצוֹת”?",
+      "options": [
+        "evolving",
+        "breaches",
+        "emerging",
+        "ecosystem"
+      ],
+      "correct_answer": "breaches",
+      "explanation_hebrew": "המילה “breaches” פירושה פְּרִיצוֹת – מִקְרֵי חֲדִירָה אוֹ הֲפָרָה."
+    },
+    {
+      "id": "C-q21",
+      "word": "emerging",
+      "type": "english_to_hebrew",
+      "question": "What does “emerging” mean?",
+      "options": [
+        "לְנַהֵל / לְנַווֵּט",
+        "מַעֲרֶכֶת אֵקוֹלוֹגִית / סְבִיבָה",
+        "מִתְפַּתֵּחַ",
+        "מִתְהַוֶּה / עוֹלֶה"
+      ],
+      "correct_answer": "מִתְהַוֶּה / עוֹלֶה",
+      "explanation_hebrew": "“emerging” פירושו מִתְהַוֶּה / עוֹלֶה – מַתְחִיל לְהוֹפִיעַ אוֹ לְהִתְפַּתֵּחַ."
+    },
+    {
+      "id": "C-q22",
+      "word": "ecosystem",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מַעֲרֶכֶת אֵקוֹלוֹגִית / סְבִיבָה”?",
+      "options": [
+        "ecosystem",
+        "navigate",
+        "evolving",
+        "reliance"
+      ],
+      "correct_answer": "ecosystem",
+      "explanation_hebrew": "המילה “ecosystem” פירושה מַעֲרֶכֶת אֵקוֹלוֹגִית / סְבִיבָה – רֶשֶׁת שֶׁל גּוֹרְמִים הַקְּשׁוּרִים זֶה בָּזֶה."
+    },
+    {
+      "id": "C-q23",
+      "word": "evolving",
+      "type": "english_to_hebrew",
+      "question": "What does “evolving” mean?",
+      "options": [
+        "מִתְפַּתֵּחַ",
+        "לְנַהֵל / לְנַווֵּט",
+        "אִיּוּמִים",
+        "הִסְתַּמְּכוּת"
+      ],
+      "correct_answer": "מִתְפַּתֵּחַ",
+      "explanation_hebrew": "“evolving” פירושו מִתְפַּתֵּחַ – מִשְׁתַּנֶּה בְּהַדְרָגָה."
+    },
+    {
+      "id": "C-q24",
+      "word": "navigate",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “לְנַהֵל / לְנַווֵּט”?",
+      "options": [
+        "navigate",
+        "reliance",
+        "threats",
+        "scams"
+      ],
+      "correct_answer": "navigate",
+      "explanation_hebrew": "המילה “navigate” פירושה לְנַהֵל / לְנַווֵּט – לְהִתְמוֹדֵד עִם מַצָּב מוּרְכָּב."
+    },
+    {
+      "id": "C-q25",
+      "word": "reliance",
+      "type": "english_to_hebrew",
+      "question": "What does “reliance” mean?",
+      "options": [
+        "הוֹנָאוֹת",
+        "עֲמִיתִים",
+        "הִסְתַּמְּכוּת",
+        "אִיּוּמִים"
+      ],
+      "correct_answer": "הִסְתַּמְּכוּת",
+      "explanation_hebrew": "“reliance” פירושו הִסְתַּמְּכוּת – תְּלוּת בְּמַשֶּׁהוּ."
+    }
+  ]
+}
