@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "id": "B",
   "level": "B",
   "level_label": "B — Intermediate English",
-  "title": "Canada’s former Prime Minister Paul Martin dies aged 88",
+  "title": "UK electric vehicle sales target to be cut by government",
   "source": "BBC",
-  "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o",
-  "published_at": "2026-12-14T01:08:02+00:00",
-  "age_hours_at_selection": 1.09,
-  "word_count": 806,
-  "generated_at": "2026-12-14T02:13:10.505373+00:00",
-  "difficulty_reason": "A political obituary with moderately long sentences and some fiscal and political vocabulary; needs light background knowledge of government and finance.",
+  "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o",
+  "published_at": "2026-12-14T22:02:39+00:00",
+  "age_hours_at_selection": 4.19,
+  "word_count": 674,
+  "generated_at": "2026-12-15T02:13:57.096156+00:00",
+  "difficulty_reason": "Moderate-length policy story with some longer sentences and B1/B2/C1 vocabulary; assumes a little background on UK politics and climate targets.",
   "settings": {
     "source_mode": "BBC-only",
     "freshness_limit_hours": 12.0,
@@ -20,581 +20,581 @@
   },
   "words": [
     {
-      "word": "profound",
-      "lemma": "profound",
+      "word": "significantly",
+      "lemma": "significantly",
+      "level": "B2",
+      "hebrew": "באופן ניכר, הרבה",
+      "explanation_hebrew": "באופן ניכר, הרבה",
+      "pronunciation_hebrew": "סִיגְנִיפִיקֶנְטְלִי",
+      "example": "Sales dropped significantly last year."
+    },
+    {
+      "word": "mandate",
+      "lemma": "mandate",
       "level": "C1",
-      "hebrew": "עָמוֹק",
-      "explanation_hebrew": "רַב מַשְׁמָעוּת אוֹ עֹמֶק",
-      "pronunciation_hebrew": "פְּרוֹפַאוּנְד",
-      "example": "He had a profound love for his country."
+      "hebrew": "הוראה מחייבת, סמכות",
+      "explanation_hebrew": "הוראה מחייבת, סמכות",
+      "pronunciation_hebrew": "מַנְדֵייט",
+      "example": "The law gives them a clear mandate."
     },
     {
-      "word": "convinced",
-      "lemma": "convince",
+      "word": "ambitious",
+      "lemma": "ambitious",
       "level": "B2",
-      "hebrew": "מְשׁוּכְנָע",
-      "explanation_hebrew": "בָּטוּחַ לַחֲלוּטִין בְּמַשֶּׁהוּ",
-      "pronunciation_hebrew": "קוֹנְווִינְסְט",
-      "example": "He was convinced that politics could change things."
+      "hebrew": "שאפתני, מכוון גבוה",
+      "explanation_hebrew": "שאפתני, מכוון גבוה",
+      "pronunciation_hebrew": "אַמְבִּישֶס",
+      "example": "It is an ambitious plan."
     },
     {
-      "word": "devoted",
-      "lemma": "devoted",
-      "level": "B2",
-      "hebrew": "מָסוּר",
-      "explanation_hebrew": "נֶאֱמָן וּמְחוּיָּב מְאוֹד",
-      "pronunciation_hebrew": "דִּיבוֹטֶד",
-      "example": "He was devoted to public service."
-    },
-    {
-      "word": "extraordinary",
-      "lemma": "extraordinary",
-      "level": "B2",
-      "hebrew": "יוֹצֵא דֹּפֶן",
-      "explanation_hebrew": "לֹא רָגִיל וּמַרְשִׁים מְאוֹד",
-      "pronunciation_hebrew": "אֶקְסְטְרוֹרְדִינֶרִי",
-      "example": "He left an extraordinary legacy."
-    },
-    {
-      "word": "legacy",
-      "lemma": "legacy",
-      "level": "B2",
-      "hebrew": "מוֹרֶשֶׁת",
-      "explanation_hebrew": "מַה שֶּׁאָדָם מַשְׁאִיר אַחֲרָיו",
-      "pronunciation_hebrew": "לֶגֶסִי",
-      "example": "His legacy will inspire future generations."
-    },
-    {
-      "word": "indigenous",
-      "lemma": "indigenous",
+      "word": "materialise",
+      "lemma": "materialise",
       "level": "C1",
-      "hebrew": "יְלִידִי",
-      "explanation_hebrew": "שַׁיָּיךְ לְעַם הַמְּקוֹרִי שֶׁל מָקוֹם",
-      "pronunciation_hebrew": "אִינְדִיגֶ'נֶס",
-      "example": "He worked on indigenous issues."
+      "hebrew": "להתממש, לקרות בפועל",
+      "explanation_hebrew": "להתממש, לקרות בפועל",
+      "pronunciation_hebrew": "מֶטִירְיאָלַייז",
+      "example": "The expected profits did not materialise."
     },
     {
-      "word": "eliminating",
-      "lemma": "eliminate",
+      "word": "phased",
+      "lemma": "phase",
       "level": "B2",
-      "hebrew": "חִיסּוּל / בִּיטּוּל",
-      "explanation_hebrew": "הֲסָרָה מְלֵאָה שֶׁל מַשֶּׁהוּ",
-      "pronunciation_hebrew": "אִילִימִינֵייטִינְג",
-      "example": "He is credited for eliminating the deficit."
+      "hebrew": "הוצא בהדרגה (phased out)",
+      "explanation_hebrew": "הוצא בהדרגה (phased out)",
+      "pronunciation_hebrew": "פֵייזְד",
+      "example": "Old machines were phased out slowly."
     },
     {
-      "word": "deficit",
-      "lemma": "deficit",
-      "level": "C1",
-      "hebrew": "גֵּרָעוֹן",
-      "explanation_hebrew": "מַצָּב שֶׁבּוֹ הַהוֹצָאוֹת עוֹלוֹת עַל הַהַכְנָסוֹת",
-      "pronunciation_hebrew": "דֶפִיסִיט",
-      "example": "The federal deficit was finally removed."
-    },
-    {
-      "word": "surplus",
-      "lemma": "surplus",
-      "level": "C1",
-      "hebrew": "עוֹדֵף",
-      "explanation_hebrew": "יוֹתֵר כֶּסֶף מִמַּה שֶּׁצָּרִיךְ",
-      "pronunciation_hebrew": "סֶרְפְּלַס",
-      "example": "He created a budget surplus."
-    },
-    {
-      "word": "fiscal",
-      "lemma": "fiscal",
-      "level": "C1",
-      "hebrew": "פִיסְקָלִי / תַּקְצִיבִי",
-      "explanation_hebrew": "קָשׁוּר לְכַסְפֵי מֶמְשָׁלָה וּמִסִּים",
-      "pronunciation_hebrew": "פִיסְקַל",
-      "example": "As a fiscal conservative he cut spending."
-    },
-    {
-      "word": "minority",
-      "lemma": "minority",
+      "word": "hybrids",
+      "lemma": "hybrid",
       "level": "B2",
-      "hebrew": "מִיעוּט",
-      "explanation_hebrew": "פָּחוֹת מֵהַמַּחֲצִית",
-      "pronunciation_hebrew": "מַיְנוֹרִיטִי",
-      "example": "He led a minority government."
+      "hebrew": "כלי רכב משולבים (היברידיים)",
+      "explanation_hebrew": "כלי רכב משולבים (היברידיים)",
+      "pronunciation_hebrew": "הַייבְּרִידְז",
+      "example": "Hybrids use both petrol and electricity."
     },
     {
-      "word": "inheritance",
-      "lemma": "inheritance",
+      "word": "transition",
+      "lemma": "transition",
       "level": "B2",
-      "hebrew": "יְרוּשָּׁה",
-      "explanation_hebrew": "מַה שֶּׁמַּעֲבִירִים לַדּוֹר הַבָּא",
-      "pronunciation_hebrew": "אִינְהֶרִיטֶנְס",
-      "example": "We are the stewards of that inheritance."
+      "hebrew": "מעבר ממצב אחד לאחר",
+      "explanation_hebrew": "מעבר ממצב אחד לאחר",
+      "pronunciation_hebrew": "טְרַנְזִישֶן",
+      "example": "The transition to clean energy is slow."
     },
     {
-      "word": "permanent",
-      "lemma": "permanent",
-      "level": "B1",
-      "hebrew": "קָבוּעַ",
-      "explanation_hebrew": "נִמְשָׁךְ לָעַד וְלֹא זְמַנִּי",
-      "pronunciation_hebrew": "פֶּרְמָנֶנְט",
-      "example": "He gave cities a permanent share of tax."
-    },
-    {
-      "word": "revenues",
-      "lemma": "revenue",
-      "level": "C1",
-      "hebrew": "הַכְנָסוֹת",
-      "explanation_hebrew": "כְּסָפִים שֶׁמִּתְקַבְּלִים, לָרוֹב מִמִּסִּים",
-      "pronunciation_hebrew": "רֶבֶנְיוּז",
-      "example": "He shared fuel tax revenues with cities."
-    },
-    {
-      "word": "equality",
-      "lemma": "equality",
+      "word": "debated",
+      "lemma": "debate",
       "level": "B2",
-      "hebrew": "שִׁוְיוֹן",
-      "explanation_hebrew": "מַצָּב שֶׁל זְכוּיוֹת שָׁווֹת",
-      "pronunciation_hebrew": "אִיקְווֹלִיטִי",
-      "example": "The law extended equality to all couples."
+      "hebrew": "נידון, נתון לוויכוח",
+      "explanation_hebrew": "נידון, נתון לוויכוח",
+      "pronunciation_hebrew": "דִיבֵּייטֶד",
+      "example": "The issue was hotly debated."
     },
     {
-      "word": "magnate",
-      "lemma": "magnate",
+      "word": "recused",
+      "lemma": "recuse",
       "level": "C2",
-      "hebrew": "אֵיל הוֹן",
-      "explanation_hebrew": "אָדָם עָשִׁיר וְרַב הַשְׁפָּעָה בְּעֵסֶק",
-      "pronunciation_hebrew": "מַגְנֵט",
-      "example": "He became a shipping magnate."
+      "hebrew": "פסל את עצמו (מהחלטה)",
+      "explanation_hebrew": "פסל את עצמו (מהחלטה)",
+      "pronunciation_hebrew": "רִיקְיוּזְד",
+      "example": "The judge recused himself from the case."
     },
     {
-      "word": "landslide",
-      "lemma": "landslide",
-      "level": "C1",
-      "hebrew": "נִצָּחוֹן מוֹחֵץ",
-      "explanation_hebrew": "נִצָּחוֹן גָּדוֹל מְאוֹד בִּבְחִירוֹת",
-      "pronunciation_hebrew": "לֵנְדְסְלַייד",
-      "example": "The party won a landslide victory."
-    },
-    {
-      "word": "acumen",
-      "lemma": "acumen",
-      "level": "C2",
-      "hebrew": "חֲרִיפוּת / כִּשָּׁרוֹן",
-      "explanation_hebrew": "יְכוֹלֶת לְהָבִין וְלִשְׁפּוֹט הֵיטֵב",
-      "pronunciation_hebrew": "אַקְיוּמֶן",
-      "example": "His financial acumen balanced the books."
-    },
-    {
-      "word": "consecutive",
-      "lemma": "consecutive",
-      "level": "C1",
-      "hebrew": "רְצוּפִים",
-      "explanation_hebrew": "בָּאִים זֶה אַחַר זֶה לְלֹא הַפְסָקָה",
-      "pronunciation_hebrew": "קוֹנְסֶקְיוּטִיב",
-      "example": "He delivered five consecutive surpluses."
-    },
-    {
-      "word": "strengthened",
-      "lemma": "strengthen",
+      "word": "overseen",
+      "lemma": "oversee",
       "level": "B2",
-      "hebrew": "חִיזֵּק",
-      "explanation_hebrew": "עָשָׂה חָזָק יוֹתֵר",
-      "pronunciation_hebrew": "סְטְרֶנְגְתֶנְד",
-      "example": "He strengthened the financial rules."
+      "hebrew": "מנוהל, מפוקח",
+      "explanation_hebrew": "מנוהל, מפוקח",
+      "pronunciation_hebrew": "אוֹבֶרְסִין",
+      "example": "The project is overseen by a manager."
     },
     {
-      "word": "sacked",
-      "lemma": "sack",
-      "level": "B2",
-      "hebrew": "פוּטַּר",
-      "explanation_hebrew": "הוֹרַד מִתַּפְקִידוֹ",
-      "pronunciation_hebrew": "סֵקְט",
-      "example": "He was sacked after a leadership campaign."
-    },
-    {
-      "word": "ascended",
-      "lemma": "ascend",
+      "word": "dismay",
+      "lemma": "dismay",
       "level": "C1",
-      "hebrew": "עָלָה לְשִׁלְטוֹן",
-      "explanation_hebrew": "הִגִּיעַ לְתַפְקִיד גָּבוֹהַּ",
-      "pronunciation_hebrew": "אַסֶנְדֶד",
-      "example": "He ascended to the premiership."
+      "hebrew": "אכזבה, מורת רוח",
+      "explanation_hebrew": "אכזבה, מורת רוח",
+      "pronunciation_hebrew": "דִיסְמֵיי",
+      "example": "To her dismay, the train was late."
     },
     {
-      "word": "plagued",
-      "lemma": "plague",
+      "word": "crucial",
+      "lemma": "crucial",
+      "level": "B2",
+      "hebrew": "חיוני, חשוב מאוד",
+      "explanation_hebrew": "חיוני, חשוב מאוד",
+      "pronunciation_hebrew": "קְרוּשֶל",
+      "example": "Water is crucial for life."
+    },
+    {
+      "word": "emissions",
+      "lemma": "emission",
+      "level": "B2",
+      "hebrew": "פליטות (גזים)",
+      "explanation_hebrew": "פליטות (גזים)",
+      "pronunciation_hebrew": "אִימִישֶנְז",
+      "example": "Cars produce harmful emissions."
+    },
+    {
+      "word": "opposed",
+      "lemma": "oppose",
+      "level": "B2",
+      "hebrew": "מתנגד, נגד",
+      "explanation_hebrew": "מתנגד, נגד",
+      "pronunciation_hebrew": "אוֹפּוֹזְד",
+      "example": "Many people opposed the new tax."
+    },
+    {
+      "word": "devolved",
+      "lemma": "devolve",
       "level": "C1",
-      "hebrew": "פָּקַד / הִטְרִיד",
-      "explanation_hebrew": "הִפְרִיעַ שׁוּב וָשׁוּב",
-      "pronunciation_hebrew": "פְּלֵייגְד",
-      "example": "He was plagued by a scandal."
+      "hebrew": "ממשלות אזוריות בעלות סמכות עצמאית",
+      "explanation_hebrew": "ממשלות אזוריות בעלות סמכות עצמאית",
+      "pronunciation_hebrew": "דִיבוֹלְבְד",
+      "example": "Health is run by the devolved governments."
     },
     {
-      "word": "corruption",
-      "lemma": "corruption",
-      "level": "B2",
-      "hebrew": "שְׁחִיתוּת",
-      "explanation_hebrew": "שִׁמּוּשׁ לֹא יָשָׁר בְּכֹחַ אוֹ כֶּסֶף",
-      "pronunciation_hebrew": "קוֹרַפְּשֶׁן",
-      "example": "A corruption scandal hurt his party."
+      "word": "pushback",
+      "lemma": "pushback",
+      "level": "C1",
+      "hebrew": "התנגדות, התרעמות",
+      "explanation_hebrew": "התנגדות, התרעמות",
+      "pronunciation_hebrew": "פּוּשְבֵּק",
+      "example": "The plan faced strong pushback."
     },
     {
-      "word": "remarkable",
-      "lemma": "remarkable",
+      "word": "tension",
+      "lemma": "tension",
       "level": "B2",
-      "hebrew": "יוֹצֵא מִן הַכְּלָל",
-      "explanation_hebrew": "רָאוּי לִתְשׂוּמֶת לֵב בִּגְלַל אֵיכוּתוֹ",
-      "pronunciation_hebrew": "רִימַארְקֶבְּל",
-      "example": "He led a remarkable life."
+      "hebrew": "מתח, חיכוך",
+      "explanation_hebrew": "מתח, חיכוך",
+      "pronunciation_hebrew": "טֶנְשֶן",
+      "example": "There is tension between the two countries."
+    },
+    {
+      "word": "automotive",
+      "lemma": "automotive",
+      "level": "C1",
+      "hebrew": "הקשור לתעשיית הרכב",
+      "explanation_hebrew": "הקשור לתעשיית הרכב",
+      "pronunciation_hebrew": "אוֹטוֹמוֹטִיב",
+      "example": "He works in the automotive industry."
+    },
+    {
+      "word": "justify",
+      "lemma": "justify",
+      "level": "B2",
+      "hebrew": "להצדיק, לתת סיבה טובה",
+      "explanation_hebrew": "להצדיק, לתת סיבה טובה",
+      "pronunciation_hebrew": "גַ'סְטִיפַיי",
+      "example": "Nothing can justify such cruelty."
+    },
+    {
+      "word": "suppliers",
+      "lemma": "supplier",
+      "level": "B2",
+      "hebrew": "ספקים",
+      "explanation_hebrew": "ספקים",
+      "pronunciation_hebrew": "סַפְּלַייֶרְז",
+      "example": "The factory depends on local suppliers."
+    },
+    {
+      "word": "consultation",
+      "lemma": "consultation",
+      "level": "B2",
+      "hebrew": "התייעצות, שיתוף ציבור",
+      "explanation_hebrew": "התייעצות, שיתוף ציבור",
+      "pronunciation_hebrew": "קוֹנְסַלְטֵיישֶן",
+      "example": "The government held a public consultation."
+    },
+    {
+      "word": "pragmatic",
+      "lemma": "pragmatic",
+      "level": "C1",
+      "hebrew": "מעשי, ענייני",
+      "explanation_hebrew": "מעשי, ענייני",
+      "pronunciation_hebrew": "פְּרַגְמַטִיק",
+      "example": "We need a pragmatic solution."
+    },
+    {
+      "word": "trajectory",
+      "lemma": "trajectory",
+      "level": "C1",
+      "hebrew": "מסלול, כיוון התפתחות",
+      "explanation_hebrew": "מסלול, כיוון התפתחות",
+      "pronunciation_hebrew": "טְרַגֶ'קְטוֹרִי",
+      "example": "The company is on an upward trajectory."
+    },
+    {
+      "word": "certainty",
+      "lemma": "certainty",
+      "level": "B2",
+      "hebrew": "ודאות, ביטחון",
+      "explanation_hebrew": "ודאות, ביטחון",
+      "pronunciation_hebrew": "סֶרְטֶנְטִי",
+      "example": "There is no certainty about the result."
+    },
+    {
+      "word": "safeguard",
+      "lemma": "safeguard",
+      "level": "C1",
+      "hebrew": "להגן, לשמור על",
+      "explanation_hebrew": "להגן, לשמור על",
+      "pronunciation_hebrew": "סֵייפְגַארְד",
+      "example": "Laws safeguard workers' rights."
     }
   ],
   "quiz": [
     {
       "id": "B-q1",
-      "word": "profound",
+      "word": "significantly",
       "type": "english_to_hebrew",
-      "question": "What does “profound” mean?",
+      "question": "What does “significantly” mean?",
       "options": [
-        "יוֹצֵא דֹּפֶן",
-        "מָסוּר",
-        "עָמוֹק",
-        "מְשׁוּכְנָע"
+        "לְהִתְמַמֵּשׁ",
+        "הוֹרָאָה מְחַיֶּבֶת",
+        "שַׁאַפְתָנִי",
+        "בְּאֹפֶן נִכָּר"
       ],
-      "correct_answer": "עָמוֹק",
-      "explanation_hebrew": "“profound” פירושו עָמוֹק – רַב מַשְׁמָעוּת אוֹ עֹמֶק."
+      "correct_answer": "בְּאֹפֶן נִכָּר",
+      "explanation_hebrew": "“significantly” פירושו בְּאֹפֶן נִכָּר."
     },
     {
       "id": "B-q2",
-      "word": "convinced",
+      "word": "mandate",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “מְשׁוּכְנָע”?",
+      "question": "איזו מילה באנגלית משמעותה “הוֹרָאָה מְחַיֶּבֶת”?",
       "options": [
-        "extraordinary",
-        "convinced",
-        "legacy",
-        "devoted"
+        "ambitious",
+        "phased",
+        "materialise",
+        "mandate"
       ],
-      "correct_answer": "convinced",
-      "explanation_hebrew": "המילה “convinced” פירושה מְשׁוּכְנָע – בָּטוּחַ לַחֲלוּטִין בְּמַשֶּׁהוּ."
+      "correct_answer": "mandate",
+      "explanation_hebrew": "המילה “mandate” פירושה הוֹרָאָה מְחַיֶּבֶת."
     },
     {
       "id": "B-q3",
-      "word": "devoted",
+      "word": "ambitious",
       "type": "english_to_hebrew",
-      "question": "What does “devoted” mean?",
+      "question": "What does “ambitious” mean?",
       "options": [
-        "מָסוּר",
-        "מוֹרֶשֶׁת",
-        "יוֹצֵא דֹּפֶן",
-        "יְלִידִי"
+        "שַׁאַפְתָנִי",
+        "הוּצָא בְּהַדְרָגָה",
+        "רֶכֶב הִיבְּרִידִי",
+        "לְהִתְמַמֵּשׁ"
       ],
-      "correct_answer": "מָסוּר",
-      "explanation_hebrew": "“devoted” פירושו מָסוּר – נֶאֱמָן וּמְחוּיָּב מְאוֹד."
+      "correct_answer": "שַׁאַפְתָנִי",
+      "explanation_hebrew": "“ambitious” פירושו שַׁאַפְתָנִי."
     },
     {
       "id": "B-q4",
-      "word": "extraordinary",
+      "word": "materialise",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “יוֹצֵא דֹּפֶן”?",
+      "question": "איזו מילה באנגלית משמעותה “לְהִתְמַמֵּשׁ”?",
       "options": [
-        "eliminating",
-        "indigenous",
-        "legacy",
-        "extraordinary"
+        "hybrids",
+        "phased",
+        "materialise",
+        "transition"
       ],
-      "correct_answer": "extraordinary",
-      "explanation_hebrew": "המילה “extraordinary” פירושה יוֹצֵא דֹּפֶן – לֹא רָגִיל וּמַרְשִׁים מְאוֹד."
+      "correct_answer": "materialise",
+      "explanation_hebrew": "המילה “materialise” פירושה לְהִתְמַמֵּשׁ."
     },
     {
       "id": "B-q5",
-      "word": "legacy",
+      "word": "phased",
       "type": "english_to_hebrew",
-      "question": "What does “legacy” mean?",
+      "question": "What does “phased” mean?",
       "options": [
-        "יְלִידִי",
-        "גֵּרָעוֹן",
-        "חִיסּוּל / בִּיטּוּל",
-        "מוֹרֶשֶׁת"
+        "הוּצָא בְּהַדְרָגָה",
+        "מַעֲבָר",
+        "רֶכֶב הִיבְּרִידִי",
+        "שָׁנוּי בְּמַחֲלֹקֶת"
       ],
-      "correct_answer": "מוֹרֶשֶׁת",
-      "explanation_hebrew": "“legacy” פירושו מוֹרֶשֶׁת – מַה שֶּׁאָדָם מַשְׁאִיר אַחֲרָיו."
+      "correct_answer": "הוּצָא בְּהַדְרָגָה",
+      "explanation_hebrew": "“phased” פירושו הוּצָא בְּהַדְרָגָה."
     },
     {
       "id": "B-q6",
-      "word": "indigenous",
+      "word": "hybrids",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “יְלִידִי”?",
+      "question": "איזו מילה באנגלית משמעותה “רֶכֶב הִיבְּרִידִי”?",
       "options": [
-        "indigenous",
-        "deficit",
-        "surplus",
-        "eliminating"
+        "debated",
+        "hybrids",
+        "recused",
+        "transition"
       ],
-      "correct_answer": "indigenous",
-      "explanation_hebrew": "המילה “indigenous” פירושה יְלִידִי – שַׁיָּיךְ לְעַם הַמְּקוֹרִי שֶׁל מָקוֹם."
+      "correct_answer": "hybrids",
+      "explanation_hebrew": "המילה “hybrids” פירושה רֶכֶב הִיבְּרִידִי."
     },
     {
       "id": "B-q7",
-      "word": "eliminating",
+      "word": "transition",
       "type": "english_to_hebrew",
-      "question": "What does “eliminating” mean?",
+      "question": "What does “transition” mean?",
       "options": [
-        "עוֹדֵף",
-        "גֵּרָעוֹן",
-        "חִיסּוּל / בִּיטּוּל",
-        "פִיסְקָלִי / תַּקְצִיבִי"
+        "מְפֻקָּח",
+        "שָׁנוּי בְּמַחֲלֹקֶת",
+        "פָּסַל אֶת עַצְמוֹ",
+        "מַעֲבָר"
       ],
-      "correct_answer": "חִיסּוּל / בִּיטּוּל",
-      "explanation_hebrew": "“eliminating” פירושו חִיסּוּל / בִּיטּוּל – הֲסָרָה מְלֵאָה שֶׁל מַשֶּׁהוּ."
+      "correct_answer": "מַעֲבָר",
+      "explanation_hebrew": "“transition” פירושו מַעֲבָר."
     },
     {
       "id": "B-q8",
-      "word": "deficit",
+      "word": "debated",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “גֵּרָעוֹן”?",
+      "question": "איזו מילה באנגלית משמעותה “שָׁנוּי בְּמַחֲלֹקֶת”?",
       "options": [
-        "deficit",
-        "fiscal",
-        "minority",
-        "surplus"
+        "recused",
+        "debated",
+        "overseen",
+        "dismay"
       ],
-      "correct_answer": "deficit",
-      "explanation_hebrew": "המילה “deficit” פירושה גֵּרָעוֹן – מַצָּב שֶׁבּוֹ הַהוֹצָאוֹת עוֹלוֹת עַל הַהַכְנָסוֹת."
+      "correct_answer": "debated",
+      "explanation_hebrew": "המילה “debated” פירושה שָׁנוּי בְּמַחֲלֹקֶת."
     },
     {
       "id": "B-q9",
-      "word": "surplus",
+      "word": "recused",
       "type": "english_to_hebrew",
-      "question": "What does “surplus” mean?",
+      "question": "What does “recused” mean?",
       "options": [
-        "פִיסְקָלִי / תַּקְצִיבִי",
-        "עוֹדֵף",
-        "יְרוּשָּׁה",
-        "מִיעוּט"
+        "אַכְזָבָה",
+        "מְפֻקָּח",
+        "פָּסַל אֶת עַצְמוֹ",
+        "חִיּוּנִי"
       ],
-      "correct_answer": "עוֹדֵף",
-      "explanation_hebrew": "“surplus” פירושו עוֹדֵף – יוֹתֵר כֶּסֶף מִמַּה שֶּׁצָּרִיךְ."
+      "correct_answer": "פָּסַל אֶת עַצְמוֹ",
+      "explanation_hebrew": "“recused” פירושו פָּסַל אֶת עַצְמוֹ."
     },
     {
       "id": "B-q10",
-      "word": "fiscal",
+      "word": "overseen",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “פִיסְקָלִי / תַּקְצִיבִי”?",
+      "question": "איזו מילה באנגלית משמעותה “מְפֻקָּח”?",
       "options": [
-        "minority",
-        "permanent",
-        "inheritance",
-        "fiscal"
+        "crucial",
+        "emissions",
+        "overseen",
+        "dismay"
       ],
-      "correct_answer": "fiscal",
-      "explanation_hebrew": "המילה “fiscal” פירושה פִיסְקָלִי / תַּקְצִיבִי – קָשׁוּר לְכַסְפֵי מֶמְשָׁלָה וּמִסִּים."
+      "correct_answer": "overseen",
+      "explanation_hebrew": "המילה “overseen” פירושה מְפֻקָּח."
     },
     {
       "id": "B-q11",
-      "word": "minority",
+      "word": "dismay",
       "type": "english_to_hebrew",
-      "question": "What does “minority” mean?",
+      "question": "What does “dismay” mean?",
       "options": [
-        "קָבוּעַ",
-        "הַכְנָסוֹת",
-        "מִיעוּט",
-        "יְרוּשָּׁה"
+        "אַכְזָבָה",
+        "מִתְנַגֵּד",
+        "פְּלִיטוֹת",
+        "חִיּוּנִי"
       ],
-      "correct_answer": "מִיעוּט",
-      "explanation_hebrew": "“minority” פירושו מִיעוּט – פָּחוֹת מֵהַמַּחֲצִית."
+      "correct_answer": "אַכְזָבָה",
+      "explanation_hebrew": "“dismay” פירושו אַכְזָבָה."
     },
     {
       "id": "B-q12",
-      "word": "inheritance",
+      "word": "crucial",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “יְרוּשָּׁה”?",
+      "question": "איזו מילה באנגלית משמעותה “חִיּוּנִי”?",
       "options": [
-        "permanent",
-        "revenues",
-        "inheritance",
-        "equality"
+        "crucial",
+        "devolved",
+        "emissions",
+        "opposed"
       ],
-      "correct_answer": "inheritance",
-      "explanation_hebrew": "המילה “inheritance” פירושה יְרוּשָּׁה – מַה שֶּׁמַּעֲבִירִים לַדּוֹר הַבָּא."
+      "correct_answer": "crucial",
+      "explanation_hebrew": "המילה “crucial” פירושה חִיּוּנִי."
     },
     {
       "id": "B-q13",
-      "word": "permanent",
+      "word": "emissions",
       "type": "english_to_hebrew",
-      "question": "What does “permanent” mean?",
+      "question": "What does “emissions” mean?",
       "options": [
-        "הַכְנָסוֹת",
-        "שִׁוְיוֹן",
-        "קָבוּעַ",
-        "אֵיל הוֹן"
+        "הִתְנַגְּדוּת",
+        "פְּלִיטוֹת",
+        "מִתְנַגֵּד",
+        "אֲזוֹרִי עַצְמָאִי"
       ],
-      "correct_answer": "קָבוּעַ",
-      "explanation_hebrew": "“permanent” פירושו קָבוּעַ – נִמְשָׁךְ לָעַד וְלֹא זְמַנִּי."
+      "correct_answer": "פְּלִיטוֹת",
+      "explanation_hebrew": "“emissions” פירושו פְּלִיטוֹת."
     },
     {
       "id": "B-q14",
-      "word": "revenues",
+      "word": "opposed",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “הַכְנָסוֹת”?",
+      "question": "איזו מילה באנגלית משמעותה “מִתְנַגֵּד”?",
       "options": [
-        "landslide",
-        "equality",
-        "magnate",
-        "revenues"
+        "tension",
+        "devolved",
+        "opposed",
+        "pushback"
       ],
-      "correct_answer": "revenues",
-      "explanation_hebrew": "המילה “revenues” פירושה הַכְנָסוֹת – כְּסָפִים שֶׁמִּתְקַבְּלִים, לָרוֹב מִמִּסִּים."
+      "correct_answer": "opposed",
+      "explanation_hebrew": "המילה “opposed” פירושה מִתְנַגֵּד."
     },
     {
       "id": "B-q15",
-      "word": "equality",
+      "word": "devolved",
       "type": "english_to_hebrew",
-      "question": "What does “equality” mean?",
+      "question": "What does “devolved” mean?",
       "options": [
-        "חֲרִיפוּת / כִּשָּׁרוֹן",
-        "אֵיל הוֹן",
-        "נִצָּחוֹן מוֹחֵץ",
-        "שִׁוְיוֹן"
+        "הִתְנַגְּדוּת",
+        "אֲזוֹרִי עַצְמָאִי",
+        "שֶׁל תַּעֲשִׂיַּת הָרֶכֶב",
+        "מֶתַח"
       ],
-      "correct_answer": "שִׁוְיוֹן",
-      "explanation_hebrew": "“equality” פירושו שִׁוְיוֹן – מַצָּב שֶׁל זְכוּיוֹת שָׁווֹת."
+      "correct_answer": "אֲזוֹרִי עַצְמָאִי",
+      "explanation_hebrew": "“devolved” פירושו אֲזוֹרִי עַצְמָאִי."
     },
     {
       "id": "B-q16",
-      "word": "magnate",
+      "word": "pushback",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “אֵיל הוֹן”?",
+      "question": "איזו מילה באנגלית משמעותה “הִתְנַגְּדוּת”?",
       "options": [
-        "acumen",
-        "consecutive",
-        "magnate",
-        "landslide"
+        "automotive",
+        "tension",
+        "pushback",
+        "justify"
       ],
-      "correct_answer": "magnate",
-      "explanation_hebrew": "המילה “magnate” פירושה אֵיל הוֹן – אָדָם עָשִׁיר וְרַב הַשְׁפָּעָה בְּעֵסֶק."
+      "correct_answer": "pushback",
+      "explanation_hebrew": "המילה “pushback” פירושה הִתְנַגְּדוּת."
     },
     {
       "id": "B-q17",
-      "word": "landslide",
+      "word": "tension",
       "type": "english_to_hebrew",
-      "question": "What does “landslide” mean?",
+      "question": "What does “tension” mean?",
       "options": [
-        "חֲרִיפוּת / כִּשָּׁרוֹן",
-        "רְצוּפִים",
-        "חִיזֵּק",
-        "נִצָּחוֹן מוֹחֵץ"
+        "לְהַצְדִּיק",
+        "מֶתַח",
+        "סַפָּקִים",
+        "שֶׁל תַּעֲשִׂיַּת הָרֶכֶב"
       ],
-      "correct_answer": "נִצָּחוֹן מוֹחֵץ",
-      "explanation_hebrew": "“landslide” פירושו נִצָּחוֹן מוֹחֵץ – נִצָּחוֹן גָּדוֹל מְאוֹד בִּבְחִירוֹת."
+      "correct_answer": "מֶתַח",
+      "explanation_hebrew": "“tension” פירושו מֶתַח."
     },
     {
       "id": "B-q18",
-      "word": "acumen",
+      "word": "automotive",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “חֲרִיפוּת / כִּשָּׁרוֹן”?",
+      "question": "איזו מילה באנגלית משמעותה “שֶׁל תַּעֲשִׂיַּת הָרֶכֶב”?",
       "options": [
-        "strengthened",
-        "sacked",
-        "consecutive",
-        "acumen"
+        "justify",
+        "consultation",
+        "automotive",
+        "suppliers"
       ],
-      "correct_answer": "acumen",
-      "explanation_hebrew": "המילה “acumen” פירושה חֲרִיפוּת / כִּשָּׁרוֹן – יְכוֹלֶת לְהָבִין וְלִשְׁפּוֹט הֵיטֵב."
+      "correct_answer": "automotive",
+      "explanation_hebrew": "המילה “automotive” פירושה שֶׁל תַּעֲשִׂיַּת הָרֶכֶב."
     },
     {
       "id": "B-q19",
-      "word": "consecutive",
+      "word": "justify",
       "type": "english_to_hebrew",
-      "question": "What does “consecutive” mean?",
+      "question": "What does “justify” mean?",
       "options": [
-        "חִיזֵּק",
-        "רְצוּפִים",
-        "פוּטַּר",
-        "עָלָה לְשִׁלְטוֹן"
+        "לְהַצְדִּיק",
+        "הִתְיַעֲצוּת",
+        "מַעֲשִׂי",
+        "סַפָּקִים"
       ],
-      "correct_answer": "רְצוּפִים",
-      "explanation_hebrew": "“consecutive” פירושו רְצוּפִים – בָּאִים זֶה אַחַר זֶה לְלֹא הַפְסָקָה."
+      "correct_answer": "לְהַצְדִּיק",
+      "explanation_hebrew": "“justify” פירושו לְהַצְדִּיק."
     },
     {
       "id": "B-q20",
-      "word": "strengthened",
+      "word": "suppliers",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “חִיזֵּק”?",
+      "question": "איזו מילה באנגלית משמעותה “סַפָּקִים”?",
       "options": [
-        "ascended",
-        "plagued",
-        "strengthened",
-        "sacked"
+        "trajectory",
+        "pragmatic",
+        "suppliers",
+        "consultation"
       ],
-      "correct_answer": "strengthened",
-      "explanation_hebrew": "המילה “strengthened” פירושה חִיזֵּק – עָשָׂה חָזָק יוֹתֵר."
+      "correct_answer": "suppliers",
+      "explanation_hebrew": "המילה “suppliers” פירושה סַפָּקִים."
     },
     {
       "id": "B-q21",
-      "word": "sacked",
+      "word": "consultation",
       "type": "english_to_hebrew",
-      "question": "What does “sacked” mean?",
+      "question": "What does “consultation” mean?",
       "options": [
-        "פוּטַּר",
-        "פָּקַד / הִטְרִיד",
-        "עָלָה לְשִׁלְטוֹן",
-        "שְׁחִיתוּת"
+        "וַדָּאוּת",
+        "הִתְיַעֲצוּת",
+        "מַעֲשִׂי",
+        "מְגַמָּה"
       ],
-      "correct_answer": "פוּטַּר",
-      "explanation_hebrew": "“sacked” פירושו פוּטַּר – הוֹרַד מִתַּפְקִידוֹ."
+      "correct_answer": "הִתְיַעֲצוּת",
+      "explanation_hebrew": "“consultation” פירושו הִתְיַעֲצוּת."
     },
     {
       "id": "B-q22",
-      "word": "ascended",
+      "word": "pragmatic",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “עָלָה לְשִׁלְטוֹן”?",
+      "question": "איזו מילה באנגלית משמעותה “מַעֲשִׂי”?",
       "options": [
-        "plagued",
-        "corruption",
-        "remarkable",
-        "ascended"
+        "safeguard",
+        "certainty",
+        "pragmatic",
+        "trajectory"
       ],
-      "correct_answer": "ascended",
-      "explanation_hebrew": "המילה “ascended” פירושה עָלָה לְשִׁלְטוֹן – הִגִּיעַ לְתַפְקִיד גָּבוֹהַּ."
+      "correct_answer": "pragmatic",
+      "explanation_hebrew": "המילה “pragmatic” פירושה מַעֲשִׂי."
     },
     {
       "id": "B-q23",
-      "word": "plagued",
+      "word": "trajectory",
       "type": "english_to_hebrew",
-      "question": "What does “plagued” mean?",
+      "question": "What does “trajectory” mean?",
       "options": [
-        "יוֹצֵא מִן הַכְּלָל",
-        "פָּקַד / הִטְרִיד",
-        "שְׁחִיתוּת",
-        "עָמוֹק"
+        "וַדָּאוּת",
+        "לְהָגֵן",
+        "מְגַמָּה",
+        "בְּאֹפֶן נִכָּר"
       ],
-      "correct_answer": "פָּקַד / הִטְרִיד",
-      "explanation_hebrew": "“plagued” פירושו פָּקַד / הִטְרִיד – הִפְרִיעַ שׁוּב וָשׁוּב."
+      "correct_answer": "מְגַמָּה",
+      "explanation_hebrew": "“trajectory” פירושו מְגַמָּה."
     },
     {
       "id": "B-q24",
-      "word": "corruption",
+      "word": "certainty",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “שְׁחִיתוּת”?",
+      "question": "איזו מילה באנגלית משמעותה “וַדָּאוּת”?",
       "options": [
-        "profound",
-        "corruption",
-        "convinced",
-        "remarkable"
+        "certainty",
+        "mandate",
+        "safeguard",
+        "significantly"
       ],
-      "correct_answer": "corruption",
-      "explanation_hebrew": "המילה “corruption” פירושה שְׁחִיתוּת – שִׁמּוּשׁ לֹא יָשָׁר בְּכֹחַ אוֹ כֶּסֶף."
+      "correct_answer": "certainty",
+      "explanation_hebrew": "המילה “certainty” פירושה וַדָּאוּת."
     },
     {
       "id": "B-q25",
-      "word": "remarkable",
+      "word": "safeguard",
       "type": "english_to_hebrew",
-      "question": "What does “remarkable” mean?",
+      "question": "What does “safeguard” mean?",
       "options": [
-        "יוֹצֵא מִן הַכְּלָל",
-        "מָסוּר",
-        "עָמוֹק",
-        "מְשׁוּכְנָע"
+        "הוֹרָאָה מְחַיֶּבֶת",
+        "בְּאֹפֶן נִכָּר",
+        "שַׁאַפְתָנִי",
+        "לְהָגֵן"
       ],
-      "correct_answer": "יוֹצֵא מִן הַכְּלָל",
-      "explanation_hebrew": "“remarkable” פירושו יוֹצֵא מִן הַכְּלָל – רָאוּי לִתְשׂוּמֶת לֵב בִּגְלַל אֵיכוּתוֹ."
+      "correct_answer": "לְהָגֵן",
+      "explanation_hebrew": "“safeguard” פירושו לְהָגֵן."
     }
   ]
 }

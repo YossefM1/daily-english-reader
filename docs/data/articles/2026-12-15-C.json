@@ -1,0 +1,600 @@
+{
+  "date": "2026-12-15",
+  "id": "C",
+  "level": "C",
+  "level_label": "C — Advanced English",
+  "title": "Rival firms look to take bites from Nvidia's market share",
+  "source": "BBC",
+  "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o",
+  "published_at": "2026-12-15T00:03:13+00:00",
+  "age_hours_at_selection": 2.18,
+  "word_count": 1145,
+  "generated_at": "2026-12-15T02:13:57.096156+00:00",
+  "difficulty_reason": "Longer, information-dense analytical feature with technical business and tech vocabulary (B2/C1/C2) and background knowledge of AI chips and the semiconductor industry.",
+  "settings": {
+    "source_mode": "BBC-only",
+    "freshness_limit_hours": 12.0,
+    "history_exclusion": true,
+    "vocabulary_count": 25,
+    "quiz_enabled": true
+  },
+  "words": [
+    {
+      "word": "dominant",
+      "lemma": "dominant",
+      "level": "B2",
+      "hebrew": "שולט, בעל עמדה חזקה",
+      "explanation_hebrew": "שולט, בעל עמדה חזקה",
+      "pronunciation_hebrew": "דוֹמִינֶנְט",
+      "example": "The team has a dominant position."
+    },
+    {
+      "word": "semiconductor",
+      "lemma": "semiconductor",
+      "level": "C1",
+      "hebrew": "מוליך למחצה (שבבים)",
+      "explanation_hebrew": "מוליך למחצה (שבבים)",
+      "pronunciation_hebrew": "סֶמִיקוֹנְדַקְטוֹר",
+      "example": "Phones rely on semiconductor chips."
+    },
+    {
+      "word": "fallout",
+      "lemma": "fallout",
+      "level": "C1",
+      "hebrew": "השלכות שליליות, תוצאות",
+      "explanation_hebrew": "השלכות שליליות, תוצאות",
+      "pronunciation_hebrew": "פוֹלְאַאוּט",
+      "example": "The fallout from the scandal was huge."
+    },
+    {
+      "word": "revelations",
+      "lemma": "revelation",
+      "level": "C1",
+      "hebrew": "גילויים, חשיפות מידע",
+      "explanation_hebrew": "גילויים, חשיפות מידע",
+      "pronunciation_hebrew": "רֶבֶלֵיישֶנְז",
+      "example": "The report contained shocking revelations."
+    },
+    {
+      "word": "distraction",
+      "lemma": "distraction",
+      "level": "B2",
+      "hebrew": "הסחת דעת",
+      "explanation_hebrew": "הסחת דעת",
+      "pronunciation_hebrew": "דִיסְטְרַקְשֶן",
+      "example": "Noise is a constant distraction."
+    },
+    {
+      "word": "clawing",
+      "lemma": "claw",
+      "level": "C2",
+      "hebrew": "מפלסים דרכם בכוח",
+      "explanation_hebrew": "מפלסים דרכם בכוח",
+      "pronunciation_hebrew": "קְלוֹאִינְג",
+      "example": "They are clawing their way to the top."
+    },
+    {
+      "word": "underpin",
+      "lemma": "underpin",
+      "level": "C1",
+      "hebrew": "לבסס, לשמש בסיס ל-",
+      "explanation_hebrew": "לבסס, לשמש בסיס ל-",
+      "pronunciation_hebrew": "אַנְדֶרְפִּין",
+      "example": "Trust underpins every good relationship."
+    },
+    {
+      "word": "generative",
+      "lemma": "generative",
+      "level": "C1",
+      "hebrew": "יוצר תוכן (בינה מלאכותית)",
+      "explanation_hebrew": "יוצר תוכן (בינה מלאכותית)",
+      "pronunciation_hebrew": "גֶ'נֶרֶטִיב",
+      "example": "Generative AI can write text and code."
+    },
+    {
+      "word": "inference",
+      "lemma": "inference",
+      "level": "C1",
+      "hebrew": "הסקה, הפעלת מודל AI",
+      "explanation_hebrew": "הסקה, הפעלת מודל AI",
+      "pronunciation_hebrew": "אִינְפֶרֶנְס",
+      "example": "Inference runs the trained AI model."
+    },
+    {
+      "word": "outstripping",
+      "lemma": "outstrip",
+      "level": "C2",
+      "hebrew": "עולה על, עוקף (בכמות)",
+      "explanation_hebrew": "עולה על, עוקף (בכמות)",
+      "pronunciation_hebrew": "אַאוּטְסְטְרִיפִּינְג",
+      "example": "Demand is outstripping supply."
+    },
+    {
+      "word": "frugal",
+      "lemma": "frugal",
+      "level": "C1",
+      "hebrew": "חסכוני, חוסך משאבים",
+      "explanation_hebrew": "חסכוני, חוסך משאבים",
+      "pronunciation_hebrew": "פְרוּגֶל",
+      "example": "They live a frugal lifestyle."
+    },
+    {
+      "word": "consumption",
+      "lemma": "consumption",
+      "level": "B2",
+      "hebrew": "צריכה (של חשמל/משאבים)",
+      "explanation_hebrew": "צריכה (של חשמל/משאבים)",
+      "pronunciation_hebrew": "קוֹנְסַמְפְּשֶן",
+      "example": "Energy consumption rose in winter."
+    },
+    {
+      "word": "challengers",
+      "lemma": "challenger",
+      "level": "B2",
+      "hebrew": "מתחרים, מאתגרים",
+      "explanation_hebrew": "מתחרים, מאתגרים",
+      "pronunciation_hebrew": "צַ'לֶנְגֶ'רְז",
+      "example": "New challengers entered the market."
+    },
+    {
+      "word": "equivalent",
+      "lemma": "equivalent",
+      "level": "B2",
+      "hebrew": "שווה ערך, זהה בערכו",
+      "explanation_hebrew": "שווה ערך, זהה בערכו",
+      "pronunciation_hebrew": "אִיקְוִיוָלֶנְט",
+      "example": "One dollar is equivalent to many shekels."
+    },
+    {
+      "word": "processors",
+      "lemma": "processor",
+      "level": "B2",
+      "hebrew": "מעבדים (שבבי מחשב)",
+      "explanation_hebrew": "מעבדים (שבבי מחשב)",
+      "pronunciation_hebrew": "פְּרוֹסֶסֶרְז",
+      "example": "Modern processors are very fast."
+    },
+    {
+      "word": "viable",
+      "lemma": "viable",
+      "level": "C1",
+      "hebrew": "ישים, אפשרי ומעשי",
+      "explanation_hebrew": "ישים, אפשרי ומעשי",
+      "pronunciation_hebrew": "וַייאֶבֶּל",
+      "example": "We need a viable business plan."
+    },
+    {
+      "word": "hostility",
+      "lemma": "hostility",
+      "level": "C1",
+      "hebrew": "עוינות, יחס שלילי",
+      "explanation_hebrew": "עוינות, יחס שלילי",
+      "pronunciation_hebrew": "הוֹסְטִילִיטִי",
+      "example": "The plan was met with hostility."
+    },
+    {
+      "word": "subsidiary",
+      "lemma": "subsidiary",
+      "level": "C1",
+      "hebrew": "חברת בת",
+      "explanation_hebrew": "חברת בת",
+      "pronunciation_hebrew": "סַבְּסִידְיֶרִי",
+      "example": "The firm is a subsidiary of a larger group."
+    },
+    {
+      "word": "reliance",
+      "lemma": "reliance",
+      "level": "B2",
+      "hebrew": "הסתמכות, תלות",
+      "explanation_hebrew": "הסתמכות, תלות",
+      "pronunciation_hebrew": "רִילַאיאֶנְס",
+      "example": "Our reliance on oil must fall."
+    },
+    {
+      "word": "sovereignty",
+      "lemma": "sovereignty",
+      "level": "C1",
+      "hebrew": "ריבונות, עצמאות",
+      "explanation_hebrew": "ריבונות, עצמאות",
+      "pronunciation_hebrew": "סוֹבְרִינְטִי",
+      "example": "The nation guards its sovereignty."
+    },
+    {
+      "word": "accelerate",
+      "lemma": "accelerate",
+      "level": "B2",
+      "hebrew": "להאיץ, להגביר קצב",
+      "explanation_hebrew": "להאיץ, להגביר קצב",
+      "pronunciation_hebrew": "אַקְסֶלֶרֵייט",
+      "example": "They want to accelerate the process."
+    },
+    {
+      "word": "hurdle",
+      "lemma": "hurdle",
+      "level": "B2",
+      "hebrew": "מכשול, קושי",
+      "explanation_hebrew": "מכשול, קושי",
+      "pronunciation_hebrew": "הֶרְדֶל",
+      "example": "Funding is the biggest hurdle."
+    },
+    {
+      "word": "sophisticated",
+      "lemma": "sophisticated",
+      "level": "B2",
+      "hebrew": "מתוחכם, מתקדם",
+      "explanation_hebrew": "מתוחכם, מתקדם",
+      "pronunciation_hebrew": "סוֹפִיסְטִיקֵייטֶד",
+      "example": "It is a sophisticated piece of software."
+    },
+    {
+      "word": "fabrication",
+      "lemma": "fabrication",
+      "level": "C1",
+      "hebrew": "ייצור (של שבבים)",
+      "explanation_hebrew": "ייצור (של שבבים)",
+      "pronunciation_hebrew": "פַבְּרִיקֵיישֶן",
+      "example": "Chip fabrication is extremely complex."
+    },
+    {
+      "word": "capacity",
+      "lemma": "capacity",
+      "level": "B2",
+      "hebrew": "קיבולת, כושר ייצור",
+      "explanation_hebrew": "קיבולת, כושר ייצור",
+      "pronunciation_hebrew": "קֶפַּסִיטִי",
+      "example": "The factory increased its capacity."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "C-q1",
+      "word": "dominant",
+      "type": "english_to_hebrew",
+      "question": "What does “dominant” mean?",
+      "options": [
+        "הַשְׁלָכוֹת",
+        "מוֹלִיךְ לְמֶחֱצָה",
+        "גִּלּוּיִים",
+        "שׁוֹלֵט"
+      ],
+      "correct_answer": "שׁוֹלֵט",
+      "explanation_hebrew": "“dominant” פירושו שׁוֹלֵט."
+    },
+    {
+      "id": "C-q2",
+      "word": "semiconductor",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית משמעותה “מוֹלִיךְ לְמֶחֱצָה”?",
+      "options": [
+        "semiconductor",
+        "distraction",
+        "revelations",
+        "fallout"
+      ],
+      "correct_answer": "semiconductor",
+      "explanation_hebrew": "המילה “semiconductor” פירושה מוֹלִיךְ לְמֶחֱצָה."
+    },
+    {
+      "id": "C-q3",
+      "word": "fallout",
+      "type": "english_to_hebrew",
+      "question": "What does “fallout” mean?",
+      "options": [
+        "מְפַלְּסִים דֶּרֶךְ",
+        "הַסָּחַת דַּעַת",
+        "גִּלּוּיִים",
+        "הַשְׁלָכוֹת"
+      ],
+      "correct_answer": "הַשְׁלָכוֹת",
+      "explanation_hebrew": "“fallout” פירושו הַשְׁלָכוֹת."
+    },
+    {
+      "id": "C-q4",
+      "word": "revelations",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית משמעותה “גִּלּוּיִים”?",
+      "options": [
+        "distraction",
+        "clawing",
+        "underpin",
+        "revelations"
+      ],
+      "correct_answer": "revelations",
+      "explanation_hebrew": "המילה “revelations” פירושה גִּלּוּיִים."
+    },
+    {
+      "id": "C-q5",
+      "word": "distraction",
+      "type": "english_to_hebrew",
+      "question": "What does “distraction” mean?",
+      "options": [
+        "לְבַסֵּס",
+        "מְפַלְּסִים דֶּרֶךְ",
+        "יוֹצֵר תֹּכֶן",
+        "הַסָּחַת דַּעַת"
+      ],
+      "correct_answer": "הַסָּחַת דַּעַת",
+      "explanation_hebrew": "“distraction” פירושו הַסָּחַת דַּעַת."
+    },
+    {
+      "id": "C-q6",
+      "word": "clawing",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית משמעותה “מְפַלְּסִים דֶּרֶךְ”?",
+      "options": [
+        "underpin",
+        "generative",
+        "inference",
+        "clawing"
+      ],
+      "correct_answer": "clawing",
+      "explanation_hebrew": "המילה “clawing” פירושה מְפַלְּסִים דֶּרֶךְ."
+    },
+    {
+      "id": "C-q7",
+      "word": "underpin",
+      "type": "english_to_hebrew",
+      "question": "What does “underpin” mean?",
+      "options": [
+        "יוֹצֵר תֹּכֶן",
+        "הֲסָקָה",
+        "עוֹקֵף בְּכַמּוּת",
+        "לְבַסֵּס"
+      ],
+      "correct_answer": "לְבַסֵּס",
+      "explanation_hebrew": "“underpin” פירושו לְבַסֵּס."
+    },
+    {
+      "id": "C-q8",
+      "word": "generative",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית משמעותה “יוֹצֵר תֹּכֶן”?",
+      "options": [
+        "generative",
+        "frugal",
+        "outstripping",
+        "inference"
+      ],
+      "correct_answer": "generative",
+      "explanation_hebrew": "המילה “generative” פירושה יוֹצֵר תֹּכֶן."
+    },
+    {
+      "id": "C-q9",
+      "word": "inference",
+      "type": "english_to_hebrew",
+      "question": "What does “inference” mean?",
+      "options": [
+        "חַסְכוֹנִי",
+        "עוֹקֵף בְּכַמּוּת",
+        "הֲסָקָה",
+        "צְרִיכָה"
+      ],
+      "correct_answer": "הֲסָקָה",
+      "explanation_hebrew": "“inference” פירושו הֲסָקָה."
+    },
+    {
+      "id": "C-q10",
+      "word": "outstripping",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית משמעותה “עוֹקֵף בְּכַמּוּת”?",
+      "options": [
+        "outstripping",
+        "challengers",
+        "consumption",
+        "frugal"
+      ],
+      "correct_answer": "outstripping",
+      "explanation_hebrew": "המילה “outstripping” פירושה עוֹקֵף בְּכַמּוּת."
+    },
+    {
+      "id": "C-q11",
+      "word": "frugal",
+      "type": "english_to_hebrew",
+      "question": "What does “frugal” mean?",
+      "options": [
+        "חַסְכוֹנִי",
+        "צְרִיכָה",
+        "מִתְחָרִים",
+        "שְׁוֵה עֵרֶךְ"
+      ],
+      "correct_answer": "חַסְכוֹנִי",
+      "explanation_hebrew": "“frugal” פירושו חַסְכוֹנִי."
+    },
+    {
+      "id": "C-q12",
+      "word": "consumption",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית משמעותה “צְרִיכָה”?",
+      "options": [
+        "challengers",
+        "equivalent",
+        "processors",
+        "consumption"
+      ],
+      "correct_answer": "consumption",
+      "explanation_hebrew": "המילה “consumption” פירושה צְרִיכָה."
+    },
+    {
+      "id": "C-q13",
+      "word": "challengers",
+      "type": "english_to_hebrew",
+      "question": "What does “challengers” mean?",
+      "options": [
+        "יָשִׂים",
+        "מִתְחָרִים",
+        "שְׁוֵה עֵרֶךְ",
+        "מְעַבְּדִים"
+      ],
+      "correct_answer": "מִתְחָרִים",
+      "explanation_hebrew": "“challengers” פירושו מִתְחָרִים."
+    },
+    {
+      "id": "C-q14",
+      "word": "equivalent",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית משמעותה “שְׁוֵה עֵרֶךְ”?",
+      "options": [
+        "viable",
+        "processors",
+        "equivalent",
+        "hostility"
+      ],
+      "correct_answer": "equivalent",
+      "explanation_hebrew": "המילה “equivalent” פירושה שְׁוֵה עֵרֶךְ."
+    },
+    {
+      "id": "C-q15",
+      "word": "processors",
+      "type": "english_to_hebrew",
+      "question": "What does “processors” mean?",
+      "options": [
+        "עוֹיְנוּת",
+        "חֶבְרַת בַּת",
+        "מְעַבְּדִים",
+        "יָשִׂים"
+      ],
+      "correct_answer": "מְעַבְּדִים",
+      "explanation_hebrew": "“processors” פירושו מְעַבְּדִים."
+    },
+    {
+      "id": "C-q16",
+      "word": "viable",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית משמעותה “יָשִׂים”?",
+      "options": [
+        "hostility",
+        "viable",
+        "reliance",
+        "subsidiary"
+      ],
+      "correct_answer": "viable",
+      "explanation_hebrew": "המילה “viable” פירושה יָשִׂים."
+    },
+    {
+      "id": "C-q17",
+      "word": "hostility",
+      "type": "english_to_hebrew",
+      "question": "What does “hostility” mean?",
+      "options": [
+        "הִסְתַּמְּכוּת",
+        "עוֹיְנוּת",
+        "חֶבְרַת בַּת",
+        "רִיבּוֹנוּת"
+      ],
+      "correct_answer": "עוֹיְנוּת",
+      "explanation_hebrew": "“hostility” פירושו עוֹיְנוּת."
+    },
+    {
+      "id": "C-q18",
+      "word": "subsidiary",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית משמעותה “חֶבְרַת בַּת”?",
+      "options": [
+        "accelerate",
+        "sovereignty",
+        "reliance",
+        "subsidiary"
+      ],
+      "correct_answer": "subsidiary",
+      "explanation_hebrew": "המילה “subsidiary” פירושה חֶבְרַת בַּת."
+    },
+    {
+      "id": "C-q19",
+      "word": "reliance",
+      "type": "english_to_hebrew",
+      "question": "What does “reliance” mean?",
+      "options": [
+        "מִכְשׁוֹל",
+        "לְהָאִיץ",
+        "הִסְתַּמְּכוּת",
+        "רִיבּוֹנוּת"
+      ],
+      "correct_answer": "הִסְתַּמְּכוּת",
+      "explanation_hebrew": "“reliance” פירושו הִסְתַּמְּכוּת."
+    },
+    {
+      "id": "C-q20",
+      "word": "sovereignty",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית משמעותה “רִיבּוֹנוּת”?",
+      "options": [
+        "accelerate",
+        "sophisticated",
+        "sovereignty",
+        "hurdle"
+      ],
+      "correct_answer": "sovereignty",
+      "explanation_hebrew": "המילה “sovereignty” פירושה רִיבּוֹנוּת."
+    },
+    {
+      "id": "C-q21",
+      "word": "accelerate",
+      "type": "english_to_hebrew",
+      "question": "What does “accelerate” mean?",
+      "options": [
+        "לְהָאִיץ",
+        "מִכְשׁוֹל",
+        "יִצּוּר",
+        "מְתֻחְכָּם"
+      ],
+      "correct_answer": "לְהָאִיץ",
+      "explanation_hebrew": "“accelerate” פירושו לְהָאִיץ."
+    },
+    {
+      "id": "C-q22",
+      "word": "hurdle",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית משמעותה “מִכְשׁוֹל”?",
+      "options": [
+        "fabrication",
+        "capacity",
+        "sophisticated",
+        "hurdle"
+      ],
+      "correct_answer": "hurdle",
+      "explanation_hebrew": "המילה “hurdle” פירושה מִכְשׁוֹל."
+    },
+    {
+      "id": "C-q23",
+      "word": "sophisticated",
+      "type": "english_to_hebrew",
+      "question": "What does “sophisticated” mean?",
+      "options": [
+        "מְתֻחְכָּם",
+        "יִצּוּר",
+        "קִבֹּלֶת",
+        "שׁוֹלֵט"
+      ],
+      "correct_answer": "מְתֻחְכָּם",
+      "explanation_hebrew": "“sophisticated” פירושו מְתֻחְכָּם."
+    },
+    {
+      "id": "C-q24",
+      "word": "fabrication",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית משמעותה “יִצּוּר”?",
+      "options": [
+        "dominant",
+        "fabrication",
+        "semiconductor",
+        "capacity"
+      ],
+      "correct_answer": "fabrication",
+      "explanation_hebrew": "המילה “fabrication” פירושה יִצּוּר."
+    },
+    {
+      "id": "C-q25",
+      "word": "capacity",
+      "type": "english_to_hebrew",
+      "question": "What does “capacity” mean?",
+      "options": [
+        "קִבֹּלֶת",
+        "הַשְׁלָכוֹת",
+        "שׁוֹלֵט",
+        "מוֹלִיךְ לְמֶחֱצָה"
+      ],
+      "correct_answer": "קִבֹּלֶת",
+      "explanation_hebrew": "“capacity” פירושו קִבֹּלֶת."
+    }
+  ]
+}
