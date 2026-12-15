@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-15",
+  "article_id": "C",
+  "article_title": "Rival firms look to take bites from Nvidia's market share",
+  "article_url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o",
+  "article_level": "C",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level C; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "C1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What opportunity do Nvidia’s rivals see in the AI-chip market?",
+      "difficulty": "C",
+      "options": [
+        "Replacing every computer with a phone",
+        "Competing in inference, efficiency and specialised workloads despite Nvidia’s dominance",
+        "Ending demand for AI computing",
+        "Building only graphics cards for games"
+      ],
+      "correct_answer": "Competing in inference, efficiency and specialised workloads despite Nvidia’s dominance",
+      "explanation_hebrew": "המתחרים מזהים הזדמנויות בשבבים יעילים וחסכוניים יותר למשימות inference ולעומסי עבודה ייעודיים."
+    },
+    {
+      "id": "C2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What share of the AI-chip market does analyst Hugo Antoine attribute to Nvidia?",
+      "difficulty": "C",
+      "options": [
+        "More than 76%",
+        "About 40%",
+        "Exactly 23.3%",
+        "Less than 10%"
+      ],
+      "correct_answer": "More than 76%",
+      "explanation_hebrew": "לפי האנליסט הוגו אנטואן, אנבידיה מחזיקה ביותר מ־76% משוק שבבי הבינה המלאכותית."
+    },
+    {
+      "id": "C3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What is “inference” in the article?",
+      "difficulty": "C",
+      "options": [
+        "Manufacturing silicon wafers",
+        "Training employees to design chips",
+        "Using a trained AI system to perform practical tasks",
+        "Cooling a server rack"
+      ],
+      "correct_answer": "Using a trained AI system to perform practical tasks",
+      "explanation_hebrew": "inference הוא הפעלת מודל מאומן לצורך משימות עסקיות, מדעיות או אחרות."
+    },
+    {
+      "id": "C4",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How much power can a current Nvidia-based server rack consume?",
+      "difficulty": "C",
+      "options": [
+        "About 5kW",
+        "About 40kW",
+        "Exactly half a megawatt",
+        "More than 120kW"
+      ],
+      "correct_answer": "More than 120kW",
+      "explanation_hebrew": "ארון שרתים מבוסס אנבידיה צורך כיום מעל 120 קילוואט, בערך כמו 40 קומקומים."
+    },
+    {
+      "id": "C5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why might companies combine challengers’ chips with Nvidia GPUs rather than fully replace them?",
+      "difficulty": "C",
+      "options": [
+        "Different chips can handle inference efficiently and free Nvidia GPUs for demanding training tasks",
+        "Nvidia bans customers from replacing its chips",
+        "Alternative chips cannot process any data",
+        "All workloads require identical hardware"
+      ],
+      "correct_answer": "Different chips can handle inference efficiently and free Nvidia GPUs for demanding training tasks",
+      "explanation_hebrew": "שילוב שבבים מאפשר להפנות שבבים חסכוניים ל־inference ולשמור את ה־GPU החזקים לאימון ולעומסים כבדים."
+    },
+    {
+      "id": "C6",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What does “frugal power consumption” mean in the article?",
+      "difficulty": "C",
+      "options": [
+        "Using electricity sparingly",
+        "Buying power from overseas",
+        "Producing more heat",
+        "Running without any electricity"
+      ],
+      "correct_answer": "Using electricity sparingly",
+      "explanation_hebrew": "הביטוי מתאר צריכת חשמל חסכונית ונמוכה יחסית."
+    },
+    {
+      "id": "C7",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise the main ways rival chip makers are trying to challenge or complement Nvidia.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לכלול יעילות אנרגטית, מחיר, התמחות ב־inference ושילוב חומרה.",
+      "expected_points": [
+        "Offer lower-power processors for inference",
+        "Use cheaper or more available memory",
+        "Upgrade existing data centres instead of requiring new ones",
+        "Combine specialised chips with Nvidia GPUs",
+        "Develop custom chips for cloud and AI operations"
+      ]
+    },
+    {
+      "id": "C8",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Give four examples of organisations using or developing alternatives to Nvidia chips.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לציין ארבע דוגמאות מדויקות של חברות או משתמשים מן הכתבה.",
+      "expected_points": [
+        "Google develops TPU processors",
+        "AWS develops Trainium and Inferentia",
+        "OpenAI developed the Jalapeno silicon platform",
+        "JP Morgan uses SambaNova chips",
+        "Oracle Cloud and i3D.net use Positron chips",
+        "Kao Data customers use Groq or Cerebras chips"
+      ]
+    },
+    {
+      "id": "C9",
+      "category": "inference",
+      "type": "written_response",
+      "prompt": "Why does digital sovereignty increase European interest in alternative chip suppliers?",
+      "difficulty": "C",
+      "rubric_hebrew": "יש להסביר את הרצון להפחית תלות בטכנולוגיה אמריקאית ולשלב מקורות אירופיים.",
+      "expected_points": [
+        "Governments and companies want less dependence on US technology",
+        "Alternative suppliers can diversify critical infrastructure",
+        "European-based technology may offer greater strategic control",
+        "The policy creates demand beyond pure price and performance"
+      ]
+    },
+    {
+      "id": "C10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Explain why manufacturing capacity may matter as much as chip design in determining which rival succeeds.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לקשר בין המחסור במפעלי ייצור, שליטת TSMC בייצור המתקדם והקצאת קיבולת.",
+      "expected_points": [
+        "Advanced chips require scarce fabrication capacity",
+        "TSMC operates the most sophisticated plants",
+        "Nvidia and Apple are major TSMC customers",
+        "A rival without manufacturing slots cannot sell enough products even with a good design",
+        "Positron avoids competing for the newest fabrication slots"
+      ]
+    }
+  ]
+}

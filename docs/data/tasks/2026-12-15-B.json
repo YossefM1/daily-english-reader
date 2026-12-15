@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-15",
+  "article_id": "B",
+  "article_title": "UK electric vehicle sales target to be cut by government",
+  "article_url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o",
+  "article_level": "B",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level B; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "B1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What policy change is the UK government considering?",
+      "difficulty": "B",
+      "options": [
+        "Banning hybrid cars immediately",
+        "Reducing the 2030 electric-car sales target from 80% to about 53%",
+        "Ending all zero-emission targets",
+        "Requiring every used car to be electric"
+      ],
+      "correct_answer": "Reducing the 2030 electric-car sales target from 80% to about 53%",
+      "explanation_hebrew": "הממשלה שוקלת להפחית את יעד מכירות הרכב החשמלי לשנת 2030 מ־80% לכ־53%."
+    },
+    {
+      "id": "B2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What is still due to happen to new petrol- or diesel-only cars in 2030?",
+      "difficulty": "B",
+      "options": [
+        "They will become cheaper",
+        "They will receive new subsidies",
+        "They will be phased out",
+        "They will be exported to China"
+      ],
+      "correct_answer": "They will be phased out",
+      "explanation_hebrew": "לפי הכתבה, מכירת מכוניות חדשות המבוססות רק על בנזין או דיזל אמורה להיפסק ב־2030."
+    },
+    {
+      "id": "B3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Who is overseeing the issue after the prime minister recused himself?",
+      "difficulty": "B",
+      "options": [
+        "The Welsh first minister",
+        "The transport secretary",
+        "An automotive-industry panel",
+        "Cabinet Office minister Louise Haigh"
+      ],
+      "correct_answer": "Cabinet Office minister Louise Haigh",
+      "explanation_hebrew": "לואיז הייג מפקחת על הנושא לאחר שראש הממשלה פסל את עצמו בשל קשרי אשתו לחברת רכב חשמלי."
+    },
+    {
+      "id": "B4",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Why have some car-industry figures pressed for a lower target?",
+      "difficulty": "B",
+      "options": [
+        "They say demand for electric cars is too low for the current mandate",
+        "They want all cars banned by 2028",
+        "They oppose the sale of hybrids",
+        "They believe charging is free"
+      ],
+      "correct_answer": "They say demand for electric cars is too low for the current mandate",
+      "explanation_hebrew": "גורמים בתעשייה טוענים שאין ביקוש מספיק כדי להצדיק יעד של 80%."
+    },
+    {
+      "id": "B5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why could changing the target create conflict with devolved governments?",
+      "difficulty": "B",
+      "options": [
+        "The target was agreed by all four UK nations",
+        "Only Wales sells electric cars",
+        "Scotland controls UK car factories",
+        "Northern Ireland sets Chinese tariffs"
+      ],
+      "correct_answer": "The target was agreed by all four UK nations",
+      "explanation_hebrew": "היעד נקבע בידי ארבע האומות, ולכן שינוי חד־צדדי עלול לעורר התנגדות ובעיות פוליטיות."
+    },
+    {
+      "id": "B6",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "What does “watering down” the rules mean in this article?",
+      "difficulty": "B",
+      "options": [
+        "Explaining them more clearly",
+        "Making them stricter",
+        "Weakening or reducing their requirements",
+        "Applying them to water transport"
+      ],
+      "correct_answer": "Weakening or reducing their requirements",
+      "explanation_hebrew": "watering down פירושו להחליש את הכללים או להפחית את דרישותיהם."
+    },
+    {
+      "id": "B7",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise the main arguments for and against lowering the EV sales target.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש להציג את טיעוני התעשייה והכלכלה מול טיעוני האקלים, הוודאות והמדיניות.",
+      "expected_points": [
+        "Supporters of a cut say demand is insufficient and the current target could harm manufacturers and suppliers",
+        "Opponents say ambitious targets are needed to reduce emissions",
+        "Devolved governments want clear evidence and policy certainty",
+        "The debate reflects a balance between economic and environmental priorities"
+      ]
+    },
+    {
+      "id": "B8",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "List the three different vehicle deadlines or targets described in the article.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש להבחין בין יעד המכירות, הפסקת בנזין ודיזל, ויעד אפס פליטות.",
+      "expected_points": [
+        "Current rules require 80% of new cars sold in 2030 to be electric, though 53% is being considered",
+        "New petrol- or diesel-only cars are due to be phased out by 2030",
+        "All new cars and vans must be zero emission by 2035"
+      ]
+    },
+    {
+      "id": "B9",
+      "category": "inference",
+      "type": "written_response",
+      "prompt": "Why do manufacturers and investors value a clear EV-policy trajectory?",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לקשר בין ודאות רגולטורית לבין תכנון השקעות, ייצור ומעבר לטכנולוגיה חדשה.",
+      "expected_points": [
+        "Long-term targets guide investment decisions",
+        "Manufacturers need time to plan production and supply chains",
+        "Frequent policy changes create uncertainty",
+        "A credible path supports the 2035 transition"
+      ]
+    },
+    {
+      "id": "B10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Explain why a lower target might be seen as prioritising economic concerns over environmental ones.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש להשתמש בראיות על לחץ התעשייה, הפחתת פליטות והחלטות אנרגיה נוספות.",
+      "expected_points": [
+        "Industry and Labour figures warn of harm to carmakers and suppliers",
+        "Environmental groups say the mandate is crucial for cutting emissions",
+        "A reduced target would slow the required transition",
+        "The change may be viewed alongside approval of the Jackdaw gas field"
+      ]
+    }
+  ]
+}

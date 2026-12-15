@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-15",
+  "article_id": "A",
+  "article_title": "Billionaire Warren Buffett leaves millions for longtime employees",
+  "article_url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo",
+  "article_level": "A",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level A; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "A1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What does the article mainly explain about Warren Buffett’s will?",
+      "difficulty": "A",
+      "options": [
+        "It left all his wealth to one company",
+        "It included gifts to employees and continued his charitable plans",
+        "It gave most of his fortune to his neighbours",
+        "It cancelled every earlier donation"
+      ],
+      "correct_answer": "It included gifts to employees and continued his charitable plans",
+      "explanation_hebrew": "הכתבה מתארת מתנות לעובדים ולמשפחה לצד המשך המחויבות של באפט לתרומה לצדקה."
+    },
+    {
+      "id": "A2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How much did Buffett leave to his personal assistant?",
+      "difficulty": "A",
+      "options": [
+        "$100,000",
+        "$3m",
+        "$20m",
+        "$100m"
+      ],
+      "correct_answer": "$3m",
+      "explanation_hebrew": "באפט הוריש לעוזרת האישית שלו שלושה מיליון דולר."
+    },
+    {
+      "id": "A3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What must Buffett’s three adult children do with his Berkshire Hathaway shares?",
+      "difficulty": "A",
+      "options": [
+        "Keep them for life",
+        "Sell them to employees",
+        "Give them to charity over eight years",
+        "Transfer them to the government"
+      ],
+      "correct_answer": "Give them to charity over eight years",
+      "explanation_hebrew": "הילדים נדרשים להעביר לצדקה את מניות ברקשייר האת׳וויי במשך שמונה שנים."
+    },
+    {
+      "id": "A4",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What was the purpose of the $20m trust fund mentioned in the article?",
+      "difficulty": "A",
+      "options": [
+        "Buying company shares",
+        "Paying employee salaries",
+        "Funding the Giving Pledge",
+        "Helping with medical emergencies and personal financial disasters"
+      ],
+      "correct_answer": "Helping with medical emergencies and personal financial disasters",
+      "explanation_hebrew": "קרן הנאמנות נועדה לסייע לכשני תריסר אנשים במקרי חירום רפואיים או אסונות כלכליים אישיים."
+    },
+    {
+      "id": "A5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why is each child’s $20m inheritance described as small in context?",
+      "difficulty": "A",
+      "options": [
+        "It is less than 1% of Buffett’s estimated fortune",
+        "The children must repay it immediately",
+        "Most employees received more",
+        "The money is not in dollars"
+      ],
+      "correct_answer": "It is less than 1% of Buffett’s estimated fortune",
+      "explanation_hebrew": "למרות שמדובר בסכום גדול, הוא מהווה פחות מאחוז אחד מהונו המוערך של באפט."
+    },
+    {
+      "id": "A6",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "In the article, what does “beneficiary” mean?",
+      "difficulty": "A",
+      "options": [
+        "A person who manages a company",
+        "A person who receives money or property from a will",
+        "A person who investigates a death",
+        "A person who buys shares"
+      ],
+      "correct_answer": "A person who receives money or property from a will",
+      "explanation_hebrew": "beneficiary הוא אדם שמקבל כסף או רכוש מצוואה או מקרן."
+    },
+    {
+      "id": "A7",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise how Buffett divided his estate among employees, family and charitable causes.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לציין מתנות לעובדים, ירושה מוגבלת למשפחה והעברה נרחבת לצדקה.",
+      "expected_points": [
+        "Longtime employees received individual gifts",
+        "His wife and children received money and some property interests",
+        "His children must give Berkshire Hathaway shares to charity",
+        "Family-linked foundations were selected to receive major stock donations"
+      ]
+    },
+    {
+      "id": "A8",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Give three examples of gifts Buffett left to people outside his immediate family.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לציין שלוש מתנות מדויקות מן הכתבה.",
+      "expected_points": [
+        "$3m for his personal assistant",
+        "$2m for his chief financial officer",
+        "$100,000 for his personal trainer",
+        "At least $100,000 each for nearly two dozen headquarters employees",
+        "$100,000 for a neighbour"
+      ]
+    },
+    {
+      "id": "A9",
+      "category": "inference",
+      "type": "written_response",
+      "prompt": "How did Buffett’s will reflect the promise he made through the Giving Pledge?",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לקשר בין ההבטחה לתרום את רוב ההון לבין מניות וקרנות הצדקה המוזכרות.",
+      "expected_points": [
+        "He said more than 99% of his wealth would go to philanthropy",
+        "He donated more than $72bn during his lifetime",
+        "His children are to distribute major shareholdings to charity",
+        "Four Buffett-family foundations were selected for large stock gifts"
+      ]
+    },
+    {
+      "id": "A10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Explain why Buffett’s final distribution plan differed from earlier expectations involving the Gates Foundation.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש להסביר את הציפייה המקורית, הפסקת התרומות והמעבר לארבע קרנות משפחתיות.",
+      "expected_points": [
+        "Much of his fortune had been expected to go to the Gates Foundation",
+        "He stopped donations to that foundation in July",
+        "The Gates Foundation was omitted from the stock-recipient list",
+        "The stock was directed instead to four Buffett-family foundations"
+      ]
+    }
+  ]
+}
