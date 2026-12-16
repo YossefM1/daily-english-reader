@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-16",
+  "article_id": "C",
+  "article_title": "How much is the BBC licence fee and how could it change?",
+  "article_url": "https://www.bbc.co.uk/news/articles/cz9k27yy839o",
+  "article_level": "C",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level C; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "C1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the article mainly examining?",
+      "difficulty": "C",
+      "options": [
+        "How the BBC chooses presenters",
+        "Why streaming services are closing",
+        "How the BBC is funded now and how that system might be reformed",
+        "How to apply for work at the BBC"
+      ],
+      "correct_answer": "How the BBC is funded now and how that system might be reformed",
+      "explanation_hebrew": "הכתבה בוחנת את שיטת המימון הנוכחית של ה-BBC ואת האפשרויות לשנותה במסגרת חידוש הצ'רטר."
+    },
+    {
+      "id": "C2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "When is the current BBC licence-fee arrangement guaranteed until?",
+      "difficulty": "C",
+      "options": [
+        "31 December 2027",
+        "April 2026",
+        "31 March 2028",
+        "The end of 2030"
+      ],
+      "correct_answer": "31 December 2027",
+      "explanation_hebrew": "אגרת הרישוי מובטחת עד 31 בדצמבר 2027, אז מסתיים הצ'רטר הנוכחי."
+    },
+    {
+      "id": "C3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Which option had Lisa Nandy already ruled out in January 2025?",
+      "difficulty": "C",
+      "options": [
+        "A household levy",
+        "Advertising",
+        "Funding the BBC from general taxation",
+        "Keeping the licence fee"
+      ],
+      "correct_answer": "Funding the BBC from general taxation",
+      "explanation_hebrew": "ליסה ננדי שללה מימון של ה-BBC ממיסוי כללי."
+    },
+    {
+      "id": "C4",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What change in licence-fee participation does the article report?",
+      "difficulty": "C",
+      "options": [
+        "It rose from 80% to 94%",
+        "It stayed above 95%",
+        "It doubled after 2016/2017",
+        "The share of households paying fell from more than 90% to 80%"
+      ],
+      "correct_answer": "The share of households paying fell from more than 90% to 80%",
+      "explanation_hebrew": "שיעור משקי הבית המשלמים ירד מיותר מ-90% בשנת 2016/2017 ל-80%, אף ש-94% מהמבוגרים משתמשים בשירותי BBC מדי חודש."
+    },
+    {
+      "id": "C5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why might a lower fee paid by more people appeal to the BBC?",
+      "difficulty": "C",
+      "options": [
+        "It could spread the cost across a broader base while maintaining funding",
+        "It would remove all enforcement issues immediately",
+        "It would end the charter renewal process",
+        "It would fund only commercial programmes"
+      ],
+      "correct_answer": "It could spread the cost across a broader base while maintaining funding",
+      "explanation_hebrew": "הצעה כזו יכולה להרחיב את בסיס המשלמים ולשמור על ההכנסה, תוך הפחתת התשלום לכל משק בית."
+    },
+    {
+      "id": "C6",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "In this policy context, what is a “white paper”?",
+      "difficulty": "C",
+      "options": [
+        "A newspaper owned by the government",
+        "An official document setting out policy proposals",
+        "A yearly BBC programme schedule",
+        "A court judgment about licence evasion"
+      ],
+      "correct_answer": "An official document setting out policy proposals",
+      "explanation_hebrew": "white paper הוא מסמך מדיניות רשמי שמציג המלצות או הצעות של הממשלה."
+    },
+    {
+      "id": "C7",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise the main alternatives to the current BBC licence-fee model discussed in the article.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לציין את החלופות המרכזיות ולהבהיר שהשארת האגרה היא גם אפשרות.",
+      "expected_points": [
+        "Extend payment to people who only watch on-demand streaming",
+        "Introduce a household levy through broadband, utility bills or council tax",
+        "Allow advertising",
+        "Use subscriptions for all or some services",
+        "Keep the existing licence fee"
+      ]
+    },
+    {
+      "id": "C8",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Describe four services or activities funded by licence-fee income.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לציין ארבעה שירותים או פעילויות מדויקים מתוך הרשימה בכתבה.",
+      "expected_points": [
+        "Eight national TV channels",
+        "The Welsh-language channel S4C",
+        "National and local radio stations",
+        "Two-thirds of the World Service budget",
+        "BBC iPlayer",
+        "BBC websites, podcasts and apps"
+      ]
+    },
+    {
+      "id": "C9",
+      "category": "inference",
+      "type": "written_response",
+      "prompt": "Why is the current licence-fee system described as difficult to sustain or enforce?",
+      "difficulty": "C",
+      "rubric_hebrew": "יש לקשר בין שינוי הרגלי הצפייה, ירידת מספר המשלמים, כללי השימוש והביקורת החברתית.",
+      "expected_points": [
+        "Audience habits have shifted toward online and subscription services",
+        "Licence-fee income fell 26% in real terms over a decade",
+        "The share of households paying has fallen",
+        "Rules covering live streaming and iPlayer are not well understood and are difficult to enforce",
+        "A flat fee places the same charge on rich and poor households"
+      ]
+    },
+    {
+      "id": "C10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Evaluate the tension between universal BBC funding and fairness to different households, using evidence from the article.",
+      "difficulty": "C",
+      "rubric_hebrew": "יש להציג טיעונים לשני הצדדים ולהשתמש בנתונים או דוגמאות מן הכתבה.",
+      "expected_points": [
+        "The BBC argues that a universal service should be funded by everyone",
+        "Ninety-four percent of adults use BBC services monthly",
+        "Some non-users question why they should pay",
+        "The flat fee costs poor and rich households the same amount",
+        "A broader payment base might permit a lower fee",
+        "Discounts or free licences already exist for some eligible groups"
+      ]
+    }
+  ]
+}

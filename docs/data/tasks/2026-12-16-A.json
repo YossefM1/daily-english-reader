@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-16",
+  "article_id": "A",
+  "article_title": "Tesco plans grocery deliveries by drone",
+  "article_url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o",
+  "article_level": "A",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level A; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "A1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the main purpose of Tesco’s proposed trial in Chorley?",
+      "difficulty": "A",
+      "options": [
+        "To replace every Tesco delivery van",
+        "To test small grocery deliveries to nearby homes by drone",
+        "To sell drones to local residents",
+        "To move the supermarket to a new site"
+      ],
+      "correct_answer": "To test small grocery deliveries to nearby homes by drone",
+      "explanation_hebrew": "מטרת הניסוי היא לבדוק משלוחי קניות קטנות ברחפן לבתים הקרובים לסניף בצ'ורלי."
+    },
+    {
+      "id": "A2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How close must customers live to the Tesco store to be eligible for the proposed service?",
+      "difficulty": "A",
+      "options": [
+        "Within 3km",
+        "Within 8km",
+        "Within 15km",
+        "Anywhere in Lancashire"
+      ],
+      "correct_answer": "Within 3km",
+      "explanation_hebrew": "לפי הכתבה, ההזמנות יישלחו ללקוחות המתגוררים בטווח של שלושה קילומטרים מהחנות."
+    },
+    {
+      "id": "A3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How would a drone place the groceries in a customer’s garden?",
+      "difficulty": "A",
+      "options": [
+        "It would land beside the house",
+        "It would throw a reusable bag",
+        "It would lower a cardboard box on a cable",
+        "It would leave the order on the roof"
+      ],
+      "correct_answer": "It would lower a cardboard box on a cable",
+      "explanation_hebrew": "הרחפן ירחף מעל הגינה ויוריד קופסת קרטון המחוברת לכבל."
+    },
+    {
+      "id": "A4",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Which company has partnered with Tesco on the Chorley trial?",
+      "difficulty": "A",
+      "options": [
+        "Amazon",
+        "Deliveroo",
+        "Manna",
+        "Wing"
+      ],
+      "correct_answer": "Wing",
+      "explanation_hebrew": "טסקו שיתפה פעולה עם Wing, חברה שבבעלות אלפבית, לצורך הניסוי."
+    },
+    {
+      "id": "A5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why was Chorley a suitable place for the trial?",
+      "difficulty": "A",
+      "options": [
+        "It has no other delivery services",
+        "The CAA is already testing how multiple drones can share its airspace safely",
+        "Every household there has a large garden",
+        "The council has already granted Tesco planning permission"
+      ],
+      "correct_answer": "The CAA is already testing how multiple drones can share its airspace safely",
+      "explanation_hebrew": "צ'ורלי מתאימה משום שרשות התעופה כבר אישרה באזור ניסויים בתיאום בטוח בין רחפנים רבים."
+    },
+    {
+      "id": "A6",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "In the article, what does “commercially viable” mean?",
+      "difficulty": "A",
+      "options": [
+        "Popular on social media",
+        "Allowed to fly in darkness",
+        "Able to operate as a successful business",
+        "Free for every customer"
+      ],
+      "correct_answer": "Able to operate as a successful business",
+      "explanation_hebrew": "הביטוי commercially viable מתאר שירות שיש לו ביקוש מספיק כדי להיות כדאי מבחינה עסקית."
+    },
+    {
+      "id": "A7",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise how Tesco’s proposed drone service would work, from ordering to delivery.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לתאר את האפליקציה, מגבלות המרחק והמשקל, אופן הורדת הקופסה והחזרת הרחפן.",
+      "expected_points": [
+        "Customers would order through Wing’s app",
+        "Eligible customers would live within 3km of the store",
+        "Packages could weigh up to 1.25kg",
+        "The drone would hover and lower a cardboard box by cable before flying away"
+      ]
+    },
+    {
+      "id": "A8",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "State four operating limits or conditions Tesco proposed for the Chorley service.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לציין ארבעה תנאים מדויקים מן הכתבה.",
+      "expected_points": [
+        "Up to five drones could operate at once",
+        "The service would run from 9am until dusk",
+        "It would operate Monday to Friday",
+        "It would handle dozens of orders a day",
+        "Flights could go beyond the operators’ direct sight"
+      ]
+    },
+    {
+      "id": "A9",
+      "category": "inference",
+      "type": "written_response",
+      "prompt": "Why does Tesco still face uncertainty even though Wing already has CAA permission to operate in Chorley?",
+      "difficulty": "A",
+      "rubric_hebrew": "יש להבחין בין אישור תעופתי לבין היתר תכנון, ולהוסיף את שאלת הביקוש המסחרי.",
+      "expected_points": [
+        "Wing already has the necessary aviation permission",
+        "Tesco still needs council planning permission for a dedicated drone base",
+        "The planning timetable is unclear",
+        "The service will succeed commercially only if enough customers want it"
+      ]
+    },
+    {
+      "id": "A10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Explain how the article presents both the potential benefits and the practical limits of drone grocery delivery.",
+      "difficulty": "A",
+      "rubric_hebrew": "יש לשלב יתרונות ללקוח עם מגבלות טכניות, רגולטוריות ומסחריות.",
+      "expected_points": [
+        "It could deliver a few essential items quickly and conveniently",
+        "It may support faster and more sustainable logistics",
+        "Orders are limited by distance and package weight",
+        "Planning approval and safe airspace coordination are required",
+        "Demand must be high enough for the service to be commercially viable"
+      ]
+    }
+  ]
+}

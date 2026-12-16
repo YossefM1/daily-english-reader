@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-16",
+  "article_id": "B",
+  "article_title": "Russia and Ukraine begin largest prisoner exchange of the war",
+  "article_url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+  "article_level": "B",
+  "profile_version_used": "2026-07-29T06:55:43.337284+00:00",
+  "adaptation_summary": "Adapted for level B; emphasis on article-specific comprehension, vocabulary in context, and concise written responses.",
+  "tasks": [
+    {
+      "id": "B1",
+      "category": "main_idea",
+      "type": "multiple_choice",
+      "prompt": "What is the central development reported in the article?",
+      "difficulty": "B",
+      "options": [
+        "Russia announced a permanent ceasefire",
+        "Russia and Ukraine began the war’s largest prisoner exchange",
+        "Ukraine closed its border with Belarus",
+        "The US withdrew from peace talks"
+      ],
+      "correct_answer": "Russia and Ukraine began the war’s largest prisoner exchange",
+      "explanation_hebrew": "ההתפתחות המרכזית היא תחילת חילופי השבויים הגדולים ביותר במלחמה בין רוסיה לאוקראינה."
+    },
+    {
+      "id": "B2",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "How many people were exchanged by each side in the first stage on Tuesday?",
+      "difficulty": "B",
+      "options": [
+        "250",
+        "750",
+        "500",
+        "1,500"
+      ],
+      "correct_answer": "500",
+      "explanation_hebrew": "בשלב הראשון הוחלפו חמש מאות אנשים מכל צד."
+    },
+    {
+      "id": "B3",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "Where did the first stage of the exchange take place?",
+      "difficulty": "B",
+      "options": [
+        "Belarus",
+        "Abu Dhabi",
+        "Kyiv",
+        "Moscow"
+      ],
+      "correct_answer": "Belarus",
+      "explanation_hebrew": "השלב הראשון של חילופי השבויים נערך בבלארוס."
+    },
+    {
+      "id": "B4",
+      "category": "factual_details",
+      "type": "multiple_choice",
+      "prompt": "What total size was expected for the full exchange?",
+      "difficulty": "B",
+      "options": [
+        "Exactly 1,000",
+        "About 1,500",
+        "Fewer than 2,000",
+        "More than 3,000"
+      ],
+      "correct_answer": "More than 3,000",
+      "explanation_hebrew": "לאחר השלבים הנוספים, המספר הכולל הצפוי היה יותר משלושת אלפים בני אדם."
+    },
+    {
+      "id": "B5",
+      "category": "inference",
+      "type": "multiple_choice",
+      "prompt": "Why does the article describe prisoner exchanges as especially significant diplomatically?",
+      "difficulty": "B",
+      "options": [
+        "They are practically the only area in which Kyiv and Moscow co-operate",
+        "They have already ended the bombardment",
+        "They allow families to attend negotiations",
+        "They replace the need for ceasefires"
+      ],
+      "correct_answer": "They are practically the only area in which Kyiv and Moscow co-operate",
+      "explanation_hebrew": "לחילופי השבויים חשיבות דיפלומטית משום שהם כמעט התחום היחיד שבו קייב ומוסקבה משתפות פעולה."
+    },
+    {
+      "id": "B6",
+      "category": "vocabulary_context",
+      "type": "multiple_choice",
+      "prompt": "In the article, what does “trilateral talks” mean?",
+      "difficulty": "B",
+      "options": [
+        "Talks held over three days",
+        "Talks about three ceasefires",
+        "Talks involving three parties",
+        "Talks limited to military officers"
+      ],
+      "correct_answer": "Talks involving three parties",
+      "explanation_hebrew": "trilateral talks הן שיחות שבהן משתתפים שלושה צדדים: רוסיה, אוקראינה וארצות הברית."
+    },
+    {
+      "id": "B7",
+      "category": "summary",
+      "type": "summary",
+      "prompt": "Summarise the scale, timing and human impact of the prisoner exchange.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לציין את המספרים, החלוקה לימים ומצבם או תגובותיהם של השבים.",
+      "expected_points": [
+        "Five hundred people from each side were exchanged on Tuesday",
+        "Hundreds more were due to be exchanged on Wednesday",
+        "The expected total was more than 3,000",
+        "Some freed Ukrainians were seriously ill or wounded and others had been held since 2022",
+        "Returnees called relatives and showed signs of mistreatment and malnourishment"
+      ]
+    },
+    {
+      "id": "B8",
+      "category": "factual_details",
+      "type": "short_answer",
+      "prompt": "Give four details showing how freed Ukrainian prisoners reacted or appeared on arrival.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש להביא ארבעה פרטים תיאוריים מדויקים מן הכתבה.",
+      "expected_points": [
+        "They were wrapped in Ukrainian flags",
+        "Many immediately phoned relatives",
+        "Some stood and breathed the cold air",
+        "Some met former comrades or fellow detainees",
+        "Sunken faces and shaven heads indicated mistreatment and malnourishment"
+      ]
+    },
+    {
+      "id": "B9",
+      "category": "inference",
+      "type": "written_response",
+      "prompt": "Why does the article remain cautious about the exchange leading to peace?",
+      "difficulty": "B",
+      "rubric_hebrew": "יש להשוות בין התקווה לבניית אמון לבין המשך הלחימה והסבל באוקראינה.",
+      "expected_points": [
+        "Exchanges and temporary truces could build trust",
+        "Many Ukrainians still face power cuts and bombardment",
+        "A missile attack on Kyiv killed at least seven people and injured ten on Tuesday",
+        "The continuing violence makes a path to peace difficult to see"
+      ]
+    },
+    {
+      "id": "B10",
+      "category": "written_expression",
+      "type": "written_response",
+      "prompt": "Explain the roles of Belarus, the United States, Russia and Ukraine in arranging or carrying out the exchange.",
+      "difficulty": "B",
+      "rubric_hebrew": "יש לתאר בקצרה את תפקידו של כל אחד מארבעת הגורמים לפי הכתבה.",
+      "expected_points": [
+        "The exchange itself took place in Belarus",
+        "Russia and Ukraine supplied and received the prisoners",
+        "The swap was agreed in trilateral talks with the United States in Abu Dhabi",
+        "Donald Trump confirmed it after speaking with Vladimir Putin",
+        "US envoys were expected to attend the next stage"
+      ]
+    }
+  ]
+}
