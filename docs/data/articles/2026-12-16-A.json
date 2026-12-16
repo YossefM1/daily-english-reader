@@ -1,0 +1,600 @@
+{
+  "date": "2026-12-16",
+  "id": "A",
+  "level": "A",
+  "level_label": "A — Easier English",
+  "title": "Tesco plans grocery deliveries by drone",
+  "source": "BBC",
+  "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o",
+  "published_at": "2026-12-16T00:16:03+00:00",
+  "age_hours_at_selection": 1.95,
+  "word_count": 596,
+  "generated_at": "2026-12-16T02:12:49.238285+00:00",
+  "difficulty_reason": "Short, direct report with a clear single story and simple structure; mostly B1/B2 everyday business and technology vocabulary, needing little background knowledge.",
+  "settings": {
+    "source_mode": "BBC-only",
+    "freshness_limit_hours": 12.0,
+    "history_exclusion": true,
+    "vocabulary_count": 25,
+    "quiz_enabled": true
+  },
+  "words": [
+    {
+      "word": "groceries",
+      "lemma": "grocery",
+      "level": "B1",
+      "hebrew": "מִצְרְכֵי מָזוֹן",
+      "explanation_hebrew": "מוצרי מזון וצריכה יומיומית הנקנים בחנות",
+      "pronunciation_hebrew": "גְּרוֹסֶרִיז",
+      "example": "I bought groceries for the week."
+    },
+    {
+      "word": "deliver",
+      "lemma": "deliver",
+      "level": "B1",
+      "hebrew": "לְסַפֵּק",
+      "explanation_hebrew": "להביא מוצר או חבילה אל הלקוח",
+      "pronunciation_hebrew": "דִּילִיבֶר",
+      "example": "They deliver food to your home."
+    },
+    {
+      "word": "trial",
+      "lemma": "trial",
+      "level": "B1",
+      "hebrew": "נִסּוּי",
+      "explanation_hebrew": "בדיקה ראשונית כדי לראות אם משהו עובד",
+      "pronunciation_hebrew": "טְרַייאַל",
+      "example": "The company is running a trial."
+    },
+    {
+      "word": "retailer",
+      "lemma": "retailer",
+      "level": "B2",
+      "hebrew": "קִמְעוֹנַאי",
+      "explanation_hebrew": "חברה שמוכרת מוצרים ישירות ללקוחות",
+      "pronunciation_hebrew": "רִיטֵיילֶר",
+      "example": "The retailer sells food and clothes."
+    },
+    {
+      "word": "submitted",
+      "lemma": "submit",
+      "level": "B2",
+      "hebrew": "הִגִּישׁ",
+      "explanation_hebrew": "מסר מסמך או בקשה לאישור רשמי",
+      "pronunciation_hebrew": "סַבְּמִיטֶד",
+      "example": "She submitted the form on time."
+    },
+    {
+      "word": "outskirts",
+      "lemma": "outskirts",
+      "level": "B2",
+      "hebrew": "פַּאֲתֵי הָעִיר",
+      "explanation_hebrew": "האזורים שבקצה העיר",
+      "pronunciation_hebrew": "אַאוּטְסְקֶרְטְס",
+      "example": "They live on the outskirts of town."
+    },
+    {
+      "word": "packages",
+      "lemma": "package",
+      "level": "B1",
+      "hebrew": "חֲבִילוֹת",
+      "explanation_hebrew": "פריטים ארוזים המוכנים למשלוח",
+      "pronunciation_hebrew": "פֶּקִגִ'יז",
+      "example": "The drone carries small packages."
+    },
+    {
+      "word": "weighing",
+      "lemma": "weigh",
+      "level": "B1",
+      "hebrew": "שׁוֹקֵל",
+      "explanation_hebrew": "בעל משקל מסוים",
+      "pronunciation_hebrew": "וֵוייאִינְג",
+      "example": "A box weighing two kilos."
+    },
+    {
+      "word": "essentials",
+      "lemma": "essential",
+      "level": "B2",
+      "hebrew": "מוּצָרִים חִיּוּנִיִּים",
+      "explanation_hebrew": "דברים בסיסיים שחייבים",
+      "pronunciation_hebrew": "אֶסֶנְשֶׁלְז",
+      "example": "Milk and bread are essentials."
+    },
+    {
+      "word": "convenience",
+      "lemma": "convenience",
+      "level": "B2",
+      "hebrew": "נוֹחוּת",
+      "explanation_hebrew": "קלות ונוחות בשימוש או בקנייה",
+      "pronunciation_hebrew": "קוֹנְבִינְיֶנְס",
+      "example": "Online shopping offers convenience."
+    },
+    {
+      "word": "flexible",
+      "lemma": "flexible",
+      "level": "B1",
+      "hebrew": "גָּמִישׁ",
+      "explanation_hebrew": "שאפשר להתאים בקלות למצבים שונים",
+      "pronunciation_hebrew": "פְלֶקְסִיבְּל",
+      "example": "We offer a flexible option."
+    },
+    {
+      "word": "hover",
+      "lemma": "hover",
+      "level": "B2",
+      "hebrew": "לְרַחֵף",
+      "explanation_hebrew": "להישאר באוויר במקום אחד",
+      "pronunciation_hebrew": "הוֹבֶר",
+      "example": "The drone can hover above the garden."
+    },
+    {
+      "word": "lowering",
+      "lemma": "lower",
+      "level": "B2",
+      "hebrew": "מוֹרִיד",
+      "explanation_hebrew": "מוריד משהו כלפי מטה בעדינות",
+      "pronunciation_hebrew": "לוֹאֶרִינְג",
+      "example": "Lowering the box to the ground."
+    },
+    {
+      "word": "cable",
+      "lemma": "cable",
+      "level": "B1",
+      "hebrew": "כֶּבֶל",
+      "explanation_hebrew": "חוט חזק שמחזיק או מחבר",
+      "pronunciation_hebrew": "קֵייבְּל",
+      "example": "The box hangs on a cable."
+    },
+    {
+      "word": "approved",
+      "lemma": "approve",
+      "level": "B1",
+      "hebrew": "אִישֵּׁר",
+      "explanation_hebrew": "נתן הסכמה רשמית",
+      "pronunciation_hebrew": "אַפְּרוּבְד",
+      "example": "The council approved the plan."
+    },
+    {
+      "word": "airspace",
+      "lemma": "airspace",
+      "level": "B2",
+      "hebrew": "מֶרְחָב אֲוִירִי",
+      "explanation_hebrew": "האזור שבאוויר מעל שטח מסוים",
+      "pronunciation_hebrew": "אֵרְסְפֵּייס",
+      "example": "Drones share the same airspace."
+    },
+    {
+      "word": "collisions",
+      "lemma": "collision",
+      "level": "B2",
+      "hebrew": "הִתְנַגְּשׁוּיוֹת",
+      "explanation_hebrew": "מצב שבו שני גופים פוגעים זה בזה",
+      "pronunciation_hebrew": "קוֹלִיזְ'נְז",
+      "example": "They coordinate to avoid collisions."
+    },
+    {
+      "word": "modernise",
+      "lemma": "modernise",
+      "level": "B2",
+      "hebrew": "לְחַדֵּשׁ",
+      "explanation_hebrew": "להפוך למודרני ועדכני",
+      "pronunciation_hebrew": "מוֹדֶרְנַייז",
+      "example": "They want to modernise the airspace."
+    },
+    {
+      "word": "enable",
+      "lemma": "enable",
+      "level": "B2",
+      "hebrew": "לְאַפְשֵׁר",
+      "explanation_hebrew": "לתת אפשרות לעשות משהו",
+      "pronunciation_hebrew": "אֶנֵייבְּל",
+      "example": "This will enable faster delivery."
+    },
+    {
+      "word": "routine",
+      "lemma": "routine",
+      "level": "B1",
+      "hebrew": "שִׁגְרָתִי",
+      "explanation_hebrew": "רגיל, קבוע וחוזר על עצמו",
+      "pronunciation_hebrew": "רוּטִין",
+      "example": "Routine deliveries happen every day."
+    },
+    {
+      "word": "milestone",
+      "lemma": "milestone",
+      "level": "B2",
+      "hebrew": "אֶבֶן דֶּרֶךְ",
+      "explanation_hebrew": "הישג חשוב בדרך להתקדמות",
+      "pronunciation_hebrew": "מַיילְסְטוֹן",
+      "example": "This is a major milestone."
+    },
+    {
+      "word": "sustainable",
+      "lemma": "sustainable",
+      "level": "B2",
+      "hebrew": "בַּר-קַיָּמָא",
+      "explanation_hebrew": "שאפשר לקיים לאורך זמן בלי לפגוע בסביבה",
+      "pronunciation_hebrew": "סַסְטֵיינֶבְּל",
+      "example": "They want sustainable logistics."
+    },
+    {
+      "word": "logistics",
+      "lemma": "logistics",
+      "level": "B2",
+      "hebrew": "לוֹגִיסְטִיקָה",
+      "explanation_hebrew": "ניהול והובלה של מוצרים",
+      "pronunciation_hebrew": "לוֹגִ'יסְטִיקְס",
+      "example": "Fast logistics help the business."
+    },
+    {
+      "word": "dedicated",
+      "lemma": "dedicated",
+      "level": "B2",
+      "hebrew": "יִעוּדִי",
+      "explanation_hebrew": "מיועד למטרה אחת בלבד",
+      "pronunciation_hebrew": "דֶּדִיקֵייטֶד",
+      "example": "They plan a dedicated drone base."
+    },
+    {
+      "word": "viable",
+      "lemma": "viable",
+      "level": "B2",
+      "hebrew": "בַּר-בִּיצּוּעַ",
+      "explanation_hebrew": "אפשרי ומעשי, בעיקר מבחינה כלכלית",
+      "pronunciation_hebrew": "וַוייאַבְּל",
+      "example": "The service must be commercially viable."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "A-q1",
+      "word": "groceries",
+      "type": "english_to_hebrew",
+      "question": "What does “groceries” mean?",
+      "options": [
+        "נִסּוּי",
+        "מִצְרְכֵי מָזוֹן",
+        "קִמְעוֹנַאי",
+        "לְסַפֵּק"
+      ],
+      "correct_answer": "מִצְרְכֵי מָזוֹן",
+      "explanation_hebrew": "groceries = מִצְרְכֵי מָזוֹן (מוצרי מזון וצריכה יומיומית הנקנים בחנות)"
+    },
+    {
+      "id": "A-q2",
+      "word": "deliver",
+      "type": "hebrew_to_english",
+      "question": "מה המילה באנגלית ל-“לְסַפֵּק”?",
+      "options": [
+        "deliver",
+        "submitted",
+        "retailer",
+        "trial"
+      ],
+      "correct_answer": "deliver",
+      "explanation_hebrew": "לְסַפֵּק = deliver (להביא מוצר או חבילה אל הלקוח)"
+    },
+    {
+      "id": "A-q3",
+      "word": "trial",
+      "type": "english_to_hebrew",
+      "question": "What does “trial” mean?",
+      "options": [
+        "הִגִּישׁ",
+        "נִסּוּי",
+        "קִמְעוֹנַאי",
+        "פַּאֲתֵי הָעִיר"
+      ],
+      "correct_answer": "נִסּוּי",
+      "explanation_hebrew": "trial = נִסּוּי (בדיקה ראשונית כדי לראות אם משהו עובד)"
+    },
+    {
+      "id": "A-q4",
+      "word": "retailer",
+      "type": "hebrew_to_english",
+      "question": "מה המילה באנגלית ל-“קִמְעוֹנַאי”?",
+      "options": [
+        "packages",
+        "submitted",
+        "retailer",
+        "outskirts"
+      ],
+      "correct_answer": "retailer",
+      "explanation_hebrew": "קִמְעוֹנַאי = retailer (חברה שמוכרת מוצרים ישירות ללקוחות)"
+    },
+    {
+      "id": "A-q5",
+      "word": "submitted",
+      "type": "english_to_hebrew",
+      "question": "What does “submitted” mean?",
+      "options": [
+        "שׁוֹקֵל",
+        "חֲבִילוֹת",
+        "הִגִּישׁ",
+        "פַּאֲתֵי הָעִיר"
+      ],
+      "correct_answer": "הִגִּישׁ",
+      "explanation_hebrew": "submitted = הִגִּישׁ (מסר מסמך או בקשה לאישור רשמי)"
+    },
+    {
+      "id": "A-q6",
+      "word": "outskirts",
+      "type": "hebrew_to_english",
+      "question": "מה המילה באנגלית ל-“פַּאֲתֵי הָעִיר”?",
+      "options": [
+        "outskirts",
+        "essentials",
+        "weighing",
+        "packages"
+      ],
+      "correct_answer": "outskirts",
+      "explanation_hebrew": "פַּאֲתֵי הָעִיר = outskirts (האזורים שבקצה העיר)"
+    },
+    {
+      "id": "A-q7",
+      "word": "packages",
+      "type": "english_to_hebrew",
+      "question": "What does “packages” mean?",
+      "options": [
+        "נוֹחוּת",
+        "שׁוֹקֵל",
+        "מוּצָרִים חִיּוּנִיִּים",
+        "חֲבִילוֹת"
+      ],
+      "correct_answer": "חֲבִילוֹת",
+      "explanation_hebrew": "packages = חֲבִילוֹת (פריטים ארוזים המוכנים למשלוח)"
+    },
+    {
+      "id": "A-q8",
+      "word": "weighing",
+      "type": "hebrew_to_english",
+      "question": "מה המילה באנגלית ל-“שׁוֹקֵל”?",
+      "options": [
+        "convenience",
+        "weighing",
+        "essentials",
+        "flexible"
+      ],
+      "correct_answer": "weighing",
+      "explanation_hebrew": "שׁוֹקֵל = weighing (בעל משקל מסוים)"
+    },
+    {
+      "id": "A-q9",
+      "word": "essentials",
+      "type": "english_to_hebrew",
+      "question": "What does “essentials” mean?",
+      "options": [
+        "לְרַחֵף",
+        "נוֹחוּת",
+        "גָּמִישׁ",
+        "מוּצָרִים חִיּוּנִיִּים"
+      ],
+      "correct_answer": "מוּצָרִים חִיּוּנִיִּים",
+      "explanation_hebrew": "essentials = מוּצָרִים חִיּוּנִיִּים (דברים בסיסיים שחייבים)"
+    },
+    {
+      "id": "A-q10",
+      "word": "convenience",
+      "type": "hebrew_to_english",
+      "question": "מה המילה באנגלית ל-“נוֹחוּת”?",
+      "options": [
+        "hover",
+        "convenience",
+        "lowering",
+        "flexible"
+      ],
+      "correct_answer": "convenience",
+      "explanation_hebrew": "נוֹחוּת = convenience (קלות ונוחות בשימוש או בקנייה)"
+    },
+    {
+      "id": "A-q11",
+      "word": "flexible",
+      "type": "english_to_hebrew",
+      "question": "What does “flexible” mean?",
+      "options": [
+        "לְרַחֵף",
+        "גָּמִישׁ",
+        "מוֹרִיד",
+        "כֶּבֶל"
+      ],
+      "correct_answer": "גָּמִישׁ",
+      "explanation_hebrew": "flexible = גָּמִישׁ (שאפשר להתאים בקלות למצבים שונים)"
+    },
+    {
+      "id": "A-q12",
+      "word": "hover",
+      "type": "hebrew_to_english",
+      "question": "מה המילה באנגלית ל-“לְרַחֵף”?",
+      "options": [
+        "cable",
+        "approved",
+        "hover",
+        "lowering"
+      ],
+      "correct_answer": "hover",
+      "explanation_hebrew": "לְרַחֵף = hover (להישאר באוויר במקום אחד)"
+    },
+    {
+      "id": "A-q13",
+      "word": "lowering",
+      "type": "english_to_hebrew",
+      "question": "What does “lowering” mean?",
+      "options": [
+        "מֶרְחָב אֲוִירִי",
+        "אִישֵּׁר",
+        "כֶּבֶל",
+        "מוֹרִיד"
+      ],
+      "correct_answer": "מוֹרִיד",
+      "explanation_hebrew": "lowering = מוֹרִיד (מוריד משהו כלפי מטה בעדינות)"
+    },
+    {
+      "id": "A-q14",
+      "word": "cable",
+      "type": "hebrew_to_english",
+      "question": "מה המילה באנגלית ל-“כֶּבֶל”?",
+      "options": [
+        "airspace",
+        "collisions",
+        "cable",
+        "approved"
+      ],
+      "correct_answer": "cable",
+      "explanation_hebrew": "כֶּבֶל = cable (חוט חזק שמחזיק או מחבר)"
+    },
+    {
+      "id": "A-q15",
+      "word": "approved",
+      "type": "english_to_hebrew",
+      "question": "What does “approved” mean?",
+      "options": [
+        "אִישֵּׁר",
+        "לְחַדֵּשׁ",
+        "מֶרְחָב אֲוִירִי",
+        "הִתְנַגְּשׁוּיוֹת"
+      ],
+      "correct_answer": "אִישֵּׁר",
+      "explanation_hebrew": "approved = אִישֵּׁר (נתן הסכמה רשמית)"
+    },
+    {
+      "id": "A-q16",
+      "word": "airspace",
+      "type": "hebrew_to_english",
+      "question": "מה המילה באנגלית ל-“מֶרְחָב אֲוִירִי”?",
+      "options": [
+        "airspace",
+        "modernise",
+        "enable",
+        "collisions"
+      ],
+      "correct_answer": "airspace",
+      "explanation_hebrew": "מֶרְחָב אֲוִירִי = airspace (האזור שבאוויר מעל שטח מסוים)"
+    },
+    {
+      "id": "A-q17",
+      "word": "collisions",
+      "type": "english_to_hebrew",
+      "question": "What does “collisions” mean?",
+      "options": [
+        "שִׁגְרָתִי",
+        "לְחַדֵּשׁ",
+        "הִתְנַגְּשׁוּיוֹת",
+        "לְאַפְשֵׁר"
+      ],
+      "correct_answer": "הִתְנַגְּשׁוּיוֹת",
+      "explanation_hebrew": "collisions = הִתְנַגְּשׁוּיוֹת (מצב שבו שני גופים פוגעים זה בזה)"
+    },
+    {
+      "id": "A-q18",
+      "word": "modernise",
+      "type": "hebrew_to_english",
+      "question": "מה המילה באנגלית ל-“לְחַדֵּשׁ”?",
+      "options": [
+        "milestone",
+        "enable",
+        "routine",
+        "modernise"
+      ],
+      "correct_answer": "modernise",
+      "explanation_hebrew": "לְחַדֵּשׁ = modernise (להפוך למודרני ועדכני)"
+    },
+    {
+      "id": "A-q19",
+      "word": "enable",
+      "type": "english_to_hebrew",
+      "question": "What does “enable” mean?",
+      "options": [
+        "בַּר-קַיָּמָא",
+        "לְאַפְשֵׁר",
+        "שִׁגְרָתִי",
+        "אֶבֶן דֶּרֶךְ"
+      ],
+      "correct_answer": "לְאַפְשֵׁר",
+      "explanation_hebrew": "enable = לְאַפְשֵׁר (לתת אפשרות לעשות משהו)"
+    },
+    {
+      "id": "A-q20",
+      "word": "routine",
+      "type": "hebrew_to_english",
+      "question": "מה המילה באנגלית ל-“שִׁגְרָתִי”?",
+      "options": [
+        "milestone",
+        "routine",
+        "logistics",
+        "sustainable"
+      ],
+      "correct_answer": "routine",
+      "explanation_hebrew": "שִׁגְרָתִי = routine (רגיל, קבוע וחוזר על עצמו)"
+    },
+    {
+      "id": "A-q21",
+      "word": "milestone",
+      "type": "english_to_hebrew",
+      "question": "What does “milestone” mean?",
+      "options": [
+        "יִעוּדִי",
+        "אֶבֶן דֶּרֶךְ",
+        "לוֹגִיסְטִיקָה",
+        "בַּר-קַיָּמָא"
+      ],
+      "correct_answer": "אֶבֶן דֶּרֶךְ",
+      "explanation_hebrew": "milestone = אֶבֶן דֶּרֶךְ (הישג חשוב בדרך להתקדמות)"
+    },
+    {
+      "id": "A-q22",
+      "word": "sustainable",
+      "type": "hebrew_to_english",
+      "question": "מה המילה באנגלית ל-“בַּר-קַיָּמָא”?",
+      "options": [
+        "logistics",
+        "viable",
+        "dedicated",
+        "sustainable"
+      ],
+      "correct_answer": "sustainable",
+      "explanation_hebrew": "בַּר-קַיָּמָא = sustainable (שאפשר לקיים לאורך זמן בלי לפגוע בסביבה)"
+    },
+    {
+      "id": "A-q23",
+      "word": "logistics",
+      "type": "english_to_hebrew",
+      "question": "What does “logistics” mean?",
+      "options": [
+        "בַּר-בִּיצּוּעַ",
+        "מִצְרְכֵי מָזוֹן",
+        "לוֹגִיסְטִיקָה",
+        "יִעוּדִי"
+      ],
+      "correct_answer": "לוֹגִיסְטִיקָה",
+      "explanation_hebrew": "logistics = לוֹגִיסְטִיקָה (ניהול והובלה של מוצרים)"
+    },
+    {
+      "id": "A-q24",
+      "word": "dedicated",
+      "type": "hebrew_to_english",
+      "question": "מה המילה באנגלית ל-“יִעוּדִי”?",
+      "options": [
+        "viable",
+        "dedicated",
+        "groceries",
+        "deliver"
+      ],
+      "correct_answer": "dedicated",
+      "explanation_hebrew": "יִעוּדִי = dedicated (מיועד למטרה אחת בלבד)"
+    },
+    {
+      "id": "A-q25",
+      "word": "viable",
+      "type": "english_to_hebrew",
+      "question": "What does “viable” mean?",
+      "options": [
+        "לְסַפֵּק",
+        "מִצְרְכֵי מָזוֹן",
+        "נִסּוּי",
+        "בַּר-בִּיצּוּעַ"
+      ],
+      "correct_answer": "בַּר-בִּיצּוּעַ",
+      "explanation_hebrew": "viable = בַּר-בִּיצּוּעַ (אפשרי ומעשי, בעיקר מבחינה כלכלית)"
+    }
+  ]
+}
