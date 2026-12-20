@@ -1,0 +1,600 @@
+{
+  "date": "2026-12-20",
+  "id": "C",
+  "level": "C",
+  "level_label": "C — Advanced English",
+  "title": "AI bot phone calls are turning the tables on call centres",
+  "source": "BBC",
+  "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+  "published_at": "2026-12-20T00:40:33+00:00",
+  "age_hours_at_selection": 1.53,
+  "word_count": 1116,
+  "generated_at": "2026-12-20T02:12:19.874346+00:00",
+  "difficulty_reason": "Longer, information-dense feature on AI, regulation and business, with analytical style and more B2/C1/C2 vocabulary.",
+  "settings": {
+    "source_mode": "BBC-only",
+    "freshness_limit_hours": 12.0,
+    "history_exclusion": true,
+    "vocabulary_count": 25,
+    "quiz_enabled": true
+  },
+  "words": [
+    {
+      "word": "frustrated",
+      "lemma": "frustrated",
+      "level": "B2",
+      "hebrew": "מתוסכל",
+      "explanation_hebrew": "מרגיש כעס ואכזבה כשדבר לא מצליח",
+      "pronunciation_hebrew": "פְרַסְטְרֵייטֶד",
+      "example": "She felt frustrated with the slow service."
+    },
+    {
+      "word": "synthetic",
+      "lemma": "synthetic",
+      "level": "C1",
+      "hebrew": "מלאכותי, סינתטי",
+      "explanation_hebrew": "מיוצר באופן מלאכותי, לא טבעי",
+      "pronunciation_hebrew": "סִינְתֶטִיק",
+      "example": "The toy was made of synthetic material."
+    },
+    {
+      "word": "rapidly",
+      "lemma": "rapidly",
+      "level": "B2",
+      "hebrew": "במהירות",
+      "explanation_hebrew": "בקצב מהיר מאוד",
+      "pronunciation_hebrew": "רַפִּידְלִי",
+      "example": "The technology is changing rapidly."
+    },
+    {
+      "word": "analysing",
+      "lemma": "analyse",
+      "level": "B2",
+      "hebrew": "מנתח",
+      "explanation_hebrew": "לבחון משהו בפירוט כדי להבין אותו",
+      "pronunciation_hebrew": "אַנַלַייזִינְג",
+      "example": "She is analysing the survey results."
+    },
+    {
+      "word": "infancy",
+      "lemma": "infancy",
+      "level": "C1",
+      "hebrew": "ראשית הדרך, חיתולים",
+      "explanation_hebrew": "השלב המוקדם מאוד של משהו",
+      "pronunciation_hebrew": "אִינְפַנְסִי",
+      "example": "The project is still in its infancy."
+    },
+    {
+      "word": "experimented",
+      "lemma": "experiment",
+      "level": "B2",
+      "hebrew": "התנסה, ערך ניסוי",
+      "explanation_hebrew": "לנסות משהו כדי לראות מה קורה",
+      "pronunciation_hebrew": "אֶקְסְפֶּרִימֶנְטֶד",
+      "example": "They experimented with a new method."
+    },
+    {
+      "word": "potential",
+      "lemma": "potential",
+      "level": "B2",
+      "hebrew": "פוטנציאל, אפשרות",
+      "explanation_hebrew": "יכולת להתפתח או להצליח בעתיד",
+      "pronunciation_hebrew": "פּוֹטֶנְשֶׁל",
+      "example": "The plan has great potential."
+    },
+    {
+      "word": "pitfalls",
+      "lemma": "pitfall",
+      "level": "C1",
+      "hebrew": "מהמורות, מכשולים",
+      "explanation_hebrew": "בעיות נסתרות שקל ליפול בהן",
+      "pronunciation_hebrew": "פִּיטְפוֹלְז",
+      "example": "Be aware of the pitfalls of borrowing money."
+    },
+    {
+      "word": "dutifully",
+      "lemma": "dutifully",
+      "level": "C1",
+      "hebrew": "בצייתנות, במסירות",
+      "explanation_hebrew": "בצורה ממושמעת, כפי שנדרש",
+      "pronunciation_hebrew": "דְיוּטִיפוּלִי",
+      "example": "He dutifully followed the instructions."
+    },
+    {
+      "word": "voyeuristic",
+      "lemma": "voyeuristic",
+      "level": "C2",
+      "hebrew": "מציצני",
+      "explanation_hebrew": "קשור להנאה מצפייה בחיי אחרים",
+      "pronunciation_hebrew": "ווֹיֶריסְטִיק",
+      "example": "The show felt a little voyeuristic."
+    },
+    {
+      "word": "transcribed",
+      "lemma": "transcribe",
+      "level": "C1",
+      "hebrew": "תומלל",
+      "explanation_hebrew": "הפך דיבור לטקסט כתוב",
+      "pronunciation_hebrew": "טְרַנְסְקְרַייבְּד",
+      "example": "The interview was transcribed word for word."
+    },
+    {
+      "word": "substitute",
+      "lemma": "substitute",
+      "level": "B2",
+      "hebrew": "תחליף",
+      "explanation_hebrew": "דבר שבא במקום דבר אחר",
+      "pronunciation_hebrew": "סַבְּסְטִיטְיוּט",
+      "example": "They used a substitute for sugar."
+    },
+    {
+      "word": "delegating",
+      "lemma": "delegate",
+      "level": "C1",
+      "hebrew": "מאציל, מעביר אחריות",
+      "explanation_hebrew": "למסור משימה למישהו אחר",
+      "pronunciation_hebrew": "דֶלֶגֵייטִינְג",
+      "example": "Delegating tasks saves time."
+    },
+    {
+      "word": "gauge",
+      "lemma": "gauge",
+      "level": "C1",
+      "hebrew": "להעריך, לאמוד",
+      "explanation_hebrew": "לנסות למדוד או להעריך משהו",
+      "pronunciation_hebrew": "גֵייג'",
+      "example": "It is hard to gauge his reaction."
+    },
+    {
+      "word": "automated",
+      "lemma": "automated",
+      "level": "B2",
+      "hebrew": "אוטומטי, ממוכן",
+      "explanation_hebrew": "פועל על ידי מכונה בלי אדם",
+      "pronunciation_hebrew": "אוֹטוֹמֵייטֶד",
+      "example": "The factory uses an automated system."
+    },
+    {
+      "word": "authorise",
+      "lemma": "authorise",
+      "level": "C1",
+      "hebrew": "לאשר, להסמיך",
+      "explanation_hebrew": "לתת רשות רשמית למשהו",
+      "pronunciation_hebrew": "אוֹתוֹרַייז",
+      "example": "Only a manager can authorise the payment."
+    },
+    {
+      "word": "explicitly",
+      "lemma": "explicitly",
+      "level": "C1",
+      "hebrew": "במפורש",
+      "explanation_hebrew": "בצורה ברורה וישירה",
+      "pronunciation_hebrew": "אֶקְסְפְּלִיסִיטְלִי",
+      "example": "The rules explicitly forbid it."
+    },
+    {
+      "word": "obligation",
+      "lemma": "obligation",
+      "level": "B2",
+      "hebrew": "חובה",
+      "explanation_hebrew": "משהו שאדם מחויב לעשות",
+      "pronunciation_hebrew": "אוֹבְּלִיגֵיישֶׁן",
+      "example": "You are under no obligation to buy."
+    },
+    {
+      "word": "validity",
+      "lemma": "validity",
+      "level": "C1",
+      "hebrew": "תוקף, תקפות",
+      "explanation_hebrew": "המידה שבה משהו נכון או חוקי",
+      "pronunciation_hebrew": "וַלִידִיטִי",
+      "example": "They questioned the validity of the claim."
+    },
+    {
+      "word": "jeopardy",
+      "lemma": "jeopardy",
+      "level": "C2",
+      "hebrew": "סכנה",
+      "explanation_hebrew": "מצב של סיכון ממשי",
+      "pronunciation_hebrew": "ג'ֶפֶּרְדִי",
+      "example": "His safety was in jeopardy."
+    },
+    {
+      "word": "emerging",
+      "lemma": "emerge",
+      "level": "B2",
+      "hebrew": "מתהווה, מתפתח",
+      "explanation_hebrew": "שמתחיל להופיע או להתפתח",
+      "pronunciation_hebrew": "אִימֶרְגִ'ינְג",
+      "example": "Electric cars are an emerging market."
+    },
+    {
+      "word": "safeguards",
+      "lemma": "safeguard",
+      "level": "C1",
+      "hebrew": "אמצעי הגנה",
+      "explanation_hebrew": "כללים שנועדו להגן על מישהו",
+      "pronunciation_hebrew": "סֵייפְגַארְדְז",
+      "example": "New safeguards protect customers."
+    },
+    {
+      "word": "noticeable",
+      "lemma": "noticeable",
+      "level": "B2",
+      "hebrew": "מורגש, בולט",
+      "explanation_hebrew": "קל להבחין בו",
+      "pronunciation_hebrew": "נוֹטִיסֶבְּל",
+      "example": "There was a noticeable change in her mood."
+    },
+    {
+      "word": "consumers",
+      "lemma": "consumer",
+      "level": "B2",
+      "hebrew": "צרכנים",
+      "explanation_hebrew": "אנשים שקונים מוצרים או שירותים",
+      "pronunciation_hebrew": "קוֹנְסְיוּמֶרְז",
+      "example": "The new rule protects consumers."
+    },
+    {
+      "word": "nefarious",
+      "lemma": "nefarious",
+      "level": "C2",
+      "hebrew": "זדוני, נבזי",
+      "explanation_hebrew": "רע ולא חוקי במכוון",
+      "pronunciation_hebrew": "נֶפֵריאֶס",
+      "example": "The money was used for nefarious purposes."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "C-q1",
+      "word": "frustrated",
+      "type": "english_to_hebrew",
+      "question": "What does “frustrated” mean?",
+      "options": [
+        "מתוסכל",
+        "מנתח",
+        "במהירות",
+        "מלאכותי, סינתטי"
+      ],
+      "correct_answer": "מתוסכל",
+      "explanation_hebrew": "“frustrated” פירושו מתוסכל."
+    },
+    {
+      "id": "C-q2",
+      "word": "synthetic",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מלאכותי, סינתטי”?",
+      "options": [
+        "rapidly",
+        "synthetic",
+        "analysing",
+        "infancy"
+      ],
+      "correct_answer": "synthetic",
+      "explanation_hebrew": "המילה “synthetic” פירושה מלאכותי, סינתטי."
+    },
+    {
+      "id": "C-q3",
+      "word": "rapidly",
+      "type": "english_to_hebrew",
+      "question": "What does “rapidly” mean?",
+      "options": [
+        "ראשית הדרך, חיתולים",
+        "התנסה, ערך ניסוי",
+        "במהירות",
+        "מנתח"
+      ],
+      "correct_answer": "במהירות",
+      "explanation_hebrew": "“rapidly” פירושו במהירות."
+    },
+    {
+      "id": "C-q4",
+      "word": "analysing",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מנתח”?",
+      "options": [
+        "infancy",
+        "experimented",
+        "analysing",
+        "potential"
+      ],
+      "correct_answer": "analysing",
+      "explanation_hebrew": "המילה “analysing” פירושה מנתח."
+    },
+    {
+      "id": "C-q5",
+      "word": "infancy",
+      "type": "english_to_hebrew",
+      "question": "What does “infancy” mean?",
+      "options": [
+        "ראשית הדרך, חיתולים",
+        "מהמורות, מכשולים",
+        "התנסה, ערך ניסוי",
+        "פוטנציאל, אפשרות"
+      ],
+      "correct_answer": "ראשית הדרך, חיתולים",
+      "explanation_hebrew": "“infancy” פירושו ראשית הדרך, חיתולים."
+    },
+    {
+      "id": "C-q6",
+      "word": "experimented",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “התנסה, ערך ניסוי”?",
+      "options": [
+        "pitfalls",
+        "dutifully",
+        "potential",
+        "experimented"
+      ],
+      "correct_answer": "experimented",
+      "explanation_hebrew": "המילה “experimented” פירושה התנסה, ערך ניסוי."
+    },
+    {
+      "id": "C-q7",
+      "word": "potential",
+      "type": "english_to_hebrew",
+      "question": "What does “potential” mean?",
+      "options": [
+        "בצייתנות, במסירות",
+        "פוטנציאל, אפשרות",
+        "מהמורות, מכשולים",
+        "מציצני"
+      ],
+      "correct_answer": "פוטנציאל, אפשרות",
+      "explanation_hebrew": "“potential” פירושו פוטנציאל, אפשרות."
+    },
+    {
+      "id": "C-q8",
+      "word": "pitfalls",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מהמורות, מכשולים”?",
+      "options": [
+        "transcribed",
+        "voyeuristic",
+        "pitfalls",
+        "dutifully"
+      ],
+      "correct_answer": "pitfalls",
+      "explanation_hebrew": "המילה “pitfalls” פירושה מהמורות, מכשולים."
+    },
+    {
+      "id": "C-q9",
+      "word": "dutifully",
+      "type": "english_to_hebrew",
+      "question": "What does “dutifully” mean?",
+      "options": [
+        "תומלל",
+        "תחליף",
+        "בצייתנות, במסירות",
+        "מציצני"
+      ],
+      "correct_answer": "בצייתנות, במסירות",
+      "explanation_hebrew": "“dutifully” פירושו בצייתנות, במסירות."
+    },
+    {
+      "id": "C-q10",
+      "word": "voyeuristic",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מציצני”?",
+      "options": [
+        "delegating",
+        "substitute",
+        "voyeuristic",
+        "transcribed"
+      ],
+      "correct_answer": "voyeuristic",
+      "explanation_hebrew": "המילה “voyeuristic” פירושה מציצני."
+    },
+    {
+      "id": "C-q11",
+      "word": "transcribed",
+      "type": "english_to_hebrew",
+      "question": "What does “transcribed” mean?",
+      "options": [
+        "מאציל, מעביר אחריות",
+        "תומלל",
+        "תחליף",
+        "להעריך, לאמוד"
+      ],
+      "correct_answer": "תומלל",
+      "explanation_hebrew": "“transcribed” פירושו תומלל."
+    },
+    {
+      "id": "C-q12",
+      "word": "substitute",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “תחליף”?",
+      "options": [
+        "substitute",
+        "gauge",
+        "automated",
+        "delegating"
+      ],
+      "correct_answer": "substitute",
+      "explanation_hebrew": "המילה “substitute” פירושה תחליף."
+    },
+    {
+      "id": "C-q13",
+      "word": "delegating",
+      "type": "english_to_hebrew",
+      "question": "What does “delegating” mean?",
+      "options": [
+        "לאשר, להסמיך",
+        "אוטומטי, ממוכן",
+        "להעריך, לאמוד",
+        "מאציל, מעביר אחריות"
+      ],
+      "correct_answer": "מאציל, מעביר אחריות",
+      "explanation_hebrew": "“delegating” פירושו מאציל, מעביר אחריות."
+    },
+    {
+      "id": "C-q14",
+      "word": "gauge",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “להעריך, לאמוד”?",
+      "options": [
+        "explicitly",
+        "authorise",
+        "automated",
+        "gauge"
+      ],
+      "correct_answer": "gauge",
+      "explanation_hebrew": "המילה “gauge” פירושה להעריך, לאמוד."
+    },
+    {
+      "id": "C-q15",
+      "word": "automated",
+      "type": "english_to_hebrew",
+      "question": "What does “automated” mean?",
+      "options": [
+        "חובה",
+        "אוטומטי, ממוכן",
+        "לאשר, להסמיך",
+        "במפורש"
+      ],
+      "correct_answer": "אוטומטי, ממוכן",
+      "explanation_hebrew": "“automated” פירושו אוטומטי, ממוכן."
+    },
+    {
+      "id": "C-q16",
+      "word": "authorise",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “לאשר, להסמיך”?",
+      "options": [
+        "explicitly",
+        "obligation",
+        "authorise",
+        "validity"
+      ],
+      "correct_answer": "authorise",
+      "explanation_hebrew": "המילה “authorise” פירושה לאשר, להסמיך."
+    },
+    {
+      "id": "C-q17",
+      "word": "explicitly",
+      "type": "english_to_hebrew",
+      "question": "What does “explicitly” mean?",
+      "options": [
+        "תוקף, תקפות",
+        "במפורש",
+        "חובה",
+        "סכנה"
+      ],
+      "correct_answer": "במפורש",
+      "explanation_hebrew": "“explicitly” פירושו במפורש."
+    },
+    {
+      "id": "C-q18",
+      "word": "obligation",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “חובה”?",
+      "options": [
+        "validity",
+        "obligation",
+        "jeopardy",
+        "emerging"
+      ],
+      "correct_answer": "obligation",
+      "explanation_hebrew": "המילה “obligation” פירושה חובה."
+    },
+    {
+      "id": "C-q19",
+      "word": "validity",
+      "type": "english_to_hebrew",
+      "question": "What does “validity” mean?",
+      "options": [
+        "אמצעי הגנה",
+        "סכנה",
+        "מתהווה, מתפתח",
+        "תוקף, תקפות"
+      ],
+      "correct_answer": "תוקף, תקפות",
+      "explanation_hebrew": "“validity” פירושו תוקף, תקפות."
+    },
+    {
+      "id": "C-q20",
+      "word": "jeopardy",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “סכנה”?",
+      "options": [
+        "emerging",
+        "safeguards",
+        "noticeable",
+        "jeopardy"
+      ],
+      "correct_answer": "jeopardy",
+      "explanation_hebrew": "המילה “jeopardy” פירושה סכנה."
+    },
+    {
+      "id": "C-q21",
+      "word": "emerging",
+      "type": "english_to_hebrew",
+      "question": "What does “emerging” mean?",
+      "options": [
+        "אמצעי הגנה",
+        "מורגש, בולט",
+        "מתהווה, מתפתח",
+        "צרכנים"
+      ],
+      "correct_answer": "מתהווה, מתפתח",
+      "explanation_hebrew": "“emerging” פירושו מתהווה, מתפתח."
+    },
+    {
+      "id": "C-q22",
+      "word": "safeguards",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “אמצעי הגנה”?",
+      "options": [
+        "consumers",
+        "noticeable",
+        "safeguards",
+        "nefarious"
+      ],
+      "correct_answer": "safeguards",
+      "explanation_hebrew": "המילה “safeguards” פירושה אמצעי הגנה."
+    },
+    {
+      "id": "C-q23",
+      "word": "noticeable",
+      "type": "english_to_hebrew",
+      "question": "What does “noticeable” mean?",
+      "options": [
+        "צרכנים",
+        "מתוסכל",
+        "זדוני, נבזי",
+        "מורגש, בולט"
+      ],
+      "correct_answer": "מורגש, בולט",
+      "explanation_hebrew": "“noticeable” פירושו מורגש, בולט."
+    },
+    {
+      "id": "C-q24",
+      "word": "consumers",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “צרכנים”?",
+      "options": [
+        "frustrated",
+        "synthetic",
+        "nefarious",
+        "consumers"
+      ],
+      "correct_answer": "consumers",
+      "explanation_hebrew": "המילה “consumers” פירושה צרכנים."
+    },
+    {
+      "id": "C-q25",
+      "word": "nefarious",
+      "type": "english_to_hebrew",
+      "question": "What does “nefarious” mean?",
+      "options": [
+        "מתוסכל",
+        "במהירות",
+        "מלאכותי, סינתטי",
+        "זדוני, נבזי"
+      ],
+      "correct_answer": "זדוני, נבזי",
+      "explanation_hebrew": "“nefarious” פירושו זדוני, נבזי."
+    }
+  ]
+}
