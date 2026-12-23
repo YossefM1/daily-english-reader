@@ -1,0 +1,600 @@
+{
+  "date": "2026-12-23",
+  "id": "C",
+  "level": "C",
+  "level_label": "C — Advanced English",
+  "title": "Why are tensions high between the US and Cuba right now?",
+  "source": "BBC",
+  "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
+  "published_at": "2026-12-22T21:44:53+00:00",
+  "age_hours_at_selection": 4.55,
+  "word_count": 1102,
+  "generated_at": "2026-12-23T02:17:38.732455+00:00",
+  "difficulty_reason": "Long, information-dense political analysis with complex sentences, diplomatic terminology and competing claims; needs background on US–Cuba relations.",
+  "settings": {
+    "source_mode": "BBC-only",
+    "freshness_limit_hours": 12.0,
+    "history_exclusion": true,
+    "vocabulary_count": 25,
+    "quiz_enabled": true
+  },
+  "words": [
+    {
+      "word": "topple",
+      "lemma": "topple",
+      "level": "C1",
+      "hebrew": "לְהַפִּיל (מִשְׁטָר)",
+      "explanation_hebrew": "לְהַדִּיחַ שִׁלְטוֹן מִכִּסְאוֹ",
+      "pronunciation_hebrew": "טוֹפְּל",
+      "example": "They tried to topple the government."
+    },
+    {
+      "word": "communist",
+      "lemma": "communist",
+      "level": "B2",
+      "hebrew": "קוֹמוּנִיסְטִי",
+      "explanation_hebrew": "הַקָּשׁוּר לָאִידֵאוֹלוֹגְיָה הַקּוֹמוּנִיסְטִית",
+      "pronunciation_hebrew": "קוֹמְיוּנִיסְט",
+      "example": "It is a communist country."
+    },
+    {
+      "word": "administration",
+      "lemma": "administration",
+      "level": "B2",
+      "hebrew": "מִמְשָׁל / הַנְהָלָה",
+      "explanation_hebrew": "הַגּוּף הַשּׁוֹלֵט אוֹ הַמְּנַהֵל",
+      "pronunciation_hebrew": "אַדְמִינִיסְטְרֵיְשֶׁן",
+      "example": "The administration imposed new rules."
+    },
+    {
+      "word": "portrays",
+      "lemma": "portray",
+      "level": "C1",
+      "hebrew": "מְתָאֵר / מַצִּיג",
+      "explanation_hebrew": "מַצִּיג מִישֶׁהוּ אוֹ מַשֶּׁהוּ בְּאֹפֶן מְסֻיָּם",
+      "pronunciation_hebrew": "פּוֹרְטְרֵייְז",
+      "example": "The film portrays him as a hero."
+    },
+    {
+      "word": "blockade",
+      "lemma": "blockade",
+      "level": "C1",
+      "hebrew": "מָצוֹר / חֶסֶם",
+      "explanation_hebrew": "חֲסִימָה שֶׁמּוֹנַעַת מַעֲבַר סְחוֹרוֹת",
+      "pronunciation_hebrew": "בְּלוֹקֵייְד",
+      "example": "The navy imposed a blockade."
+    },
+    {
+      "word": "imposed",
+      "lemma": "impose",
+      "level": "B2",
+      "hebrew": "הֻטַּל / נִכְפָּה",
+      "explanation_hebrew": "הֻנְהַג בְּכֹחַ, לְרֹב חֹק אוֹ עֹנֶשׁ",
+      "pronunciation_hebrew": "אִימְפּוֹזְד",
+      "example": "New taxes were imposed on imports."
+    },
+    {
+      "word": "plunged",
+      "lemma": "plunge",
+      "level": "C1",
+      "hebrew": "שִׁקֵּעַ / צָלַל",
+      "explanation_hebrew": "הִכְנִיס בְּבַת אַחַת לְמַצָּב גָּרוּעַ",
+      "pronunciation_hebrew": "פְּלַנְג'ְד",
+      "example": "The country plunged into crisis."
+    },
+    {
+      "word": "prolonged",
+      "lemma": "prolonged",
+      "level": "C1",
+      "hebrew": "מְמֻשָּׁךְ / מִתְמַשֵּׁךְ",
+      "explanation_hebrew": "נִמְשָׁךְ זְמַן רַב",
+      "pronunciation_hebrew": "פְּרוֹלוֹנְגְד",
+      "example": "A prolonged conflict would be costly."
+    },
+    {
+      "word": "intensified",
+      "lemma": "intensify",
+      "level": "C1",
+      "hebrew": "הִתְגַּבֵּר / הֶחְרִיף",
+      "explanation_hebrew": "נַעֲשָׂה חָזָק אוֹ עַז יוֹתֵר",
+      "pronunciation_hebrew": "אִינְטֶנְסִיפַיְד",
+      "example": "The pressure has intensified lately."
+    },
+    {
+      "word": "seized",
+      "lemma": "seize",
+      "level": "B2",
+      "hebrew": "תָּפַס / הֶחֱרִים",
+      "explanation_hebrew": "לָקַח בְּכֹחַ וּבִמְהִירוּת",
+      "pronunciation_hebrew": "סִיזְד",
+      "example": "Soldiers seized control of the airport."
+    },
+    {
+      "word": "escalating",
+      "lemma": "escalate",
+      "level": "C1",
+      "hebrew": "מַחְרִיף / מִתְגַּבֵּר",
+      "explanation_hebrew": "הוֹלֵךְ וּמַחְמִיר בְּהַדְרָגָה",
+      "pronunciation_hebrew": "אֶסְקָלֵיְטִינְג",
+      "example": "Tensions are escalating fast."
+    },
+    {
+      "word": "alleged",
+      "lemma": "alleged",
+      "level": "C1",
+      "hebrew": "נִטְעַן / לְכָאוֹרָה",
+      "explanation_hebrew": "שֶׁטּוֹעֲנִים לְגַבָּיו אַךְ טֶרֶם הוּכַח",
+      "pronunciation_hebrew": "אַלֶג'ְד",
+      "example": "The alleged crime shocked the nation."
+    },
+    {
+      "word": "hostile",
+      "lemma": "hostile",
+      "level": "B2",
+      "hebrew": "עוֹיֵן",
+      "explanation_hebrew": "אוֹיֵב, לֹא יְדִידוּתִי",
+      "pronunciation_hebrew": "הוֹסְטַיְל",
+      "example": "He faced a hostile crowd."
+    },
+    {
+      "word": "intelligence",
+      "lemma": "intelligence",
+      "level": "B2",
+      "hebrew": "מוֹדִיעִין",
+      "explanation_hebrew": "מֵידָע חֲשָׁאִי הַנֶּאֱסָף לְצָרְכֵי בִּטָּחוֹן",
+      "pronunciation_hebrew": "אִינְטֶלִיגֶ'נְס",
+      "example": "They shared intelligence with allies."
+    },
+    {
+      "word": "capabilities",
+      "lemma": "capability",
+      "level": "B2",
+      "hebrew": "יְכֹלוֹת",
+      "explanation_hebrew": "הַיְכֹלוֹת שֶׁל מִישֶׁהוּ לַעֲשׂוֹת דְּבַר מָה",
+      "pronunciation_hebrew": "קֵיְפַּבִּילִיטִיז",
+      "example": "The country boosted its military capabilities."
+    },
+    {
+      "word": "rhetoric",
+      "lemma": "rhetoric",
+      "level": "C1",
+      "hebrew": "רֵטוֹרִיקָה / מְלִיצוּת",
+      "explanation_hebrew": "אֹפֶן דִּבּוּר מְשַׁכְנֵעַ, לִפְעָמִים מֻגְזָם",
+      "pronunciation_hebrew": "רֶטוֹרִיק",
+      "example": "The rhetoric has become more aggressive."
+    },
+    {
+      "word": "imposition",
+      "lemma": "imposition",
+      "level": "C1",
+      "hebrew": "הֲטָלָה (שֶׁל חֹק אוֹ עֹנֶשׁ)",
+      "explanation_hebrew": "הַנְהָגָה בְּכֹחַ שֶׁל כְּלָל אוֹ עֹנֶשׁ",
+      "pronunciation_hebrew": "אִימְפּוֹזִישֶׁן",
+      "example": "The imposition of sanctions hurt the economy."
+    },
+    {
+      "word": "sanctions",
+      "lemma": "sanction",
+      "level": "B2",
+      "hebrew": "סַנְקְצְיוֹת / עֲנִישׁוֹת",
+      "explanation_hebrew": "צַעֲדֵי עֹנֶשׁ, לְרֹב כַּלְכָּלִיִּים, נֶגֶד מְדִינָה",
+      "pronunciation_hebrew": "סַנְקְשֶׁנְז",
+      "example": "The US imposed new sanctions."
+    },
+    {
+      "word": "corruption",
+      "lemma": "corruption",
+      "level": "B2",
+      "hebrew": "שְׁחִיתוּת",
+      "explanation_hebrew": "שִׁמּוּשׁ לְרָעָה בְּכֹחַ לְמַטָּרוֹת אֲנוֹכִיּוֹת",
+      "pronunciation_hebrew": "קוֹרַפְּשֶׁן",
+      "example": "He was accused of corruption."
+    },
+    {
+      "word": "tariffs",
+      "lemma": "tariff",
+      "level": "C1",
+      "hebrew": "מַכְסֵי מֶכֶס / תַּעֲרִיפִים",
+      "explanation_hebrew": "מִסִּים עַל סְחוֹרוֹת מְיֻבָּאוֹת",
+      "pronunciation_hebrew": "טַרִיפְס",
+      "example": "New tariffs raised the price of goods."
+    },
+    {
+      "word": "amphibious",
+      "lemma": "amphibious",
+      "level": "C2",
+      "hebrew": "אַמְפִיבִּי (יַבָּשָׁה-יָם)",
+      "explanation_hebrew": "פּוֹעֵל גַּם בַּיַּבָּשָׁה וְגַם בַּמַּיִם",
+      "pronunciation_hebrew": "אַמְפִיבְּיֶס",
+      "example": "They trained for amphibious operations."
+    },
+    {
+      "word": "maritime",
+      "lemma": "maritime",
+      "level": "C1",
+      "hebrew": "יַמִּי",
+      "explanation_hebrew": "הַקָּשׁוּר לַיָּם וְלַשַּׁיִט",
+      "pronunciation_hebrew": "מֵרִיטַיְם",
+      "example": "Maritime trade is vital to the region."
+    },
+    {
+      "word": "indictment",
+      "lemma": "indictment",
+      "level": "C1",
+      "hebrew": "כְּתַב אִשּׁוּם",
+      "explanation_hebrew": "מִסְמָךְ רִשְׁמִי הַמַּאֲשִׁים אָדָם בְּפֶשַׁע",
+      "pronunciation_hebrew": "אִינְדַיְטְמֶנְט",
+      "example": "The indictment named several officials."
+    },
+    {
+      "word": "condemned",
+      "lemma": "condemn",
+      "level": "B2",
+      "hebrew": "גִּנָּה",
+      "explanation_hebrew": "הִבִּיעַ הִתְנַגְּדוּת חֲרִיפָה וּפֻמְבִּית",
+      "pronunciation_hebrew": "קוֹנְדֶמְד",
+      "example": "World leaders condemned the attack."
+    },
+    {
+      "word": "sovereignty",
+      "lemma": "sovereignty",
+      "level": "C1",
+      "hebrew": "רִבּוֹנוּת",
+      "explanation_hebrew": "זְכוּתָהּ שֶׁל מְדִינָה לִשְׁלֹט בְּעַצְמָהּ",
+      "pronunciation_hebrew": "סוֹבְרֶנְטִי",
+      "example": "They defended their national sovereignty."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "C-q1",
+      "word": "topple",
+      "type": "english_to_hebrew",
+      "question": "What does “topple” mean?",
+      "options": [
+        "קוֹמוּנִיסְטִי",
+        "מְתָאֵר / מַצִּיג",
+        "מִמְשָׁל / הַנְהָלָה",
+        "לְהַפִּיל (מִשְׁטָר)"
+      ],
+      "correct_answer": "לְהַפִּיל (מִשְׁטָר)",
+      "explanation_hebrew": "“topple” פירושו לְהַפִּיל (מִשְׁטָר)."
+    },
+    {
+      "id": "C-q2",
+      "word": "communist",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “קוֹמוּנִיסְטִי”?",
+      "options": [
+        "communist",
+        "portrays",
+        "blockade",
+        "administration"
+      ],
+      "correct_answer": "communist",
+      "explanation_hebrew": "המילה “communist” פירושה קוֹמוּנִיסְטִי."
+    },
+    {
+      "id": "C-q3",
+      "word": "administration",
+      "type": "english_to_hebrew",
+      "question": "What does “administration” mean?",
+      "options": [
+        "מִמְשָׁל / הַנְהָלָה",
+        "הֻטַּל / נִכְפָּה",
+        "מָצוֹר / חֶסֶם",
+        "מְתָאֵר / מַצִּיג"
+      ],
+      "correct_answer": "מִמְשָׁל / הַנְהָלָה",
+      "explanation_hebrew": "“administration” פירושו מִמְשָׁל / הַנְהָלָה."
+    },
+    {
+      "id": "C-q4",
+      "word": "portrays",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מְתָאֵר / מַצִּיג”?",
+      "options": [
+        "imposed",
+        "blockade",
+        "portrays",
+        "plunged"
+      ],
+      "correct_answer": "portrays",
+      "explanation_hebrew": "המילה “portrays” פירושה מְתָאֵר / מַצִּיג."
+    },
+    {
+      "id": "C-q5",
+      "word": "blockade",
+      "type": "english_to_hebrew",
+      "question": "What does “blockade” mean?",
+      "options": [
+        "מְמֻשָּׁךְ / מִתְמַשֵּׁךְ",
+        "מָצוֹר / חֶסֶם",
+        "הֻטַּל / נִכְפָּה",
+        "שִׁקֵּעַ / צָלַל"
+      ],
+      "correct_answer": "מָצוֹר / חֶסֶם",
+      "explanation_hebrew": "“blockade” פירושו מָצוֹר / חֶסֶם."
+    },
+    {
+      "id": "C-q6",
+      "word": "imposed",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “הֻטַּל / נִכְפָּה”?",
+      "options": [
+        "prolonged",
+        "intensified",
+        "imposed",
+        "plunged"
+      ],
+      "correct_answer": "imposed",
+      "explanation_hebrew": "המילה “imposed” פירושה הֻטַּל / נִכְפָּה."
+    },
+    {
+      "id": "C-q7",
+      "word": "plunged",
+      "type": "english_to_hebrew",
+      "question": "What does “plunged” mean?",
+      "options": [
+        "הִתְגַּבֵּר / הֶחְרִיף",
+        "תָּפַס / הֶחֱרִים",
+        "מְמֻשָּׁךְ / מִתְמַשֵּׁךְ",
+        "שִׁקֵּעַ / צָלַל"
+      ],
+      "correct_answer": "שִׁקֵּעַ / צָלַל",
+      "explanation_hebrew": "“plunged” פירושו שִׁקֵּעַ / צָלַל."
+    },
+    {
+      "id": "C-q8",
+      "word": "prolonged",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מְמֻשָּׁךְ / מִתְמַשֵּׁךְ”?",
+      "options": [
+        "seized",
+        "escalating",
+        "prolonged",
+        "intensified"
+      ],
+      "correct_answer": "prolonged",
+      "explanation_hebrew": "המילה “prolonged” פירושה מְמֻשָּׁךְ / מִתְמַשֵּׁךְ."
+    },
+    {
+      "id": "C-q9",
+      "word": "intensified",
+      "type": "english_to_hebrew",
+      "question": "What does “intensified” mean?",
+      "options": [
+        "נִטְעַן / לְכָאוֹרָה",
+        "מַחְרִיף / מִתְגַּבֵּר",
+        "תָּפַס / הֶחֱרִים",
+        "הִתְגַּבֵּר / הֶחְרִיף"
+      ],
+      "correct_answer": "הִתְגַּבֵּר / הֶחְרִיף",
+      "explanation_hebrew": "“intensified” פירושו הִתְגַּבֵּר / הֶחְרִיף."
+    },
+    {
+      "id": "C-q10",
+      "word": "seized",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “תָּפַס / הֶחֱרִים”?",
+      "options": [
+        "escalating",
+        "hostile",
+        "seized",
+        "alleged"
+      ],
+      "correct_answer": "seized",
+      "explanation_hebrew": "המילה “seized” פירושה תָּפַס / הֶחֱרִים."
+    },
+    {
+      "id": "C-q11",
+      "word": "escalating",
+      "type": "english_to_hebrew",
+      "question": "What does “escalating” mean?",
+      "options": [
+        "מוֹדִיעִין",
+        "עוֹיֵן",
+        "נִטְעַן / לְכָאוֹרָה",
+        "מַחְרִיף / מִתְגַּבֵּר"
+      ],
+      "correct_answer": "מַחְרִיף / מִתְגַּבֵּר",
+      "explanation_hebrew": "“escalating” פירושו מַחְרִיף / מִתְגַּבֵּר."
+    },
+    {
+      "id": "C-q12",
+      "word": "alleged",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “נִטְעַן / לְכָאוֹרָה”?",
+      "options": [
+        "capabilities",
+        "hostile",
+        "intelligence",
+        "alleged"
+      ],
+      "correct_answer": "alleged",
+      "explanation_hebrew": "המילה “alleged” פירושה נִטְעַן / לְכָאוֹרָה."
+    },
+    {
+      "id": "C-q13",
+      "word": "hostile",
+      "type": "english_to_hebrew",
+      "question": "What does “hostile” mean?",
+      "options": [
+        "מוֹדִיעִין",
+        "רֵטוֹרִיקָה / מְלִיצוּת",
+        "עוֹיֵן",
+        "יְכֹלוֹת"
+      ],
+      "correct_answer": "עוֹיֵן",
+      "explanation_hebrew": "“hostile” פירושו עוֹיֵן."
+    },
+    {
+      "id": "C-q14",
+      "word": "intelligence",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מוֹדִיעִין”?",
+      "options": [
+        "imposition",
+        "capabilities",
+        "intelligence",
+        "rhetoric"
+      ],
+      "correct_answer": "intelligence",
+      "explanation_hebrew": "המילה “intelligence” פירושה מוֹדִיעִין."
+    },
+    {
+      "id": "C-q15",
+      "word": "capabilities",
+      "type": "english_to_hebrew",
+      "question": "What does “capabilities” mean?",
+      "options": [
+        "סַנְקְצְיוֹת / עֲנִישׁוֹת",
+        "הֲטָלָה (שֶׁל חֹק אוֹ עֹנֶשׁ)",
+        "יְכֹלוֹת",
+        "רֵטוֹרִיקָה / מְלִיצוּת"
+      ],
+      "correct_answer": "יְכֹלוֹת",
+      "explanation_hebrew": "“capabilities” פירושו יְכֹלוֹת."
+    },
+    {
+      "id": "C-q16",
+      "word": "rhetoric",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “רֵטוֹרִיקָה / מְלִיצוּת”?",
+      "options": [
+        "rhetoric",
+        "imposition",
+        "sanctions",
+        "corruption"
+      ],
+      "correct_answer": "rhetoric",
+      "explanation_hebrew": "המילה “rhetoric” פירושה רֵטוֹרִיקָה / מְלִיצוּת."
+    },
+    {
+      "id": "C-q17",
+      "word": "imposition",
+      "type": "english_to_hebrew",
+      "question": "What does “imposition” mean?",
+      "options": [
+        "שְׁחִיתוּת",
+        "הֲטָלָה (שֶׁל חֹק אוֹ עֹנֶשׁ)",
+        "סַנְקְצְיוֹת / עֲנִישׁוֹת",
+        "מַכְסֵי מֶכֶס / תַּעֲרִיפִים"
+      ],
+      "correct_answer": "הֲטָלָה (שֶׁל חֹק אוֹ עֹנֶשׁ)",
+      "explanation_hebrew": "“imposition” פירושו הֲטָלָה (שֶׁל חֹק אוֹ עֹנֶשׁ)."
+    },
+    {
+      "id": "C-q18",
+      "word": "sanctions",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “סַנְקְצְיוֹת / עֲנִישׁוֹת”?",
+      "options": [
+        "corruption",
+        "sanctions",
+        "amphibious",
+        "tariffs"
+      ],
+      "correct_answer": "sanctions",
+      "explanation_hebrew": "המילה “sanctions” פירושה סַנְקְצְיוֹת / עֲנִישׁוֹת."
+    },
+    {
+      "id": "C-q19",
+      "word": "corruption",
+      "type": "english_to_hebrew",
+      "question": "What does “corruption” mean?",
+      "options": [
+        "שְׁחִיתוּת",
+        "מַכְסֵי מֶכֶס / תַּעֲרִיפִים",
+        "יַמִּי",
+        "אַמְפִיבִּי (יַבָּשָׁה-יָם)"
+      ],
+      "correct_answer": "שְׁחִיתוּת",
+      "explanation_hebrew": "“corruption” פירושו שְׁחִיתוּת."
+    },
+    {
+      "id": "C-q20",
+      "word": "tariffs",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מַכְסֵי מֶכֶס / תַּעֲרִיפִים”?",
+      "options": [
+        "maritime",
+        "tariffs",
+        "amphibious",
+        "indictment"
+      ],
+      "correct_answer": "tariffs",
+      "explanation_hebrew": "המילה “tariffs” פירושה מַכְסֵי מֶכֶס / תַּעֲרִיפִים."
+    },
+    {
+      "id": "C-q21",
+      "word": "amphibious",
+      "type": "english_to_hebrew",
+      "question": "What does “amphibious” mean?",
+      "options": [
+        "גִּנָּה",
+        "אַמְפִיבִּי (יַבָּשָׁה-יָם)",
+        "כְּתַב אִשּׁוּם",
+        "יַמִּי"
+      ],
+      "correct_answer": "אַמְפִיבִּי (יַבָּשָׁה-יָם)",
+      "explanation_hebrew": "“amphibious” פירושו אַמְפִיבִּי (יַבָּשָׁה-יָם)."
+    },
+    {
+      "id": "C-q22",
+      "word": "maritime",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “יַמִּי”?",
+      "options": [
+        "maritime",
+        "sovereignty",
+        "indictment",
+        "condemned"
+      ],
+      "correct_answer": "maritime",
+      "explanation_hebrew": "המילה “maritime” פירושה יַמִּי."
+    },
+    {
+      "id": "C-q23",
+      "word": "indictment",
+      "type": "english_to_hebrew",
+      "question": "What does “indictment” mean?",
+      "options": [
+        "גִּנָּה",
+        "כְּתַב אִשּׁוּם",
+        "רִבּוֹנוּת",
+        "לְהַפִּיל (מִשְׁטָר)"
+      ],
+      "correct_answer": "כְּתַב אִשּׁוּם",
+      "explanation_hebrew": "“indictment” פירושו כְּתַב אִשּׁוּם."
+    },
+    {
+      "id": "C-q24",
+      "word": "condemned",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “גִּנָּה”?",
+      "options": [
+        "condemned",
+        "sovereignty",
+        "topple",
+        "communist"
+      ],
+      "correct_answer": "condemned",
+      "explanation_hebrew": "המילה “condemned” פירושה גִּנָּה."
+    },
+    {
+      "id": "C-q25",
+      "word": "sovereignty",
+      "type": "english_to_hebrew",
+      "question": "What does “sovereignty” mean?",
+      "options": [
+        "מִמְשָׁל / הַנְהָלָה",
+        "רִבּוֹנוּת",
+        "קוֹמוּנִיסְטִי",
+        "לְהַפִּיל (מִשְׁטָר)"
+      ],
+      "correct_answer": "רִבּוֹנוּת",
+      "explanation_hebrew": "“sovereignty” פירושו רִבּוֹנוּת."
+    }
+  ]
+}

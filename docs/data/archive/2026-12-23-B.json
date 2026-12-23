@@ -1,0 +1,600 @@
+{
+  "date": "2026-12-23",
+  "id": "B",
+  "level": "B",
+  "level_label": "B — Intermediate English",
+  "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+  "source": "BBC",
+  "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o",
+  "published_at": "2026-12-23T00:24:28+00:00",
+  "age_hours_at_selection": 1.89,
+  "word_count": 890,
+  "generated_at": "2026-12-23T02:17:38.732455+00:00",
+  "difficulty_reason": "Medium-length feature mixing personal stories with legal, ethical and medical ideas; moderate sentences and B1/B2/C1 vocabulary.",
+  "settings": {
+    "source_mode": "BBC-only",
+    "freshness_limit_hours": 12.0,
+    "history_exclusion": true,
+    "vocabulary_count": 25,
+    "quiz_enabled": true
+  },
+  "words": [
+    {
+      "word": "constantly",
+      "lemma": "constantly",
+      "level": "B2",
+      "hebrew": "בְּאֹפֶן קָבוּעַ / כָּל הַזְּמַן",
+      "explanation_hebrew": "שׁוּב וָשׁוּב, לְלֹא הֶפְסֵק",
+      "pronunciation_hebrew": "קוֹנְסְטַנְטְלִי",
+      "example": "My phone was constantly ringing."
+    },
+    {
+      "word": "panic",
+      "lemma": "panic",
+      "level": "B1",
+      "hebrew": "בֶּהָלָה / פָּנִיקָה",
+      "explanation_hebrew": "פַּחַד פִּתְאֹמִי וְחָזָק",
+      "pronunciation_hebrew": "פֵּנִיק",
+      "example": "Everyone was in a panic."
+    },
+    {
+      "word": "commercial",
+      "lemma": "commercial",
+      "level": "B2",
+      "hebrew": "מִסְחָרִי",
+      "explanation_hebrew": "הַקָּשׁוּר לְמִסְחָר וּלְרֶוַוח כַּסְפִּי",
+      "pronunciation_hebrew": "קוֹמֶרְשֶׁל",
+      "example": "Commercial surrogacy is now banned."
+    },
+    {
+      "word": "exploitation",
+      "lemma": "exploitation",
+      "level": "C1",
+      "hebrew": "נִצּוּל",
+      "explanation_hebrew": "שִׁמּוּשׁ לֹא הוֹגֵן בְּמִישֶׁהוּ לְטוֹבַת עַצְמְךָ",
+      "pronunciation_hebrew": "אֶקְסְפְּלוֹיְטֵיְשֶׁן",
+      "example": "They warned of the risk of exploitation."
+    },
+    {
+      "word": "objections",
+      "lemma": "objection",
+      "level": "B2",
+      "hebrew": "הִתְנַגְּדֻיּוֹת / הַסְתַּיְּגֻיּוֹת",
+      "explanation_hebrew": "טְעָנוֹת נֶגֶד מַשֶּׁהוּ",
+      "pronunciation_hebrew": "אוֹבְּג'ֶקְשֶׁנְז",
+      "example": "There were strong objections to the plan."
+    },
+    {
+      "word": "aggravated",
+      "lemma": "aggravated",
+      "level": "C1",
+      "hebrew": "מֻחְמָר",
+      "explanation_hebrew": "חָמוּר יוֹתֵר מִן הָרָגִיל",
+      "pronunciation_hebrew": "אַגְרַוֵיְטֶד",
+      "example": "He faced an aggravated charge."
+    },
+    {
+      "word": "horrific",
+      "lemma": "horrific",
+      "level": "B2",
+      "hebrew": "מַחֲרִיד / נוֹרָא",
+      "explanation_hebrew": "מַפְחִיד וּמְזַעֲזֵעַ מְאֹד",
+      "pronunciation_hebrew": "הוֹרִיפִיק",
+      "example": "It was a horrific accident."
+    },
+    {
+      "word": "reproductive",
+      "lemma": "reproductive",
+      "level": "C1",
+      "hebrew": "שֶׁל רְבִיָּה / פּוּרִיּוּת",
+      "explanation_hebrew": "הַקָּשׁוּר לְהוֹלָדַת יְלָדִים",
+      "pronunciation_hebrew": "רִיפְּרוֹדַקְטִיב",
+      "example": "She works in reproductive health."
+    },
+    {
+      "word": "invasion",
+      "lemma": "invasion",
+      "level": "B2",
+      "hebrew": "פְּלִישָׁה",
+      "explanation_hebrew": "כְּנִיסָה בְּכֹחַ שֶׁל צָבָא לְאֶרֶץ אַחֶרֶת",
+      "pronunciation_hebrew": "אִינְבֵיְז'ֶן",
+      "example": "The invasion changed the whole region."
+    },
+    {
+      "word": "mushroomed",
+      "lemma": "mushroom",
+      "level": "C1",
+      "hebrew": "צָץ וְצָמַח בִּמְהִירוּת",
+      "explanation_hebrew": "גָּדַל בִּמְהִירוּת רַבָּה מְאֹד",
+      "pronunciation_hebrew": "מַאשְׁרוּמְד",
+      "example": "New clinics mushroomed across the city."
+    },
+    {
+      "word": "recruited",
+      "lemma": "recruit",
+      "level": "B2",
+      "hebrew": "גֻּיַּס",
+      "explanation_hebrew": "נֶאֱסַף אוֹ נִבְחַר לְתַפְקִיד",
+      "pronunciation_hebrew": "רִיקְרוּטֶד",
+      "example": "Women were recruited from abroad."
+    },
+    {
+      "word": "regulation",
+      "lemma": "regulation",
+      "level": "B2",
+      "hebrew": "רֶגוּלַצְיָה / פִּקּוּחַ",
+      "explanation_hebrew": "כְּלָלִים רִשְׁמִיִּים הַמְּפַקְּחִים עַל תְּחוּם",
+      "pronunciation_hebrew": "רֶגְיוּלֵיְשֶׁן",
+      "example": "The industry needs better regulation."
+    },
+    {
+      "word": "abuse",
+      "lemma": "abuse",
+      "level": "B2",
+      "hebrew": "נִצּוּל לְרָעָה / הִתְעַלְּלוּת",
+      "explanation_hebrew": "שִׁמּוּשׁ רַע אוֹ פּוֹגְעָנִי",
+      "pronunciation_hebrew": "אַבְּיוּס",
+      "example": "The system was open to abuse."
+    },
+    {
+      "word": "collapsed",
+      "lemma": "collapse",
+      "level": "B2",
+      "hebrew": "קָרַס / הִתְמוֹטֵט",
+      "explanation_hebrew": "נָפַל לְגַמְרֵי אוֹ חָדַל לְהִתְקַיֵּם",
+      "pronunciation_hebrew": "קוֹלַפְּסְד",
+      "example": "The company collapsed last year."
+    },
+    {
+      "word": "embezzling",
+      "lemma": "embezzle",
+      "level": "C1",
+      "hebrew": "מְעִילָה בְּכַסְפֵי אֲחֵרִים",
+      "explanation_hebrew": "גְּנֵבַת כֶּסֶף שֶׁהֻפְקַד בְּיָדֶיךָ",
+      "pronunciation_hebrew": "אִמְבֶּזְלִינְג",
+      "example": "He was jailed for embezzling funds."
+    },
+    {
+      "word": "compensated",
+      "lemma": "compensate",
+      "level": "B2",
+      "hebrew": "פֻּצָּה",
+      "explanation_hebrew": "קִבֵּל תַּשְׁלוּם תְּמוּרַת נֵזֶק אוֹ עֲבוֹדָה",
+      "pronunciation_hebrew": "קוֹמְפֶּנְסֵיְטֶד",
+      "example": "The workers were never compensated."
+    },
+    {
+      "word": "trafficking",
+      "lemma": "trafficking",
+      "level": "C1",
+      "hebrew": "סַחַר (בִּבְנֵי אָדָם)",
+      "explanation_hebrew": "מִסְחָר לֹא חֻקִּי, לְרֹב בִּבְנֵי אָדָם",
+      "pronunciation_hebrew": "טְרַפִיקִינְג",
+      "example": "They work to stop human trafficking."
+    },
+    {
+      "word": "dignity",
+      "lemma": "dignity",
+      "level": "B2",
+      "hebrew": "כָּבוֹד (עַצְמִי)",
+      "explanation_hebrew": "עֵרֶךְ וְכָבוֹד הַמַּגִּיעִים לְאָדָם",
+      "pronunciation_hebrew": "דִיגְנִיטִי",
+      "example": "Everyone deserves to be treated with dignity."
+    },
+    {
+      "word": "obligation",
+      "lemma": "obligation",
+      "level": "B2",
+      "hebrew": "מְחֻיָּבוּת / חוֹבָה",
+      "explanation_hebrew": "דָּבָר שֶׁאַתָּה מְחֻיָּב לַעֲשׂוֹתוֹ",
+      "pronunciation_hebrew": "אוֹבְּלִיגֵיְשֶׁן",
+      "example": "The state has an obligation to protect them."
+    },
+    {
+      "word": "consultations",
+      "lemma": "consultation",
+      "level": "B2",
+      "hebrew": "הִתְיַעֲצֻיּוֹת",
+      "explanation_hebrew": "פְּגִישׁוֹת לְקַבָּלַת יֵעוּץ אוֹ חַוַּת דַּעַת",
+      "pronunciation_hebrew": "קוֹנְסַלְטֵיְשֶׁנְז",
+      "example": "The law followed public consultations."
+    },
+    {
+      "word": "opposed",
+      "lemma": "oppose",
+      "level": "B2",
+      "hebrew": "הִתְנַגֵּד",
+      "explanation_hebrew": "הָיָה נֶגֶד מַשֶּׁהוּ",
+      "pronunciation_hebrew": "אוֹפּוֹזְד",
+      "example": "The church opposed the practice."
+    },
+    {
+      "word": "vulnerable",
+      "lemma": "vulnerable",
+      "level": "B2",
+      "hebrew": "פָּגִיעַ / חָשׂוּף",
+      "explanation_hebrew": "קַל לִפְגֹּעַ בּוֹ; חֲסַר הֲגָנָה",
+      "pronunciation_hebrew": "וַלְנֶרַבְּל",
+      "example": "Children are especially vulnerable."
+    },
+    {
+      "word": "abandoned",
+      "lemma": "abandon",
+      "level": "B2",
+      "hebrew": "נִנְטַשׁ / נֶעֱזַב",
+      "explanation_hebrew": "נֶעֱזַב לְגַמְרֵי לְלֹא טִפּוּל",
+      "pronunciation_hebrew": "אַבַּנְדֶנְד",
+      "example": "The babies were abandoned by the parents."
+    },
+    {
+      "word": "oversight",
+      "lemma": "oversight",
+      "level": "C1",
+      "hebrew": "פִּקּוּחַ וּבַקָּרָה",
+      "explanation_hebrew": "בַּקָּרָה וּמַעֲקָב עַל מַשֶּׁהוּ",
+      "pronunciation_hebrew": "אוֹבֶרְסַיְט",
+      "example": "There was no independent oversight."
+    },
+    {
+      "word": "inherently",
+      "lemma": "inherently",
+      "level": "C1",
+      "hebrew": "מִטִּבְעוֹ / בִּיסוֹדוֹ",
+      "explanation_hebrew": "בְּאֹפֶן מֻבְנֶה, בְּעֶצֶם מַהוּתוֹ",
+      "pronunciation_hebrew": "אִינְהִירֶנְטְלִי",
+      "example": "The system is inherently unfair."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "B-q1",
+      "word": "constantly",
+      "type": "english_to_hebrew",
+      "question": "What does “constantly” mean?",
+      "options": [
+        "בֶּהָלָה / פָּנִיקָה",
+        "בְּאֹפֶן קָבוּעַ / כָּל הַזְּמַן",
+        "נִצּוּל",
+        "מִסְחָרִי"
+      ],
+      "correct_answer": "בְּאֹפֶן קָבוּעַ / כָּל הַזְּמַן",
+      "explanation_hebrew": "“constantly” פירושו בְּאֹפֶן קָבוּעַ / כָּל הַזְּמַן."
+    },
+    {
+      "id": "B-q2",
+      "word": "panic",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “בֶּהָלָה / פָּנִיקָה”?",
+      "options": [
+        "exploitation",
+        "commercial",
+        "objections",
+        "panic"
+      ],
+      "correct_answer": "panic",
+      "explanation_hebrew": "המילה “panic” פירושה בֶּהָלָה / פָּנִיקָה."
+    },
+    {
+      "id": "B-q3",
+      "word": "commercial",
+      "type": "english_to_hebrew",
+      "question": "What does “commercial” mean?",
+      "options": [
+        "מִסְחָרִי",
+        "הִתְנַגְּדֻיּוֹת / הַסְתַּיְּגֻיּוֹת",
+        "נִצּוּל",
+        "מֻחְמָר"
+      ],
+      "correct_answer": "מִסְחָרִי",
+      "explanation_hebrew": "“commercial” פירושו מִסְחָרִי."
+    },
+    {
+      "id": "B-q4",
+      "word": "exploitation",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “נִצּוּל”?",
+      "options": [
+        "horrific",
+        "objections",
+        "aggravated",
+        "exploitation"
+      ],
+      "correct_answer": "exploitation",
+      "explanation_hebrew": "המילה “exploitation” פירושה נִצּוּל."
+    },
+    {
+      "id": "B-q5",
+      "word": "objections",
+      "type": "english_to_hebrew",
+      "question": "What does “objections” mean?",
+      "options": [
+        "מֻחְמָר",
+        "מַחֲרִיד / נוֹרָא",
+        "שֶׁל רְבִיָּה / פּוּרִיּוּת",
+        "הִתְנַגְּדֻיּוֹת / הַסְתַּיְּגֻיּוֹת"
+      ],
+      "correct_answer": "הִתְנַגְּדֻיּוֹת / הַסְתַּיְּגֻיּוֹת",
+      "explanation_hebrew": "“objections” פירושו הִתְנַגְּדֻיּוֹת / הַסְתַּיְּגֻיּוֹת."
+    },
+    {
+      "id": "B-q6",
+      "word": "aggravated",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מֻחְמָר”?",
+      "options": [
+        "horrific",
+        "invasion",
+        "reproductive",
+        "aggravated"
+      ],
+      "correct_answer": "aggravated",
+      "explanation_hebrew": "המילה “aggravated” פירושה מֻחְמָר."
+    },
+    {
+      "id": "B-q7",
+      "word": "horrific",
+      "type": "english_to_hebrew",
+      "question": "What does “horrific” mean?",
+      "options": [
+        "מַחֲרִיד / נוֹרָא",
+        "פְּלִישָׁה",
+        "שֶׁל רְבִיָּה / פּוּרִיּוּת",
+        "צָץ וְצָמַח בִּמְהִירוּת"
+      ],
+      "correct_answer": "מַחֲרִיד / נוֹרָא",
+      "explanation_hebrew": "“horrific” פירושו מַחֲרִיד / נוֹרָא."
+    },
+    {
+      "id": "B-q8",
+      "word": "reproductive",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “שֶׁל רְבִיָּה / פּוּרִיּוּת”?",
+      "options": [
+        "mushroomed",
+        "reproductive",
+        "recruited",
+        "invasion"
+      ],
+      "correct_answer": "reproductive",
+      "explanation_hebrew": "המילה “reproductive” פירושה שֶׁל רְבִיָּה / פּוּרִיּוּת."
+    },
+    {
+      "id": "B-q9",
+      "word": "invasion",
+      "type": "english_to_hebrew",
+      "question": "What does “invasion” mean?",
+      "options": [
+        "פְּלִישָׁה",
+        "גֻּיַּס",
+        "צָץ וְצָמַח בִּמְהִירוּת",
+        "רֶגוּלַצְיָה / פִּקּוּחַ"
+      ],
+      "correct_answer": "פְּלִישָׁה",
+      "explanation_hebrew": "“invasion” פירושו פְּלִישָׁה."
+    },
+    {
+      "id": "B-q10",
+      "word": "mushroomed",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “צָץ וְצָמַח בִּמְהִירוּת”?",
+      "options": [
+        "abuse",
+        "mushroomed",
+        "regulation",
+        "recruited"
+      ],
+      "correct_answer": "mushroomed",
+      "explanation_hebrew": "המילה “mushroomed” פירושה צָץ וְצָמַח בִּמְהִירוּת."
+    },
+    {
+      "id": "B-q11",
+      "word": "recruited",
+      "type": "english_to_hebrew",
+      "question": "What does “recruited” mean?",
+      "options": [
+        "קָרַס / הִתְמוֹטֵט",
+        "גֻּיַּס",
+        "נִצּוּל לְרָעָה / הִתְעַלְּלוּת",
+        "רֶגוּלַצְיָה / פִּקּוּחַ"
+      ],
+      "correct_answer": "גֻּיַּס",
+      "explanation_hebrew": "“recruited” פירושו גֻּיַּס."
+    },
+    {
+      "id": "B-q12",
+      "word": "regulation",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “רֶגוּלַצְיָה / פִּקּוּחַ”?",
+      "options": [
+        "regulation",
+        "abuse",
+        "embezzling",
+        "collapsed"
+      ],
+      "correct_answer": "regulation",
+      "explanation_hebrew": "המילה “regulation” פירושה רֶגוּלַצְיָה / פִּקּוּחַ."
+    },
+    {
+      "id": "B-q13",
+      "word": "abuse",
+      "type": "english_to_hebrew",
+      "question": "What does “abuse” mean?",
+      "options": [
+        "נִצּוּל לְרָעָה / הִתְעַלְּלוּת",
+        "קָרַס / הִתְמוֹטֵט",
+        "פֻּצָּה",
+        "מְעִילָה בְּכַסְפֵי אֲחֵרִים"
+      ],
+      "correct_answer": "נִצּוּל לְרָעָה / הִתְעַלְּלוּת",
+      "explanation_hebrew": "“abuse” פירושו נִצּוּל לְרָעָה / הִתְעַלְּלוּת."
+    },
+    {
+      "id": "B-q14",
+      "word": "collapsed",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “קָרַס / הִתְמוֹטֵט”?",
+      "options": [
+        "trafficking",
+        "embezzling",
+        "compensated",
+        "collapsed"
+      ],
+      "correct_answer": "collapsed",
+      "explanation_hebrew": "המילה “collapsed” פירושה קָרַס / הִתְמוֹטֵט."
+    },
+    {
+      "id": "B-q15",
+      "word": "embezzling",
+      "type": "english_to_hebrew",
+      "question": "What does “embezzling” mean?",
+      "options": [
+        "סַחַר (בִּבְנֵי אָדָם)",
+        "פֻּצָּה",
+        "מְעִילָה בְּכַסְפֵי אֲחֵרִים",
+        "כָּבוֹד (עַצְמִי)"
+      ],
+      "correct_answer": "מְעִילָה בְּכַסְפֵי אֲחֵרִים",
+      "explanation_hebrew": "“embezzling” פירושו מְעִילָה בְּכַסְפֵי אֲחֵרִים."
+    },
+    {
+      "id": "B-q16",
+      "word": "compensated",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “פֻּצָּה”?",
+      "options": [
+        "dignity",
+        "compensated",
+        "trafficking",
+        "obligation"
+      ],
+      "correct_answer": "compensated",
+      "explanation_hebrew": "המילה “compensated” פירושה פֻּצָּה."
+    },
+    {
+      "id": "B-q17",
+      "word": "trafficking",
+      "type": "english_to_hebrew",
+      "question": "What does “trafficking” mean?",
+      "options": [
+        "כָּבוֹד (עַצְמִי)",
+        "הִתְיַעֲצֻיּוֹת",
+        "סַחַר (בִּבְנֵי אָדָם)",
+        "מְחֻיָּבוּת / חוֹבָה"
+      ],
+      "correct_answer": "סַחַר (בִּבְנֵי אָדָם)",
+      "explanation_hebrew": "“trafficking” פירושו סַחַר (בִּבְנֵי אָדָם)."
+    },
+    {
+      "id": "B-q18",
+      "word": "dignity",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “כָּבוֹד (עַצְמִי)”?",
+      "options": [
+        "obligation",
+        "consultations",
+        "dignity",
+        "opposed"
+      ],
+      "correct_answer": "dignity",
+      "explanation_hebrew": "המילה “dignity” פירושה כָּבוֹד (עַצְמִי)."
+    },
+    {
+      "id": "B-q19",
+      "word": "obligation",
+      "type": "english_to_hebrew",
+      "question": "What does “obligation” mean?",
+      "options": [
+        "מְחֻיָּבוּת / חוֹבָה",
+        "הִתְנַגֵּד",
+        "הִתְיַעֲצֻיּוֹת",
+        "פָּגִיעַ / חָשׂוּף"
+      ],
+      "correct_answer": "מְחֻיָּבוּת / חוֹבָה",
+      "explanation_hebrew": "“obligation” פירושו מְחֻיָּבוּת / חוֹבָה."
+    },
+    {
+      "id": "B-q20",
+      "word": "consultations",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “הִתְיַעֲצֻיּוֹת”?",
+      "options": [
+        "vulnerable",
+        "consultations",
+        "opposed",
+        "abandoned"
+      ],
+      "correct_answer": "consultations",
+      "explanation_hebrew": "המילה “consultations” פירושה הִתְיַעֲצֻיּוֹת."
+    },
+    {
+      "id": "B-q21",
+      "word": "opposed",
+      "type": "english_to_hebrew",
+      "question": "What does “opposed” mean?",
+      "options": [
+        "נִנְטַשׁ / נֶעֱזַב",
+        "פִּקּוּחַ וּבַקָּרָה",
+        "פָּגִיעַ / חָשׂוּף",
+        "הִתְנַגֵּד"
+      ],
+      "correct_answer": "הִתְנַגֵּד",
+      "explanation_hebrew": "“opposed” פירושו הִתְנַגֵּד."
+    },
+    {
+      "id": "B-q22",
+      "word": "vulnerable",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “פָּגִיעַ / חָשׂוּף”?",
+      "options": [
+        "oversight",
+        "abandoned",
+        "inherently",
+        "vulnerable"
+      ],
+      "correct_answer": "vulnerable",
+      "explanation_hebrew": "המילה “vulnerable” פירושה פָּגִיעַ / חָשׂוּף."
+    },
+    {
+      "id": "B-q23",
+      "word": "abandoned",
+      "type": "english_to_hebrew",
+      "question": "What does “abandoned” mean?",
+      "options": [
+        "פִּקּוּחַ וּבַקָּרָה",
+        "בְּאֹפֶן קָבוּעַ / כָּל הַזְּמַן",
+        "נִנְטַשׁ / נֶעֱזַב",
+        "מִטִּבְעוֹ / בִּיסוֹדוֹ"
+      ],
+      "correct_answer": "נִנְטַשׁ / נֶעֱזַב",
+      "explanation_hebrew": "“abandoned” פירושו נִנְטַשׁ / נֶעֱזַב."
+    },
+    {
+      "id": "B-q24",
+      "word": "oversight",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “פִּקּוּחַ וּבַקָּרָה”?",
+      "options": [
+        "constantly",
+        "oversight",
+        "inherently",
+        "panic"
+      ],
+      "correct_answer": "oversight",
+      "explanation_hebrew": "המילה “oversight” פירושה פִּקּוּחַ וּבַקָּרָה."
+    },
+    {
+      "id": "B-q25",
+      "word": "inherently",
+      "type": "english_to_hebrew",
+      "question": "What does “inherently” mean?",
+      "options": [
+        "מִטִּבְעוֹ / בִּיסוֹדוֹ",
+        "מִסְחָרִי",
+        "בְּאֹפֶן קָבוּעַ / כָּל הַזְּמַן",
+        "בֶּהָלָה / פָּנִיקָה"
+      ],
+      "correct_answer": "מִטִּבְעוֹ / בִּיסוֹדוֹ",
+      "explanation_hebrew": "“inherently” פירושו מִטִּבְעוֹ / בִּיסוֹדוֹ."
+    }
+  ]
+}

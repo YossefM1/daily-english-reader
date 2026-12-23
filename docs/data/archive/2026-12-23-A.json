@@ -1,0 +1,600 @@
+{
+  "date": "2026-12-23",
+  "id": "A",
+  "level": "A",
+  "level_label": "A — Easier English",
+  "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+  "source": "BBC",
+  "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o",
+  "published_at": "2026-12-22T17:21:29+00:00",
+  "age_hours_at_selection": 8.94,
+  "word_count": 450,
+  "generated_at": "2026-12-23T02:17:38.732455+00:00",
+  "difficulty_reason": "Short, concrete technology report with simple sentences and everyday vocabulary; needs almost no background knowledge.",
+  "settings": {
+    "source_mode": "BBC-only",
+    "freshness_limit_hours": 12.0,
+    "history_exclusion": true,
+    "vocabulary_count": 25,
+    "quiz_enabled": true
+  },
+  "words": [
+    {
+      "word": "outage",
+      "lemma": "outage",
+      "level": "B2",
+      "hebrew": "הַשְׁבָּתָה / תַּקָּלָה",
+      "explanation_hebrew": "פֶּרֶק זְמַן שֶׁבּוֹ שֵׁרוּת מַפְסִיק לִפְעֹל",
+      "pronunciation_hebrew": "אַאוּטֵג'",
+      "example": "The power outage lasted three hours."
+    },
+    {
+      "word": "resolved",
+      "lemma": "resolve",
+      "level": "B2",
+      "hebrew": "נִפְתַּר / יֻשַּׁב",
+      "explanation_hebrew": "בָּא עַל פִּתְרוֹנוֹ וְטֻפַּל בְּהַצְלָחָה",
+      "pronunciation_hebrew": "רִיזוֹלְבְדּ",
+      "example": "The problem was quickly resolved."
+    },
+    {
+      "word": "disruption",
+      "lemma": "disruption",
+      "level": "B2",
+      "hebrew": "שִׁבּוּשׁ / הַפְרָעָה",
+      "explanation_hebrew": "קְטִיעָה שֶׁל מַהֲלָךְ תָּקִין",
+      "pronunciation_hebrew": "דִיסְרַפְּשֶׁן",
+      "example": "The storm caused major disruption to travel."
+    },
+    {
+      "word": "patience",
+      "lemma": "patience",
+      "level": "B1",
+      "hebrew": "סַבְלָנוּת",
+      "explanation_hebrew": "הַיְכֹלֶת לְהַמְתִּין בְּרֹגַע",
+      "pronunciation_hebrew": "פֵּיְשֶׁנְס",
+      "example": "Thank you for your patience."
+    },
+    {
+      "word": "recovered",
+      "lemma": "recover",
+      "level": "B2",
+      "hebrew": "הִתְאוֹשֵׁשׁ / שֻׁקַּם",
+      "explanation_hebrew": "חָזַר לִפְעֹל כְּמוֹ קֹדֶם",
+      "pronunciation_hebrew": "רִיקַאבֶרְד",
+      "example": "The service has fully recovered."
+    },
+    {
+      "word": "highlighting",
+      "lemma": "highlight",
+      "level": "B2",
+      "hebrew": "מַדְגִּישׁ / מַבְלִיט",
+      "explanation_hebrew": "מַסֵּב תְּשׂוּמֶת לֵב לְמַשֶּׁהוּ",
+      "pronunciation_hebrew": "הַיְלַיְטִינְג",
+      "example": "The report is highlighting a serious problem."
+    },
+    {
+      "word": "disconnected",
+      "lemma": "disconnect",
+      "level": "B1",
+      "hebrew": "מְנֻתָּק",
+      "explanation_hebrew": "שֶׁהַחִבּוּר שֶׁלּוֹ נִקְטַע",
+      "pronunciation_hebrew": "דִיסְקוֹנֶקְטֶד",
+      "example": "I was disconnected from the game."
+    },
+    {
+      "word": "aggravating",
+      "lemma": "aggravate",
+      "level": "C1",
+      "hebrew": "מַרְגִּיז / מַחְמִיר",
+      "explanation_hebrew": "גּוֹרֵם כַּעַס אוֹ מַחְמִיר מַצָּב",
+      "pronunciation_hebrew": "אַגְרַוֵיְטִינְג",
+      "example": "The long delay was really aggravating."
+    },
+    {
+      "word": "subscription",
+      "lemma": "subscription",
+      "level": "B2",
+      "hebrew": "מָנוּי",
+      "explanation_hebrew": "תַּשְׁלוּם קָבוּעַ עֲבוּר שֵׁרוּת",
+      "pronunciation_hebrew": "סַבְּסְקְרִיפְּשֶׁן",
+      "example": "He pays a monthly subscription."
+    },
+    {
+      "word": "premium",
+      "lemma": "premium",
+      "level": "B2",
+      "hebrew": "פְּרִימְיוּם / מְשֻׁבָּח",
+      "explanation_hebrew": "בְּאֵיכוּת גְּבוֹהָה אוֹ בְּתַשְׁלוּם נוֹסָף",
+      "pronunciation_hebrew": "פְּרִימְיֶם",
+      "example": "Premium members get extra content."
+    },
+    {
+      "word": "console",
+      "lemma": "console",
+      "level": "B1",
+      "hebrew": "קוֹנְסוֹלָה (מַכְשִׁיר מִשְׂחָק)",
+      "explanation_hebrew": "מַכְשִׁיר לְמִשְׂחֲקֵי וִידֵאוֹ",
+      "pronunciation_hebrew": "קוֹנְסוֹל",
+      "example": "He bought a new gaming console."
+    },
+    {
+      "word": "ownership",
+      "lemma": "ownership",
+      "level": "B2",
+      "hebrew": "בַּעֲלוּת",
+      "explanation_hebrew": "זְכוּת הַחֲזָקָה עַל דְּבַר מָה",
+      "pronunciation_hebrew": "אוֹנֶרְשִׁיפּ",
+      "example": "Digital ownership can be complicated."
+    },
+    {
+      "word": "controversial",
+      "lemma": "controversial",
+      "level": "B2",
+      "hebrew": "שָׁנוּי בְּמַחֲלֹקֶת",
+      "explanation_hebrew": "מְעוֹרֵר וִכּוּחַ וְדֵעוֹת חֲלוּקוֹת",
+      "pronunciation_hebrew": "קוֹנְטְרוֹבֶרְשֶׁל",
+      "example": "It was a controversial decision."
+    },
+    {
+      "word": "physical",
+      "lemma": "physical",
+      "level": "B1",
+      "hebrew": "פִיזִי / מֻחְשִׁי",
+      "explanation_hebrew": "דָּבָר מַמָּשִׁי שֶׁאֶפְשָׁר לָגַעַת בּוֹ",
+      "pronunciation_hebrew": "פִיזִיקַל",
+      "example": "I prefer a physical copy of the game."
+    },
+    {
+      "word": "digital",
+      "lemma": "digital",
+      "level": "B1",
+      "hebrew": "דִּיגִיטָלִי",
+      "explanation_hebrew": "בְּצוּרָה מְמֻחְשֶׁבֶת, לֹא פִיזִית",
+      "pronunciation_hebrew": "דִיגִ'יטַל",
+      "example": "Many games are now digital."
+    },
+    {
+      "word": "revealed",
+      "lemma": "reveal",
+      "level": "B2",
+      "hebrew": "חָשַׂף / גִּלָּה",
+      "explanation_hebrew": "חָשַׂף מֵידָע שֶׁהָיָה נִסְתָּר",
+      "pronunciation_hebrew": "רִיבִילְד",
+      "example": "The company revealed its new plan."
+    },
+    {
+      "word": "benefits",
+      "lemma": "benefit",
+      "level": "B1",
+      "hebrew": "יִתְרוֹנוֹת / הֲטָבוֹת",
+      "explanation_hebrew": "דְּבָרִים טוֹבִים שֶׁמַּשֶּׁהוּ מֵבִיא",
+      "pronunciation_hebrew": "בֶּנֶפִיטְס",
+      "example": "There are many benefits to this plan."
+    },
+    {
+      "word": "available",
+      "lemma": "available",
+      "level": "B1",
+      "hebrew": "זָמִין",
+      "explanation_hebrew": "נִתָּן לְהַשָּׂגָה אוֹ לְשִׁמּוּשׁ",
+      "pronunciation_hebrew": "אַוֵיְלַבְּל",
+      "example": "The service is available again."
+    },
+    {
+      "word": "require",
+      "lemma": "require",
+      "level": "B1",
+      "hebrew": "דּוֹרֵשׁ / מְחַיֵּב",
+      "explanation_hebrew": "זָקוּק לְמַשֶּׁהוּ כִּתְנַאי",
+      "pronunciation_hebrew": "רִיקְוַואיֶר",
+      "example": "These games require a sign-in."
+    },
+    {
+      "word": "released",
+      "lemma": "release",
+      "level": "B1",
+      "hebrew": "שֻׁחְרַר / יָצָא לַשּׁוּק",
+      "explanation_hebrew": "פֻּרְסַם אוֹ הוֹצָא לַקָּהָל",
+      "pronunciation_hebrew": "רִילִיסְד",
+      "example": "The game was released in November."
+    },
+    {
+      "word": "titles",
+      "lemma": "title",
+      "level": "B2",
+      "hebrew": "כּוֹתָרִים / מִשְׂחָקִים",
+      "explanation_hebrew": "שְׁמוֹת שֶׁל מִשְׂחָקִים אוֹ יְצִירוֹת",
+      "pronunciation_hebrew": "טַיְטְלְז",
+      "example": "Several new titles came out this year."
+    },
+    {
+      "word": "profile",
+      "lemma": "profile",
+      "level": "B1",
+      "hebrew": "פְּרוֹפִיל / חֶשְׁבּוֹן",
+      "explanation_hebrew": "עַמּוּד מֵידָע אִישִׁי שֶׁל מִשְׁתַּמֵּשׁ",
+      "pronunciation_hebrew": "פְּרוֹפַיְל",
+      "example": "He updated his online profile."
+    },
+    {
+      "word": "tracker",
+      "lemma": "tracker",
+      "level": "B2",
+      "hebrew": "כְּלִי מַעֲקָב",
+      "explanation_hebrew": "כְּלִי שֶׁעוֹקֵב אַחַר מַשֶּׁהוּ",
+      "pronunciation_hebrew": "טְרַקֶר",
+      "example": "An outage tracker reported the problem."
+    },
+    {
+      "word": "issues",
+      "lemma": "issue",
+      "level": "B1",
+      "hebrew": "בְּעָיוֹת / תַּקָּלוֹת",
+      "explanation_hebrew": "קְשָׁיִים אוֹ בְּעָיוֹת",
+      "pronunciation_hebrew": "אִישׁוּז",
+      "example": "Users reported login issues."
+    },
+    {
+      "word": "unable",
+      "lemma": "unable",
+      "level": "B1",
+      "hebrew": "לֹא מְסֻגָּל",
+      "explanation_hebrew": "אֵינוֹ יָכוֹל לַעֲשׂוֹת מַשֶּׁהוּ",
+      "pronunciation_hebrew": "אַנֵיְבְּל",
+      "example": "They were unable to sign in."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "A-q1",
+      "word": "outage",
+      "type": "english_to_hebrew",
+      "question": "What does “outage” mean?",
+      "options": [
+        "הַשְׁבָּתָה / תַּקָּלָה",
+        "נִפְתַּר / יֻשַּׁב",
+        "סַבְלָנוּת",
+        "שִׁבּוּשׁ / הַפְרָעָה"
+      ],
+      "correct_answer": "הַשְׁבָּתָה / תַּקָּלָה",
+      "explanation_hebrew": "“outage” פירושו הַשְׁבָּתָה / תַּקָּלָה."
+    },
+    {
+      "id": "A-q2",
+      "word": "resolved",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “נִפְתַּר / יֻשַּׁב”?",
+      "options": [
+        "resolved",
+        "patience",
+        "recovered",
+        "disruption"
+      ],
+      "correct_answer": "resolved",
+      "explanation_hebrew": "המילה “resolved” פירושה נִפְתַּר / יֻשַּׁב."
+    },
+    {
+      "id": "A-q3",
+      "word": "disruption",
+      "type": "english_to_hebrew",
+      "question": "What does “disruption” mean?",
+      "options": [
+        "הִתְאוֹשֵׁשׁ / שֻׁקַּם",
+        "סַבְלָנוּת",
+        "שִׁבּוּשׁ / הַפְרָעָה",
+        "מַדְגִּישׁ / מַבְלִיט"
+      ],
+      "correct_answer": "שִׁבּוּשׁ / הַפְרָעָה",
+      "explanation_hebrew": "“disruption” פירושו שִׁבּוּשׁ / הַפְרָעָה."
+    },
+    {
+      "id": "A-q4",
+      "word": "patience",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “סַבְלָנוּת”?",
+      "options": [
+        "highlighting",
+        "recovered",
+        "disconnected",
+        "patience"
+      ],
+      "correct_answer": "patience",
+      "explanation_hebrew": "המילה “patience” פירושה סַבְלָנוּת."
+    },
+    {
+      "id": "A-q5",
+      "word": "recovered",
+      "type": "english_to_hebrew",
+      "question": "What does “recovered” mean?",
+      "options": [
+        "מְנֻתָּק",
+        "מַדְגִּישׁ / מַבְלִיט",
+        "הִתְאוֹשֵׁשׁ / שֻׁקַּם",
+        "מַרְגִּיז / מַחְמִיר"
+      ],
+      "correct_answer": "הִתְאוֹשֵׁשׁ / שֻׁקַּם",
+      "explanation_hebrew": "“recovered” פירושו הִתְאוֹשֵׁשׁ / שֻׁקַּם."
+    },
+    {
+      "id": "A-q6",
+      "word": "highlighting",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מַדְגִּישׁ / מַבְלִיט”?",
+      "options": [
+        "disconnected",
+        "subscription",
+        "aggravating",
+        "highlighting"
+      ],
+      "correct_answer": "highlighting",
+      "explanation_hebrew": "המילה “highlighting” פירושה מַדְגִּישׁ / מַבְלִיט."
+    },
+    {
+      "id": "A-q7",
+      "word": "disconnected",
+      "type": "english_to_hebrew",
+      "question": "What does “disconnected” mean?",
+      "options": [
+        "מְנֻתָּק",
+        "מַרְגִּיז / מַחְמִיר",
+        "מָנוּי",
+        "פְּרִימְיוּם / מְשֻׁבָּח"
+      ],
+      "correct_answer": "מְנֻתָּק",
+      "explanation_hebrew": "“disconnected” פירושו מְנֻתָּק."
+    },
+    {
+      "id": "A-q8",
+      "word": "aggravating",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מַרְגִּיז / מַחְמִיר”?",
+      "options": [
+        "aggravating",
+        "premium",
+        "subscription",
+        "console"
+      ],
+      "correct_answer": "aggravating",
+      "explanation_hebrew": "המילה “aggravating” פירושה מַרְגִּיז / מַחְמִיר."
+    },
+    {
+      "id": "A-q9",
+      "word": "subscription",
+      "type": "english_to_hebrew",
+      "question": "What does “subscription” mean?",
+      "options": [
+        "מָנוּי",
+        "פְּרִימְיוּם / מְשֻׁבָּח",
+        "בַּעֲלוּת",
+        "קוֹנְסוֹלָה (מַכְשִׁיר מִשְׂחָק)"
+      ],
+      "correct_answer": "מָנוּי",
+      "explanation_hebrew": "“subscription” פירושו מָנוּי."
+    },
+    {
+      "id": "A-q10",
+      "word": "premium",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “פְּרִימְיוּם / מְשֻׁבָּח”?",
+      "options": [
+        "premium",
+        "console",
+        "ownership",
+        "controversial"
+      ],
+      "correct_answer": "premium",
+      "explanation_hebrew": "המילה “premium” פירושה פְּרִימְיוּם / מְשֻׁבָּח."
+    },
+    {
+      "id": "A-q11",
+      "word": "console",
+      "type": "english_to_hebrew",
+      "question": "What does “console” mean?",
+      "options": [
+        "פִיזִי / מֻחְשִׁי",
+        "בַּעֲלוּת",
+        "קוֹנְסוֹלָה (מַכְשִׁיר מִשְׂחָק)",
+        "שָׁנוּי בְּמַחֲלֹקֶת"
+      ],
+      "correct_answer": "קוֹנְסוֹלָה (מַכְשִׁיר מִשְׂחָק)",
+      "explanation_hebrew": "“console” פירושו קוֹנְסוֹלָה (מַכְשִׁיר מִשְׂחָק)."
+    },
+    {
+      "id": "A-q12",
+      "word": "ownership",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “בַּעֲלוּת”?",
+      "options": [
+        "digital",
+        "physical",
+        "controversial",
+        "ownership"
+      ],
+      "correct_answer": "ownership",
+      "explanation_hebrew": "המילה “ownership” פירושה בַּעֲלוּת."
+    },
+    {
+      "id": "A-q13",
+      "word": "controversial",
+      "type": "english_to_hebrew",
+      "question": "What does “controversial” mean?",
+      "options": [
+        "חָשַׂף / גִּלָּה",
+        "פִיזִי / מֻחְשִׁי",
+        "דִּיגִיטָלִי",
+        "שָׁנוּי בְּמַחֲלֹקֶת"
+      ],
+      "correct_answer": "שָׁנוּי בְּמַחֲלֹקֶת",
+      "explanation_hebrew": "“controversial” פירושו שָׁנוּי בְּמַחֲלֹקֶת."
+    },
+    {
+      "id": "A-q14",
+      "word": "physical",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “פִיזִי / מֻחְשִׁי”?",
+      "options": [
+        "digital",
+        "revealed",
+        "physical",
+        "benefits"
+      ],
+      "correct_answer": "physical",
+      "explanation_hebrew": "המילה “physical” פירושה פִיזִי / מֻחְשִׁי."
+    },
+    {
+      "id": "A-q15",
+      "word": "digital",
+      "type": "english_to_hebrew",
+      "question": "What does “digital” mean?",
+      "options": [
+        "זָמִין",
+        "חָשַׂף / גִּלָּה",
+        "יִתְרוֹנוֹת / הֲטָבוֹת",
+        "דִּיגִיטָלִי"
+      ],
+      "correct_answer": "דִּיגִיטָלִי",
+      "explanation_hebrew": "“digital” פירושו דִּיגִיטָלִי."
+    },
+    {
+      "id": "A-q16",
+      "word": "revealed",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “חָשַׂף / גִּלָּה”?",
+      "options": [
+        "require",
+        "benefits",
+        "revealed",
+        "available"
+      ],
+      "correct_answer": "revealed",
+      "explanation_hebrew": "המילה “revealed” פירושה חָשַׂף / גִּלָּה."
+    },
+    {
+      "id": "A-q17",
+      "word": "benefits",
+      "type": "english_to_hebrew",
+      "question": "What does “benefits” mean?",
+      "options": [
+        "שֻׁחְרַר / יָצָא לַשּׁוּק",
+        "זָמִין",
+        "יִתְרוֹנוֹת / הֲטָבוֹת",
+        "דּוֹרֵשׁ / מְחַיֵּב"
+      ],
+      "correct_answer": "יִתְרוֹנוֹת / הֲטָבוֹת",
+      "explanation_hebrew": "“benefits” פירושו יִתְרוֹנוֹת / הֲטָבוֹת."
+    },
+    {
+      "id": "A-q18",
+      "word": "available",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “זָמִין”?",
+      "options": [
+        "titles",
+        "available",
+        "released",
+        "require"
+      ],
+      "correct_answer": "available",
+      "explanation_hebrew": "המילה “available” פירושה זָמִין."
+    },
+    {
+      "id": "A-q19",
+      "word": "require",
+      "type": "english_to_hebrew",
+      "question": "What does “require” mean?",
+      "options": [
+        "פְּרוֹפִיל / חֶשְׁבּוֹן",
+        "דּוֹרֵשׁ / מְחַיֵּב",
+        "שֻׁחְרַר / יָצָא לַשּׁוּק",
+        "כּוֹתָרִים / מִשְׂחָקִים"
+      ],
+      "correct_answer": "דּוֹרֵשׁ / מְחַיֵּב",
+      "explanation_hebrew": "“require” פירושו דּוֹרֵשׁ / מְחַיֵּב."
+    },
+    {
+      "id": "A-q20",
+      "word": "released",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “שֻׁחְרַר / יָצָא לַשּׁוּק”?",
+      "options": [
+        "profile",
+        "tracker",
+        "titles",
+        "released"
+      ],
+      "correct_answer": "released",
+      "explanation_hebrew": "המילה “released” פירושה שֻׁחְרַר / יָצָא לַשּׁוּק."
+    },
+    {
+      "id": "A-q21",
+      "word": "titles",
+      "type": "english_to_hebrew",
+      "question": "What does “titles” mean?",
+      "options": [
+        "פְּרוֹפִיל / חֶשְׁבּוֹן",
+        "בְּעָיוֹת / תַּקָּלוֹת",
+        "כְּלִי מַעֲקָב",
+        "כּוֹתָרִים / מִשְׂחָקִים"
+      ],
+      "correct_answer": "כּוֹתָרִים / מִשְׂחָקִים",
+      "explanation_hebrew": "“titles” פירושו כּוֹתָרִים / מִשְׂחָקִים."
+    },
+    {
+      "id": "A-q22",
+      "word": "profile",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “פְּרוֹפִיל / חֶשְׁבּוֹן”?",
+      "options": [
+        "tracker",
+        "unable",
+        "profile",
+        "issues"
+      ],
+      "correct_answer": "profile",
+      "explanation_hebrew": "המילה “profile” פירושה פְּרוֹפִיל / חֶשְׁבּוֹן."
+    },
+    {
+      "id": "A-q23",
+      "word": "tracker",
+      "type": "english_to_hebrew",
+      "question": "What does “tracker” mean?",
+      "options": [
+        "בְּעָיוֹת / תַּקָּלוֹת",
+        "הַשְׁבָּתָה / תַּקָּלָה",
+        "כְּלִי מַעֲקָב",
+        "לֹא מְסֻגָּל"
+      ],
+      "correct_answer": "כְּלִי מַעֲקָב",
+      "explanation_hebrew": "“tracker” פירושו כְּלִי מַעֲקָב."
+    },
+    {
+      "id": "A-q24",
+      "word": "issues",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “בְּעָיוֹת / תַּקָּלוֹת”?",
+      "options": [
+        "resolved",
+        "outage",
+        "unable",
+        "issues"
+      ],
+      "correct_answer": "issues",
+      "explanation_hebrew": "המילה “issues” פירושה בְּעָיוֹת / תַּקָּלוֹת."
+    },
+    {
+      "id": "A-q25",
+      "word": "unable",
+      "type": "english_to_hebrew",
+      "question": "What does “unable” mean?",
+      "options": [
+        "הַשְׁבָּתָה / תַּקָּלָה",
+        "נִפְתַּר / יֻשַּׁב",
+        "שִׁבּוּשׁ / הַפְרָעָה",
+        "לֹא מְסֻגָּל"
+      ],
+      "correct_answer": "לֹא מְסֻגָּל",
+      "explanation_hebrew": "“unable” פירושו לֹא מְסֻגָּל."
+    }
+  ]
+}
