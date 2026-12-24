@@ -1,0 +1,600 @@
+{
+  "date": "2026-12-24",
+  "id": "B",
+  "level": "B",
+  "level_label": "B — Intermediate English",
+  "title": "Drone restrictions introduced at over 150 UK defence sites",
+  "source": "BBC",
+  "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o",
+  "published_at": "2026-12-24T00:00:08+00:00",
+  "age_hours_at_selection": 2.2,
+  "word_count": 691,
+  "generated_at": "2026-12-24T02:12:22.303304+00:00",
+  "difficulty_reason": "Moderate-length security story with some quotations and defence terms; mostly B1/B2/C1 vocabulary and modest background knowledge.",
+  "settings": {
+    "source_mode": "BBC-only",
+    "freshness_limit_hours": 12.0,
+    "history_exclusion": true,
+    "vocabulary_count": 25,
+    "quiz_enabled": true
+  },
+  "words": [
+    {
+      "word": "restrictions",
+      "lemma": "restriction",
+      "level": "B2",
+      "hebrew": "הגבלות",
+      "explanation_hebrew": "כללים שמגבילים פעילות",
+      "pronunciation_hebrew": "רִיסְטְרִיקְשְׁנְס",
+      "example": "New restrictions apply to drones."
+    },
+    {
+      "word": "designated",
+      "lemma": "designate",
+      "level": "C1",
+      "hebrew": "הוכרז / יועד",
+      "explanation_hebrew": "נקבע רשמית למטרה מסוימת",
+      "pronunciation_hebrew": "דֶזִיגְנֵייטֶד",
+      "example": "The area was designated as restricted."
+    },
+    {
+      "word": "personnel",
+      "lemma": "personnel",
+      "level": "B2",
+      "hebrew": "כוח אדם / אנשי צוות",
+      "explanation_hebrew": "העובדים בארגון",
+      "pronunciation_hebrew": "פֶּרְסוֹנֶל",
+      "example": "Security personnel guard the base."
+    },
+    {
+      "word": "incidents",
+      "lemma": "incident",
+      "level": "B2",
+      "hebrew": "אירועים / תקריות",
+      "explanation_hebrew": "מקרים, לרוב שליליים",
+      "pronunciation_hebrew": "אִינְסִידֶנְטְס",
+      "example": "There were several incidents at the base."
+    },
+    {
+      "word": "hostile",
+      "lemma": "hostile",
+      "level": "B2",
+      "hebrew": "עוין",
+      "explanation_hebrew": "תוקפני או מאיים",
+      "pronunciation_hebrew": "הוֹסְטַייל",
+      "example": "Hostile drones threaten the sites."
+    },
+    {
+      "word": "posing",
+      "lemma": "pose",
+      "level": "B2",
+      "hebrew": "מהווה",
+      "explanation_hebrew": "יוצר סיכון או קושי",
+      "pronunciation_hebrew": "פּוֹזִינְג",
+      "example": "Drones are posing a growing threat."
+    },
+    {
+      "word": "clarity",
+      "lemma": "clarity",
+      "level": "B2",
+      "hebrew": "בהירות",
+      "explanation_hebrew": "מצב שבו משהו ברור וקל להבנה",
+      "pronunciation_hebrew": "קְלֶרִיטִי",
+      "example": "The rules provide clarity for staff."
+    },
+    {
+      "word": "rapidly",
+      "lemma": "rapidly",
+      "level": "B2",
+      "hebrew": "במהירות",
+      "explanation_hebrew": "באופן מהיר",
+      "pronunciation_hebrew": "רָפִּידְלִי",
+      "example": "They can rapidly take action."
+    },
+    {
+      "word": "sensitive",
+      "lemma": "sensitive",
+      "level": "B2",
+      "hebrew": "רגיש",
+      "explanation_hebrew": "שדורש זהירות או סודיות",
+      "pronunciation_hebrew": "סֶנְסִיטִיב",
+      "example": "The most sensitive sites are protected."
+    },
+    {
+      "word": "evident",
+      "lemma": "evident",
+      "level": "B2",
+      "hebrew": "ברור / ניכר",
+      "explanation_hebrew": "שניתן לראות או להבין בקלות",
+      "pronunciation_hebrew": "אֶבִידֶנְט",
+      "example": "The threat is evident in recent conflicts."
+    },
+    {
+      "word": "volatile",
+      "lemma": "volatile",
+      "level": "C1",
+      "hebrew": "נפיץ / לא יציב",
+      "explanation_hebrew": "משתנה במהירות ובאופן בלתי צפוי",
+      "pronunciation_hebrew": "ווֹלָטַייל",
+      "example": "The world has become more volatile."
+    },
+    {
+      "word": "unpredictable",
+      "lemma": "unpredictable",
+      "level": "B2",
+      "hebrew": "בלתי צפוי",
+      "explanation_hebrew": "שלא ניתן לנבא",
+      "pronunciation_hebrew": "אַנְפְּרִידִיקְטֶבְּל",
+      "example": "The situation is highly unpredictable."
+    },
+    {
+      "word": "precaution",
+      "lemma": "precaution",
+      "level": "B2",
+      "hebrew": "אמצעי זהירות",
+      "explanation_hebrew": "פעולה שנעשית כדי למנוע סכנה",
+      "pronunciation_hebrew": "פְּרִיקוֹשְׁן",
+      "example": "They took extra precaution to protect jets."
+    },
+    {
+      "word": "industrial",
+      "lemma": "industrial",
+      "level": "B2",
+      "hebrew": "תעשייתי",
+      "explanation_hebrew": "הקשור לתעשייה ולייצור",
+      "pronunciation_hebrew": "אִינְדַסְטְרִיאָל",
+      "example": "Industrial facilities also gain protection."
+    },
+    {
+      "word": "investing",
+      "lemma": "invest",
+      "level": "B2",
+      "hebrew": "משקיע",
+      "explanation_hebrew": "מכניס כסף או משאבים לשיפור",
+      "pronunciation_hebrew": "אִינְווֶסְטִינְג",
+      "example": "The MoD is investing in new weapons."
+    },
+    {
+      "word": "tackle",
+      "lemma": "tackle",
+      "level": "B2",
+      "hebrew": "להתמודד עם",
+      "explanation_hebrew": "לנסות לפתור בעיה קשה",
+      "pronunciation_hebrew": "טָאקְל",
+      "example": "They aim to tackle the drone threat."
+    },
+    {
+      "word": "agents",
+      "lemma": "agent",
+      "level": "B2",
+      "hebrew": "סוכנים",
+      "explanation_hebrew": "אנשים הפועלים בשם גורם אחר",
+      "pronunciation_hebrew": "אֵייגֶ'נְטְס",
+      "example": "State-backed groups sent agents to the UK."
+    },
+    {
+      "word": "arrests",
+      "lemma": "arrest",
+      "level": "B1",
+      "hebrew": "מעצרים",
+      "explanation_hebrew": "תפיסת אנשים על ידי המשטרה",
+      "pronunciation_hebrew": "אָרֶסְטְס",
+      "example": "The arrests were linked to foreign groups."
+    },
+    {
+      "word": "suspicious",
+      "lemma": "suspicious",
+      "level": "B2",
+      "hebrew": "חשוד",
+      "explanation_hebrew": "שמעורר חשד",
+      "pronunciation_hebrew": "סָסְפִּישֶׁס",
+      "example": "Suspicious vehicles were reported near the base."
+    },
+    {
+      "word": "involvement",
+      "lemma": "involvement",
+      "level": "B2",
+      "hebrew": "מעורבות",
+      "explanation_hebrew": "השתתפות או קשר למשהו",
+      "pronunciation_hebrew": "אִינְווֹלְבְמֶנְט",
+      "example": "Iran denied any involvement."
+    },
+    {
+      "word": "disrupt",
+      "lemma": "disrupt",
+      "level": "B2",
+      "hebrew": "לשבש",
+      "explanation_hebrew": "להפריע לפעולה תקינה",
+      "pronunciation_hebrew": "דִיסְרַפְּט",
+      "example": "Drones could disrupt defence sites."
+    },
+    {
+      "word": "strategic",
+      "lemma": "strategic",
+      "level": "C1",
+      "hebrew": "אסטרטגי",
+      "explanation_hebrew": "חשוב לתכנון ארוך-טווח",
+      "pronunciation_hebrew": "סְטְרָטִיגִ'יק",
+      "example": "They aim to protect strategic sites."
+    },
+    {
+      "word": "jamming",
+      "lemma": "jam",
+      "level": "C1",
+      "hebrew": "שיבוש (שידורים)",
+      "explanation_hebrew": "חסימה של אותות או תקשורת",
+      "pronunciation_hebrew": "גֶ'מִינְג",
+      "example": "Jamming networks can stop drones."
+    },
+    {
+      "word": "minimise",
+      "lemma": "minimise",
+      "level": "B2",
+      "hebrew": "למזער",
+      "explanation_hebrew": "להקטין ככל האפשר",
+      "pronunciation_hebrew": "מִינִימַייז",
+      "example": "They try to minimise damage to civilians."
+    },
+    {
+      "word": "exemption",
+      "lemma": "exemption",
+      "level": "C1",
+      "hebrew": "פטור",
+      "explanation_hebrew": "שחרור מחובה או מכלל",
+      "pronunciation_hebrew": "אֶגְזֶמְפְּשְׁן",
+      "example": "Father Christmas was given a special exemption."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "B-q1",
+      "word": "restrictions",
+      "type": "english_to_hebrew",
+      "question": "What does “restrictions” mean?",
+      "options": [
+        "למזער",
+        "שיבוש (שידורים)",
+        "הגבלות",
+        "אסטרטגי"
+      ],
+      "correct_answer": "הגבלות",
+      "explanation_hebrew": "“restrictions” פירושו בעברית: הגבלות."
+    },
+    {
+      "id": "B-q2",
+      "word": "designated",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “הוכרז / יועד”?",
+      "options": [
+        "evident",
+        "restrictions",
+        "designated",
+        "rapidly"
+      ],
+      "correct_answer": "designated",
+      "explanation_hebrew": "המילה “designated” פירושה הוכרז / יועד."
+    },
+    {
+      "id": "B-q3",
+      "word": "personnel",
+      "type": "english_to_hebrew",
+      "question": "What does “personnel” mean?",
+      "options": [
+        "בהירות",
+        "כוח אדם / אנשי צוות",
+        "אירועים / תקריות",
+        "סוכנים"
+      ],
+      "correct_answer": "כוח אדם / אנשי צוות",
+      "explanation_hebrew": "“personnel” פירושו בעברית: כוח אדם / אנשי צוות."
+    },
+    {
+      "id": "B-q4",
+      "word": "incidents",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “אירועים / תקריות”?",
+      "options": [
+        "clarity",
+        "exemption",
+        "investing",
+        "incidents"
+      ],
+      "correct_answer": "incidents",
+      "explanation_hebrew": "המילה “incidents” פירושה אירועים / תקריות."
+    },
+    {
+      "id": "B-q5",
+      "word": "hostile",
+      "type": "english_to_hebrew",
+      "question": "What does “hostile” mean?",
+      "options": [
+        "לשבש",
+        "עוין",
+        "אמצעי זהירות",
+        "שיבוש (שידורים)"
+      ],
+      "correct_answer": "עוין",
+      "explanation_hebrew": "“hostile” פירושו בעברית: עוין."
+    },
+    {
+      "id": "B-q6",
+      "word": "posing",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “מהווה”?",
+      "options": [
+        "posing",
+        "arrests",
+        "jamming",
+        "rapidly"
+      ],
+      "correct_answer": "posing",
+      "explanation_hebrew": "המילה “posing” פירושה מהווה."
+    },
+    {
+      "id": "B-q7",
+      "word": "clarity",
+      "type": "english_to_hebrew",
+      "question": "What does “clarity” mean?",
+      "options": [
+        "אמצעי זהירות",
+        "להתמודד עם",
+        "סוכנים",
+        "בהירות"
+      ],
+      "correct_answer": "בהירות",
+      "explanation_hebrew": "“clarity” פירושו בעברית: בהירות."
+    },
+    {
+      "id": "B-q8",
+      "word": "rapidly",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “במהירות”?",
+      "options": [
+        "disrupt",
+        "sensitive",
+        "strategic",
+        "rapidly"
+      ],
+      "correct_answer": "rapidly",
+      "explanation_hebrew": "המילה “rapidly” פירושה במהירות."
+    },
+    {
+      "id": "B-q9",
+      "word": "sensitive",
+      "type": "english_to_hebrew",
+      "question": "What does “sensitive” mean?",
+      "options": [
+        "בהירות",
+        "רגיש",
+        "אסטרטגי",
+        "חשוד"
+      ],
+      "correct_answer": "רגיש",
+      "explanation_hebrew": "“sensitive” פירושו בעברית: רגיש."
+    },
+    {
+      "id": "B-q10",
+      "word": "evident",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “ברור / ניכר”?",
+      "options": [
+        "strategic",
+        "volatile",
+        "investing",
+        "evident"
+      ],
+      "correct_answer": "evident",
+      "explanation_hebrew": "המילה “evident” פירושה ברור / ניכר."
+    },
+    {
+      "id": "B-q11",
+      "word": "volatile",
+      "type": "english_to_hebrew",
+      "question": "What does “volatile” mean?",
+      "options": [
+        "הוכרז / יועד",
+        "אסטרטגי",
+        "להתמודד עם",
+        "נפיץ / לא יציב"
+      ],
+      "correct_answer": "נפיץ / לא יציב",
+      "explanation_hebrew": "“volatile” פירושו בעברית: נפיץ / לא יציב."
+    },
+    {
+      "id": "B-q12",
+      "word": "unpredictable",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “בלתי צפוי”?",
+      "options": [
+        "suspicious",
+        "minimise",
+        "unpredictable",
+        "disrupt"
+      ],
+      "correct_answer": "unpredictable",
+      "explanation_hebrew": "המילה “unpredictable” פירושה בלתי צפוי."
+    },
+    {
+      "id": "B-q13",
+      "word": "precaution",
+      "type": "english_to_hebrew",
+      "question": "What does “precaution” mean?",
+      "options": [
+        "אירועים / תקריות",
+        "בהירות",
+        "סוכנים",
+        "אמצעי זהירות"
+      ],
+      "correct_answer": "אמצעי זהירות",
+      "explanation_hebrew": "“precaution” פירושו בעברית: אמצעי זהירות."
+    },
+    {
+      "id": "B-q14",
+      "word": "industrial",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “תעשייתי”?",
+      "options": [
+        "incidents",
+        "posing",
+        "industrial",
+        "suspicious"
+      ],
+      "correct_answer": "industrial",
+      "explanation_hebrew": "המילה “industrial” פירושה תעשייתי."
+    },
+    {
+      "id": "B-q15",
+      "word": "investing",
+      "type": "english_to_hebrew",
+      "question": "What does “investing” mean?",
+      "options": [
+        "משקיע",
+        "מעצרים",
+        "כוח אדם / אנשי צוות",
+        "עוין"
+      ],
+      "correct_answer": "משקיע",
+      "explanation_hebrew": "“investing” פירושו בעברית: משקיע."
+    },
+    {
+      "id": "B-q16",
+      "word": "tackle",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “להתמודד עם”?",
+      "options": [
+        "tackle",
+        "involvement",
+        "sensitive",
+        "industrial"
+      ],
+      "correct_answer": "tackle",
+      "explanation_hebrew": "המילה “tackle” פירושה להתמודד עם."
+    },
+    {
+      "id": "B-q17",
+      "word": "agents",
+      "type": "english_to_hebrew",
+      "question": "What does “agents” mean?",
+      "options": [
+        "אמצעי זהירות",
+        "רגיש",
+        "אסטרטגי",
+        "סוכנים"
+      ],
+      "correct_answer": "סוכנים",
+      "explanation_hebrew": "“agents” פירושו בעברית: סוכנים."
+    },
+    {
+      "id": "B-q18",
+      "word": "arrests",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “מעצרים”?",
+      "options": [
+        "sensitive",
+        "industrial",
+        "strategic",
+        "arrests"
+      ],
+      "correct_answer": "arrests",
+      "explanation_hebrew": "המילה “arrests” פירושה מעצרים."
+    },
+    {
+      "id": "B-q19",
+      "word": "suspicious",
+      "type": "english_to_hebrew",
+      "question": "What does “suspicious” mean?",
+      "options": [
+        "חשוד",
+        "לשבש",
+        "מעצרים",
+        "שיבוש (שידורים)"
+      ],
+      "correct_answer": "חשוד",
+      "explanation_hebrew": "“suspicious” פירושו בעברית: חשוד."
+    },
+    {
+      "id": "B-q20",
+      "word": "involvement",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “מעורבות”?",
+      "options": [
+        "unpredictable",
+        "evident",
+        "involvement",
+        "minimise"
+      ],
+      "correct_answer": "involvement",
+      "explanation_hebrew": "המילה “involvement” פירושה מעורבות."
+    },
+    {
+      "id": "B-q21",
+      "word": "disrupt",
+      "type": "english_to_hebrew",
+      "question": "What does “disrupt” mean?",
+      "options": [
+        "לשבש",
+        "מעצרים",
+        "תעשייתי",
+        "נפיץ / לא יציב"
+      ],
+      "correct_answer": "לשבש",
+      "explanation_hebrew": "“disrupt” פירושו בעברית: לשבש."
+    },
+    {
+      "id": "B-q22",
+      "word": "strategic",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “אסטרטגי”?",
+      "options": [
+        "tackle",
+        "restrictions",
+        "rapidly",
+        "strategic"
+      ],
+      "correct_answer": "strategic",
+      "explanation_hebrew": "המילה “strategic” פירושה אסטרטגי."
+    },
+    {
+      "id": "B-q23",
+      "word": "jamming",
+      "type": "english_to_hebrew",
+      "question": "What does “jamming” mean?",
+      "options": [
+        "בלתי צפוי",
+        "שיבוש (שידורים)",
+        "כוח אדם / אנשי צוות",
+        "להתמודד עם"
+      ],
+      "correct_answer": "שיבוש (שידורים)",
+      "explanation_hebrew": "“jamming” פירושו בעברית: שיבוש (שידורים)."
+    },
+    {
+      "id": "B-q24",
+      "word": "minimise",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית מתאימה ל: “למזער”?",
+      "options": [
+        "strategic",
+        "minimise",
+        "involvement",
+        "arrests"
+      ],
+      "correct_answer": "minimise",
+      "explanation_hebrew": "המילה “minimise” פירושה למזער."
+    },
+    {
+      "id": "B-q25",
+      "word": "exemption",
+      "type": "english_to_hebrew",
+      "question": "What does “exemption” mean?",
+      "options": [
+        "מהווה",
+        "פטור",
+        "תעשייתי",
+        "בלתי צפוי"
+      ],
+      "correct_answer": "פטור",
+      "explanation_hebrew": "“exemption” פירושו בעברית: פטור."
+    }
+  ]
+}
