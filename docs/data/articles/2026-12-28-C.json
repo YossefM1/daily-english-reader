@@ -1,0 +1,600 @@
+{
+  "date": "2026-12-28",
+  "id": "C",
+  "level": "C",
+  "level_label": "C — Advanced English",
+  "title": "Indian courts have more than 50 million pending cases - can AI help?",
+  "source": "BBC",
+  "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro",
+  "published_at": "2026-12-28T00:20:31+00:00",
+  "age_hours_at_selection": 1.91,
+  "word_count": 1063,
+  "generated_at": "2026-12-28T02:14:54.821120+00:00",
+  "difficulty_reason": "Longer analytical piece with dense information, complex sentences, and B2/C1/C2 vocabulary on legal and technology themes requiring more background knowledge.",
+  "settings": {
+    "source_mode": "BBC-only",
+    "freshness_limit_hours": 12.0,
+    "history_exclusion": true,
+    "vocabulary_count": 25,
+    "quiz_enabled": true
+  },
+  "words": [
+    {
+      "word": "litigants",
+      "lemma": "litigant",
+      "level": "C2",
+      "hebrew": "בַּעֲלֵי דִּין",
+      "explanation_hebrew": "צדדים המעורבים בהליך משפטי",
+      "pronunciation_hebrew": "לִיטִיגַנְטְס",
+      "example": "The litigants waited years for a ruling."
+    },
+    {
+      "word": "overburdened",
+      "lemma": "overburdened",
+      "level": "C1",
+      "hebrew": "עָמוּס מִדַּי",
+      "explanation_hebrew": "נושא נטל כבד מדי",
+      "pronunciation_hebrew": "אוֹבֶרְבֶּרְדֶנְד",
+      "example": "The overburdened system was slow."
+    },
+    {
+      "word": "pending",
+      "lemma": "pending",
+      "level": "B2",
+      "hebrew": "תָּלוּי וְעוֹמֵד",
+      "explanation_hebrew": "ממתין להחלטה או לסיום",
+      "pronunciation_hebrew": "פֶּנְדִינְג",
+      "example": "The case is still pending."
+    },
+    {
+      "word": "languishing",
+      "lemma": "languish",
+      "level": "C2",
+      "hebrew": "נִמְקִים",
+      "explanation_hebrew": "נשארים זמן רב במצב קשה",
+      "pronunciation_hebrew": "לַנְגְוִישִׁינְג",
+      "example": "Prisoners languishing without trial."
+    },
+    {
+      "word": "convicted",
+      "lemma": "convict",
+      "level": "C1",
+      "hebrew": "הוּרְשַׁע",
+      "explanation_hebrew": "נמצא אשם בבית משפט",
+      "pronunciation_hebrew": "קוֹנְוִיקְטֶד",
+      "example": "He was convicted of theft."
+    },
+    {
+      "word": "crippling",
+      "lemma": "crippling",
+      "level": "C1",
+      "hebrew": "מְשַׁתֵּק",
+      "explanation_hebrew": "גורם נזק חמור ומונע תפקוד",
+      "pronunciation_hebrew": "קְרִיפְּלִינְג",
+      "example": "A crippling shortage of staff."
+    },
+    {
+      "word": "shortage",
+      "lemma": "shortage",
+      "level": "B2",
+      "hebrew": "מַחְסוֹר",
+      "explanation_hebrew": "מצב של חוסר במשהו נדרש",
+      "pronunciation_hebrew": "שׁוֹרְטֵג'",
+      "example": "There is a shortage of doctors."
+    },
+    {
+      "word": "glaring",
+      "lemma": "glaring",
+      "level": "C1",
+      "hebrew": "בּוֹלֵט לִשְׁלִילָה",
+      "explanation_hebrew": "ברור וחמור, קשה להתעלם ממנו",
+      "pronunciation_hebrew": "גְלֶארִינְג",
+      "example": "A glaring mistake in the report."
+    },
+    {
+      "word": "inefficiencies",
+      "lemma": "inefficiency",
+      "level": "C1",
+      "hebrew": "חוֹסֶר יְעִילוּת",
+      "explanation_hebrew": "מצבים של בזבוז ותפקוד לקוי",
+      "pronunciation_hebrew": "אִינֶפִישֶׁנְסִיז",
+      "example": "The audit found many inefficiencies."
+    },
+    {
+      "word": "automate",
+      "lemma": "automate",
+      "level": "C1",
+      "hebrew": "לְמַכֵּן",
+      "explanation_hebrew": "להפוך תהליך לאוטומטי",
+      "pronunciation_hebrew": "אוֹטוֹמֵייט",
+      "example": "They want to automate the process."
+    },
+    {
+      "word": "backlogs",
+      "lemma": "backlog",
+      "level": "C1",
+      "hebrew": "עֲרֵמוֹת שֶׁהִצְטַבְּרוּ",
+      "explanation_hebrew": "עבודה שהצטברה ולא טופלה",
+      "pronunciation_hebrew": "בַּקְלוֹגְז",
+      "example": "The court has huge case backlogs."
+    },
+    {
+      "word": "transcription",
+      "lemma": "transcription",
+      "level": "C1",
+      "hebrew": "תַּמְלוּל",
+      "explanation_hebrew": "המרת דיבור לטקסט כתוב",
+      "pronunciation_hebrew": "טְרַנְסְקְרִיפְּשְׁן",
+      "example": "The software does automatic transcription."
+    },
+    {
+      "word": "streamlining",
+      "lemma": "streamline",
+      "level": "C1",
+      "hebrew": "יִעוּל",
+      "explanation_hebrew": "הפיכת תהליך לפשוט ויעיל יותר",
+      "pronunciation_hebrew": "סְטְרִימְלַיינִינְג",
+      "example": "Streamlining the paperwork saved time."
+    },
+    {
+      "word": "clerical",
+      "lemma": "clerical",
+      "level": "C1",
+      "hebrew": "פְּקִידוּתִי",
+      "explanation_hebrew": "הקשור לעבודה משרדית שגרתית",
+      "pronunciation_hebrew": "קְלֶרִיקָל",
+      "example": "Clerical work takes many hours."
+    },
+    {
+      "word": "cumbersome",
+      "lemma": "cumbersome",
+      "level": "C1",
+      "hebrew": "מְסוּרְבָּל",
+      "explanation_hebrew": "מסובך, כבד ולא נוח לשימוש",
+      "pronunciation_hebrew": "קַמְבֶּרְסַם",
+      "example": "The old system was cumbersome."
+    },
+    {
+      "word": "plethora",
+      "lemma": "plethora",
+      "level": "C2",
+      "hebrew": "שֶׁפַע",
+      "explanation_hebrew": "כמות גדולה מאוד של דברים",
+      "pronunciation_hebrew": "פְּלֶתוֹרָה",
+      "example": "A plethora of options confused him."
+    },
+    {
+      "word": "petitions",
+      "lemma": "petition",
+      "level": "C1",
+      "hebrew": "עֲתִירוֹת",
+      "explanation_hebrew": "בקשות רשמיות לבית משפט",
+      "pronunciation_hebrew": "פֶּטִישְׁנְז",
+      "example": "Lawyers file petitions online."
+    },
+    {
+      "word": "robust",
+      "lemma": "robust",
+      "level": "C1",
+      "hebrew": "אֵיתָן",
+      "explanation_hebrew": "חזק, יציב ועמיד",
+      "pronunciation_hebrew": "רוֹבַּסְט",
+      "example": "The system needs robust security."
+    },
+    {
+      "word": "infrastructure",
+      "lemma": "infrastructure",
+      "level": "C1",
+      "hebrew": "תַּשְׁתִּית",
+      "explanation_hebrew": "מערכות הבסיס שמאפשרות פעולה",
+      "pronunciation_hebrew": "אִינְפְרַסְטְרַקְצֶ'ר",
+      "example": "The country invests in infrastructure."
+    },
+    {
+      "word": "fragmented",
+      "lemma": "fragmented",
+      "level": "C1",
+      "hebrew": "מְקֻטָּע",
+      "explanation_hebrew": "מפוצל לחלקים נפרדים",
+      "pronunciation_hebrew": "פְרַגְמֶנְטֶד",
+      "example": "The data is fragmented across systems."
+    },
+    {
+      "word": "judiciary",
+      "lemma": "judiciary",
+      "level": "C1",
+      "hebrew": "הָרָשׁוּת הַשּׁוֹפֶטֶת",
+      "explanation_hebrew": "מערכת בתי המשפט במדינה",
+      "pronunciation_hebrew": "ג'וּדִישְׁיֶרִי",
+      "example": "The judiciary must stay independent."
+    },
+    {
+      "word": "transparency",
+      "lemma": "transparency",
+      "level": "C1",
+      "hebrew": "שְׁקִיפוּת",
+      "explanation_hebrew": "פתיחות ובהירות בקבלת החלטות",
+      "pronunciation_hebrew": "טְרַנְסְפַּרֶנְסִי",
+      "example": "Voters demand more transparency."
+    },
+    {
+      "word": "governance",
+      "lemma": "governance",
+      "level": "C1",
+      "hebrew": "נִיהוּל תָּקִין",
+      "explanation_hebrew": "אופן הניהול והבקרה של ארגון",
+      "pronunciation_hebrew": "גַוֶרְנַנְס",
+      "example": "Good governance builds trust."
+    },
+    {
+      "word": "sovereign",
+      "lemma": "sovereign",
+      "level": "C2",
+      "hebrew": "רִיבּוֹנִי",
+      "explanation_hebrew": "בעל שליטה עצמאית ועליונה",
+      "pronunciation_hebrew": "סוֹבְרִין",
+      "example": "The nation guards its sovereign rights."
+    },
+    {
+      "word": "fabricated",
+      "lemma": "fabricate",
+      "level": "C1",
+      "hebrew": "בָּדוּי",
+      "explanation_hebrew": "מומצא או מזויף, לא אמיתי",
+      "pronunciation_hebrew": "פַבְּרִיקֵייטֶד",
+      "example": "The report contained fabricated facts."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "C-q1",
+      "word": "litigants",
+      "type": "english_to_hebrew",
+      "question": "What does “litigants” mean?",
+      "options": [
+        "מְסוּרְבָּל",
+        "בַּעֲלֵי דִּין",
+        "בָּדוּי",
+        "יִעוּל"
+      ],
+      "correct_answer": "בַּעֲלֵי דִּין",
+      "explanation_hebrew": "המילה “litigants” פירושה בַּעֲלֵי דִּין."
+    },
+    {
+      "id": "C-q2",
+      "word": "overburdened",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “עָמוּס מִדַּי”?",
+      "options": [
+        "convicted",
+        "overburdened",
+        "fabricated",
+        "shortage"
+      ],
+      "correct_answer": "overburdened",
+      "explanation_hebrew": "המילה הנכונה היא “overburdened” — עָמוּס מִדַּי."
+    },
+    {
+      "id": "C-q3",
+      "word": "pending",
+      "type": "english_to_hebrew",
+      "question": "What does “pending” mean?",
+      "options": [
+        "בּוֹלֵט לִשְׁלִילָה",
+        "שֶׁפַע",
+        "מְקֻטָּע",
+        "תָּלוּי וְעוֹמֵד"
+      ],
+      "correct_answer": "תָּלוּי וְעוֹמֵד",
+      "explanation_hebrew": "המילה “pending” פירושה תָּלוּי וְעוֹמֵד."
+    },
+    {
+      "id": "C-q4",
+      "word": "languishing",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “נִמְקִים”?",
+      "options": [
+        "governance",
+        "convicted",
+        "glaring",
+        "languishing"
+      ],
+      "correct_answer": "languishing",
+      "explanation_hebrew": "המילה הנכונה היא “languishing” — נִמְקִים."
+    },
+    {
+      "id": "C-q5",
+      "word": "convicted",
+      "type": "english_to_hebrew",
+      "question": "What does “convicted” mean?",
+      "options": [
+        "נִמְקִים",
+        "הוּרְשַׁע",
+        "פְּקִידוּתִי",
+        "עֲרֵמוֹת שֶׁהִצְטַבְּרוּ"
+      ],
+      "correct_answer": "הוּרְשַׁע",
+      "explanation_hebrew": "המילה “convicted” פירושה הוּרְשַׁע."
+    },
+    {
+      "id": "C-q6",
+      "word": "crippling",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מְשַׁתֵּק”?",
+      "options": [
+        "sovereign",
+        "crippling",
+        "streamlining",
+        "clerical"
+      ],
+      "correct_answer": "crippling",
+      "explanation_hebrew": "המילה הנכונה היא “crippling” — מְשַׁתֵּק."
+    },
+    {
+      "id": "C-q7",
+      "word": "shortage",
+      "type": "english_to_hebrew",
+      "question": "What does “shortage” mean?",
+      "options": [
+        "לְמַכֵּן",
+        "שְׁקִיפוּת",
+        "בַּעֲלֵי דִּין",
+        "מַחְסוֹר"
+      ],
+      "correct_answer": "מַחְסוֹר",
+      "explanation_hebrew": "המילה “shortage” פירושה מַחְסוֹר."
+    },
+    {
+      "id": "C-q8",
+      "word": "glaring",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “בּוֹלֵט לִשְׁלִילָה”?",
+      "options": [
+        "backlogs",
+        "glaring",
+        "fabricated",
+        "automate"
+      ],
+      "correct_answer": "glaring",
+      "explanation_hebrew": "המילה הנכונה היא “glaring” — בּוֹלֵט לִשְׁלִילָה."
+    },
+    {
+      "id": "C-q9",
+      "word": "inefficiencies",
+      "type": "english_to_hebrew",
+      "question": "What does “inefficiencies” mean?",
+      "options": [
+        "חוֹסֶר יְעִילוּת",
+        "שְׁקִיפוּת",
+        "נִיהוּל תָּקִין",
+        "עֲרֵמוֹת שֶׁהִצְטַבְּרוּ"
+      ],
+      "correct_answer": "חוֹסֶר יְעִילוּת",
+      "explanation_hebrew": "המילה “inefficiencies” פירושה חוֹסֶר יְעִילוּת."
+    },
+    {
+      "id": "C-q10",
+      "word": "automate",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “לְמַכֵּן”?",
+      "options": [
+        "governance",
+        "transcription",
+        "automate",
+        "fragmented"
+      ],
+      "correct_answer": "automate",
+      "explanation_hebrew": "המילה הנכונה היא “automate” — לְמַכֵּן."
+    },
+    {
+      "id": "C-q11",
+      "word": "backlogs",
+      "type": "english_to_hebrew",
+      "question": "What does “backlogs” mean?",
+      "options": [
+        "עֲרֵמוֹת שֶׁהִצְטַבְּרוּ",
+        "מְסוּרְבָּל",
+        "עָמוּס מִדַּי",
+        "מַחְסוֹר"
+      ],
+      "correct_answer": "עֲרֵמוֹת שֶׁהִצְטַבְּרוּ",
+      "explanation_hebrew": "המילה “backlogs” פירושה עֲרֵמוֹת שֶׁהִצְטַבְּרוּ."
+    },
+    {
+      "id": "C-q12",
+      "word": "transcription",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “תַּמְלוּל”?",
+      "options": [
+        "transcription",
+        "fragmented",
+        "litigants",
+        "clerical"
+      ],
+      "correct_answer": "transcription",
+      "explanation_hebrew": "המילה הנכונה היא “transcription” — תַּמְלוּל."
+    },
+    {
+      "id": "C-q13",
+      "word": "streamlining",
+      "type": "english_to_hebrew",
+      "question": "What does “streamlining” mean?",
+      "options": [
+        "יִעוּל",
+        "מְסוּרְבָּל",
+        "רִיבּוֹנִי",
+        "מַחְסוֹר"
+      ],
+      "correct_answer": "יִעוּל",
+      "explanation_hebrew": "המילה “streamlining” פירושה יִעוּל."
+    },
+    {
+      "id": "C-q14",
+      "word": "clerical",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “פְּקִידוּתִי”?",
+      "options": [
+        "transcription",
+        "clerical",
+        "automate",
+        "fabricated"
+      ],
+      "correct_answer": "clerical",
+      "explanation_hebrew": "המילה הנכונה היא “clerical” — פְּקִידוּתִי."
+    },
+    {
+      "id": "C-q15",
+      "word": "cumbersome",
+      "type": "english_to_hebrew",
+      "question": "What does “cumbersome” mean?",
+      "options": [
+        "שְׁקִיפוּת",
+        "תַּמְלוּל",
+        "מְסוּרְבָּל",
+        "חוֹסֶר יְעִילוּת"
+      ],
+      "correct_answer": "מְסוּרְבָּל",
+      "explanation_hebrew": "המילה “cumbersome” פירושה מְסוּרְבָּל."
+    },
+    {
+      "id": "C-q16",
+      "word": "plethora",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “שֶׁפַע”?",
+      "options": [
+        "glaring",
+        "plethora",
+        "transparency",
+        "automate"
+      ],
+      "correct_answer": "plethora",
+      "explanation_hebrew": "המילה הנכונה היא “plethora” — שֶׁפַע."
+    },
+    {
+      "id": "C-q17",
+      "word": "petitions",
+      "type": "english_to_hebrew",
+      "question": "What does “petitions” mean?",
+      "options": [
+        "עֲתִירוֹת",
+        "בַּעֲלֵי דִּין",
+        "הוּרְשַׁע",
+        "יִעוּל"
+      ],
+      "correct_answer": "עֲתִירוֹת",
+      "explanation_hebrew": "המילה “petitions” פירושה עֲתִירוֹת."
+    },
+    {
+      "id": "C-q18",
+      "word": "robust",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “אֵיתָן”?",
+      "options": [
+        "crippling",
+        "robust",
+        "shortage",
+        "judiciary"
+      ],
+      "correct_answer": "robust",
+      "explanation_hebrew": "המילה הנכונה היא “robust” — אֵיתָן."
+    },
+    {
+      "id": "C-q19",
+      "word": "infrastructure",
+      "type": "english_to_hebrew",
+      "question": "What does “infrastructure” mean?",
+      "options": [
+        "לְמַכֵּן",
+        "נִיהוּל תָּקִין",
+        "תַּשְׁתִּית",
+        "עֲרֵמוֹת שֶׁהִצְטַבְּרוּ"
+      ],
+      "correct_answer": "תַּשְׁתִּית",
+      "explanation_hebrew": "המילה “infrastructure” פירושה תַּשְׁתִּית."
+    },
+    {
+      "id": "C-q20",
+      "word": "fragmented",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מְקֻטָּע”?",
+      "options": [
+        "overburdened",
+        "transparency",
+        "plethora",
+        "fragmented"
+      ],
+      "correct_answer": "fragmented",
+      "explanation_hebrew": "המילה הנכונה היא “fragmented” — מְקֻטָּע."
+    },
+    {
+      "id": "C-q21",
+      "word": "judiciary",
+      "type": "english_to_hebrew",
+      "question": "What does “judiciary” mean?",
+      "options": [
+        "הָרָשׁוּת הַשּׁוֹפֶטֶת",
+        "פְּקִידוּתִי",
+        "שֶׁפַע",
+        "עָמוּס מִדַּי"
+      ],
+      "correct_answer": "הָרָשׁוּת הַשּׁוֹפֶטֶת",
+      "explanation_hebrew": "המילה “judiciary” פירושה הָרָשׁוּת הַשּׁוֹפֶטֶת."
+    },
+    {
+      "id": "C-q22",
+      "word": "transparency",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “שְׁקִיפוּת”?",
+      "options": [
+        "convicted",
+        "clerical",
+        "transparency",
+        "backlogs"
+      ],
+      "correct_answer": "transparency",
+      "explanation_hebrew": "המילה הנכונה היא “transparency” — שְׁקִיפוּת."
+    },
+    {
+      "id": "C-q23",
+      "word": "governance",
+      "type": "english_to_hebrew",
+      "question": "What does “governance” mean?",
+      "options": [
+        "עֲתִירוֹת",
+        "נִיהוּל תָּקִין",
+        "תַּמְלוּל",
+        "הוּרְשַׁע"
+      ],
+      "correct_answer": "נִיהוּל תָּקִין",
+      "explanation_hebrew": "המילה “governance” פירושה נִיהוּל תָּקִין."
+    },
+    {
+      "id": "C-q24",
+      "word": "sovereign",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “רִיבּוֹנִי”?",
+      "options": [
+        "litigants",
+        "overburdened",
+        "fabricated",
+        "sovereign"
+      ],
+      "correct_answer": "sovereign",
+      "explanation_hebrew": "המילה הנכונה היא “sovereign” — רִיבּוֹנִי."
+    },
+    {
+      "id": "C-q25",
+      "word": "fabricated",
+      "type": "english_to_hebrew",
+      "question": "What does “fabricated” mean?",
+      "options": [
+        "בָּדוּי",
+        "תַּשְׁתִּית",
+        "הוּרְשַׁע",
+        "הָרָשׁוּת הַשּׁוֹפֶטֶת"
+      ],
+      "correct_answer": "בָּדוּי",
+      "explanation_hebrew": "המילה “fabricated” פירושה בָּדוּי."
+    }
+  ]
+}
