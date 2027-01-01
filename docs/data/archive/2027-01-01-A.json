@@ -1,0 +1,600 @@
+{
+  "date": "2027-01-01",
+  "id": "A",
+  "level": "A",
+  "level_label": "A — Easier English",
+  "title": "Wildcats breed in England for first time in a century",
+  "source": "BBC",
+  "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo",
+  "published_at": "2026-12-31T16:30:59+00:00",
+  "age_hours_at_selection": 9.7,
+  "word_count": 457,
+  "generated_at": "2027-01-01T02:12:45.172810+00:00",
+  "difficulty_reason": "סיפור טבע קצר וחיובי עם מבנה פשוט, משפטים ישירים ואוצר מילים ברמת B1/B2.",
+  "settings": {
+    "source_mode": "BBC-only",
+    "freshness_limit_hours": 12.0,
+    "history_exclusion": true,
+    "vocabulary_count": 25,
+    "quiz_enabled": true
+  },
+  "words": [
+    {
+      "word": "breeding",
+      "lemma": "breed",
+      "level": "B1",
+      "hebrew": "רבייה, מתרבים",
+      "explanation_hebrew": "כשבעלי חיים מולידים צאצאים",
+      "pronunciation_hebrew": "בּרִידִינְג",
+      "example": "The birds are breeding in the forest this spring."
+    },
+    {
+      "word": "extinction",
+      "lemma": "extinction",
+      "level": "B2",
+      "hebrew": "הכחדה",
+      "explanation_hebrew": "כשמין חי נעלם לחלוטין מהעולם",
+      "pronunciation_hebrew": "אֵקְסְטִינְקְשְׁן",
+      "example": "Many species face extinction because of habitat loss."
+    },
+    {
+      "word": "driven",
+      "lemma": "drive",
+      "level": "B2",
+      "hebrew": "נדחף, הובל",
+      "explanation_hebrew": "נאלץ להגיע למצב מסוים בגלל לחץ",
+      "pronunciation_hebrew": "דְרִיבֶן",
+      "example": "The animals were driven to extinction by hunting."
+    },
+    {
+      "word": "landowners",
+      "lemma": "landowner",
+      "level": "B2",
+      "hebrew": "בעלי קרקעות",
+      "explanation_hebrew": "אנשים שמחזיקים בבעלות על אדמה",
+      "pronunciation_hebrew": "לֶנְדְאוֹנֶרְז",
+      "example": "Local landowners agreed to protect the forest."
+    },
+    {
+      "word": "released",
+      "lemma": "release",
+      "level": "B1",
+      "hebrew": "שוחררו",
+      "explanation_hebrew": "הוצאו לחופשי",
+      "pronunciation_hebrew": "רִילִיסְט",
+      "example": "The team released the young birds into the wild."
+    },
+    {
+      "word": "species",
+      "lemma": "species",
+      "level": "B1",
+      "hebrew": "מין (ביולוגי), זן",
+      "explanation_hebrew": "קבוצה של יצורים חיים מאותו סוג",
+      "pronunciation_hebrew": "סְפִּישִׁיז",
+      "example": "This species lives only in cold regions."
+    },
+    {
+      "word": "critically",
+      "lemma": "critically",
+      "level": "B2",
+      "hebrew": "באופן קריטי, חמור",
+      "explanation_hebrew": "במידה מאוד רצינית או מסוכנת",
+      "pronunciation_hebrew": "קְרִיטִיקְלִי",
+      "example": "The patient is critically ill in hospital."
+    },
+    {
+      "word": "endangered",
+      "lemma": "endangered",
+      "level": "B2",
+      "hebrew": "בסכנת הכחדה",
+      "explanation_hebrew": "בסיכון גבוה להיעלם",
+      "pronunciation_hebrew": "אֶנְדֵיינְגֶ'רְד",
+      "example": "Pandas are an endangered species."
+    },
+    {
+      "word": "native",
+      "lemma": "native",
+      "level": "B2",
+      "hebrew": "מקומי, יליד המקום",
+      "explanation_hebrew": "שמקורו במקום מסוים באופן טבעי",
+      "pronunciation_hebrew": "נֵייטִיב",
+      "example": "These plants are native to the island."
+    },
+    {
+      "word": "hunted",
+      "lemma": "hunt",
+      "level": "B1",
+      "hebrew": "צוד, ניצוד",
+      "explanation_hebrew": "נרדף כדי לתפוס או להרוג",
+      "pronunciation_hebrew": "הַאנְטִד",
+      "example": "In the past, wolves were hunted for their fur."
+    },
+    {
+      "word": "valuable",
+      "lemma": "valuable",
+      "level": "B1",
+      "hebrew": "בעל ערך, יקר",
+      "explanation_hebrew": "שווה הרבה כסף או חשוב מאוד",
+      "pronunciation_hebrew": "וַלְיוּאֶבֶּל",
+      "example": "The painting is very valuable."
+    },
+    {
+      "word": "destroyed",
+      "lemma": "destroy",
+      "level": "B1",
+      "hebrew": "הרסנו, השמיד",
+      "explanation_hebrew": "גרם נזק חמור עד כדי חורבן",
+      "pronunciation_hebrew": "דִיסְטְרוֹיְד",
+      "example": "The fire destroyed several homes."
+    },
+    {
+      "word": "strictly",
+      "lemma": "strictly",
+      "level": "B2",
+      "hebrew": "באופן קפדני, בהחלט",
+      "explanation_hebrew": "בצורה מחמירה ונוקשה",
+      "pronunciation_hebrew": "סְטְרִיקְטְלִי",
+      "example": "Smoking is strictly forbidden here."
+    },
+    {
+      "word": "protected",
+      "lemma": "protect",
+      "level": "B1",
+      "hebrew": "מוגן",
+      "explanation_hebrew": "שנשמר מפני נזק או פגיעה",
+      "pronunciation_hebrew": "פְּרוֹטֶקְטִד",
+      "example": "This beach is a protected area."
+    },
+    {
+      "word": "offence",
+      "lemma": "offence",
+      "level": "B2",
+      "hebrew": "עבירה",
+      "explanation_hebrew": "מעשה שאסור על פי חוק",
+      "pronunciation_hebrew": "אוֹפֶנְס",
+      "example": "Driving without a licence is an offence."
+    },
+    {
+      "word": "disturb",
+      "lemma": "disturb",
+      "level": "B2",
+      "hebrew": "להפריע",
+      "explanation_hebrew": "להטריד או לשבש את המנוחה",
+      "pronunciation_hebrew": "דִיסְטֶרְבּ",
+      "example": "Please do not disturb the animals."
+    },
+    {
+      "word": "alert",
+      "lemma": "alert",
+      "level": "B2",
+      "hebrew": "ערני",
+      "explanation_hebrew": "עירני ומודע לסביבה",
+      "pronunciation_hebrew": "אַלֶרְט",
+      "example": "The guard stayed alert all night."
+    },
+    {
+      "word": "behaving",
+      "lemma": "behave",
+      "level": "B1",
+      "hebrew": "מתנהגים",
+      "explanation_hebrew": "פועלים בצורה מסוימת",
+      "pronunciation_hebrew": "בִּיהֵייבִינְג",
+      "example": "The children are behaving very well today."
+    },
+    {
+      "word": "environment",
+      "lemma": "environment",
+      "level": "B1",
+      "hebrew": "סביבה",
+      "explanation_hebrew": "התנאים הטבעיים שסביב יצור",
+      "pronunciation_hebrew": "אֶנְבַיירוֹנְמֶנְט",
+      "example": "We must protect the environment."
+    },
+    {
+      "word": "predators",
+      "lemma": "predator",
+      "level": "B2",
+      "hebrew": "טורפים",
+      "explanation_hebrew": "בעלי חיים שצדים אחרים למזון",
+      "pronunciation_hebrew": "פְּרֶדֶטוֹרְז",
+      "example": "Lions are powerful predators."
+    },
+    {
+      "word": "poultry",
+      "lemma": "poultry",
+      "level": "B2",
+      "hebrew": "עופות (תרנגולות)",
+      "explanation_hebrew": "עופות שמגדלים לבשר וביצים",
+      "pronunciation_hebrew": "פּוֹולְטְרִי",
+      "example": "The farm raises poultry for eggs."
+    },
+    {
+      "word": "countryside",
+      "lemma": "countryside",
+      "level": "B1",
+      "hebrew": "אזור כפרי, כפר",
+      "explanation_hebrew": "השטחים הפתוחים מחוץ לעיר",
+      "pronunciation_hebrew": "קַאנְטְרִיסַייד",
+      "example": "We love walking in the countryside."
+    },
+    {
+      "word": "deter",
+      "lemma": "deter",
+      "level": "C1",
+      "hebrew": "להרתיע",
+      "explanation_hebrew": "למנוע ממישהו לעשות משהו",
+      "pronunciation_hebrew": "דִיטֶר",
+      "example": "High fences deter thieves."
+    },
+    {
+      "word": "feral",
+      "lemma": "feral",
+      "level": "C1",
+      "hebrew": "פראי (שהתפרא)",
+      "explanation_hebrew": "חיה מבויתת שחזרה לחיות בטבע",
+      "pronunciation_hebrew": "פֶ'רֶל",
+      "example": "Feral cats live near the old farm."
+    },
+    {
+      "word": "wildlife",
+      "lemma": "wildlife",
+      "level": "B1",
+      "hebrew": "חיות בר",
+      "explanation_hebrew": "בעלי חיים החיים בטבע",
+      "pronunciation_hebrew": "וַיילְדְלַייף",
+      "example": "The park is full of wildlife."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "A-q1",
+      "word": "breeding",
+      "type": "english_to_hebrew",
+      "question": "What does “breeding” mean?",
+      "options": [
+        "רבייה, מתרבים",
+        "נדחף, הובל",
+        "הכחדה",
+        "בעלי קרקעות"
+      ],
+      "correct_answer": "רבייה, מתרבים",
+      "explanation_hebrew": "“breeding” = רבייה, מתרבים (כשבעלי חיים מולידים צאצאים)"
+    },
+    {
+      "id": "A-q2",
+      "word": "extinction",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “הכחדה”?",
+      "options": [
+        "driven",
+        "extinction",
+        "landowners",
+        "released"
+      ],
+      "correct_answer": "extinction",
+      "explanation_hebrew": "“extinction” בעברית היא הכחדה"
+    },
+    {
+      "id": "A-q3",
+      "word": "driven",
+      "type": "english_to_hebrew",
+      "question": "What does “driven” mean?",
+      "options": [
+        "בעלי קרקעות",
+        "מין (ביולוגי), זן",
+        "נדחף, הובל",
+        "שוחררו"
+      ],
+      "correct_answer": "נדחף, הובל",
+      "explanation_hebrew": "“driven” = נדחף, הובל (נאלץ להגיע למצב מסוים בגלל לחץ)"
+    },
+    {
+      "id": "A-q4",
+      "word": "landowners",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “בעלי קרקעות”?",
+      "options": [
+        "landowners",
+        "released",
+        "critically",
+        "species"
+      ],
+      "correct_answer": "landowners",
+      "explanation_hebrew": "“landowners” בעברית היא בעלי קרקעות"
+    },
+    {
+      "id": "A-q5",
+      "word": "released",
+      "type": "english_to_hebrew",
+      "question": "What does “released” mean?",
+      "options": [
+        "בסכנת הכחדה",
+        "מין (ביולוגי), זן",
+        "שוחררו",
+        "באופן קריטי, חמור"
+      ],
+      "correct_answer": "שוחררו",
+      "explanation_hebrew": "“released” = שוחררו (הוצאו לחופשי)"
+    },
+    {
+      "id": "A-q6",
+      "word": "species",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מין (ביולוגי), זן”?",
+      "options": [
+        "critically",
+        "native",
+        "species",
+        "endangered"
+      ],
+      "correct_answer": "species",
+      "explanation_hebrew": "“species” בעברית היא מין (ביולוגי), זן"
+    },
+    {
+      "id": "A-q7",
+      "word": "critically",
+      "type": "english_to_hebrew",
+      "question": "What does “critically” mean?",
+      "options": [
+        "צוד, ניצוד",
+        "באופן קריטי, חמור",
+        "מקומי, יליד המקום",
+        "בסכנת הכחדה"
+      ],
+      "correct_answer": "באופן קריטי, חמור",
+      "explanation_hebrew": "“critically” = באופן קריטי, חמור (במידה מאוד רצינית או מסוכנת)"
+    },
+    {
+      "id": "A-q8",
+      "word": "endangered",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “בסכנת הכחדה”?",
+      "options": [
+        "valuable",
+        "native",
+        "endangered",
+        "hunted"
+      ],
+      "correct_answer": "endangered",
+      "explanation_hebrew": "“endangered” בעברית היא בסכנת הכחדה"
+    },
+    {
+      "id": "A-q9",
+      "word": "native",
+      "type": "english_to_hebrew",
+      "question": "What does “native” mean?",
+      "options": [
+        "בעל ערך, יקר",
+        "צוד, ניצוד",
+        "הרסנו, השמיד",
+        "מקומי, יליד המקום"
+      ],
+      "correct_answer": "מקומי, יליד המקום",
+      "explanation_hebrew": "“native” = מקומי, יליד המקום (שמקורו במקום מסוים באופן טבעי)"
+    },
+    {
+      "id": "A-q10",
+      "word": "hunted",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “צוד, ניצוד”?",
+      "options": [
+        "valuable",
+        "hunted",
+        "destroyed",
+        "strictly"
+      ],
+      "correct_answer": "hunted",
+      "explanation_hebrew": "“hunted” בעברית היא צוד, ניצוד"
+    },
+    {
+      "id": "A-q11",
+      "word": "valuable",
+      "type": "english_to_hebrew",
+      "question": "What does “valuable” mean?",
+      "options": [
+        "בעל ערך, יקר",
+        "הרסנו, השמיד",
+        "באופן קפדני, בהחלט",
+        "מוגן"
+      ],
+      "correct_answer": "בעל ערך, יקר",
+      "explanation_hebrew": "“valuable” = בעל ערך, יקר (שווה הרבה כסף או חשוב מאוד)"
+    },
+    {
+      "id": "A-q12",
+      "word": "destroyed",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “הרסנו, השמיד”?",
+      "options": [
+        "destroyed",
+        "strictly",
+        "protected",
+        "offence"
+      ],
+      "correct_answer": "destroyed",
+      "explanation_hebrew": "“destroyed” בעברית היא הרסנו, השמיד"
+    },
+    {
+      "id": "A-q13",
+      "word": "strictly",
+      "type": "english_to_hebrew",
+      "question": "What does “strictly” mean?",
+      "options": [
+        "להפריע",
+        "עבירה",
+        "באופן קפדני, בהחלט",
+        "מוגן"
+      ],
+      "correct_answer": "באופן קפדני, בהחלט",
+      "explanation_hebrew": "“strictly” = באופן קפדני, בהחלט (בצורה מחמירה ונוקשה)"
+    },
+    {
+      "id": "A-q14",
+      "word": "protected",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מוגן”?",
+      "options": [
+        "protected",
+        "offence",
+        "alert",
+        "disturb"
+      ],
+      "correct_answer": "protected",
+      "explanation_hebrew": "“protected” בעברית היא מוגן"
+    },
+    {
+      "id": "A-q15",
+      "word": "offence",
+      "type": "english_to_hebrew",
+      "question": "What does “offence” mean?",
+      "options": [
+        "מתנהגים",
+        "להפריע",
+        "עבירה",
+        "ערני"
+      ],
+      "correct_answer": "עבירה",
+      "explanation_hebrew": "“offence” = עבירה (מעשה שאסור על פי חוק)"
+    },
+    {
+      "id": "A-q16",
+      "word": "disturb",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “להפריע”?",
+      "options": [
+        "disturb",
+        "environment",
+        "alert",
+        "behaving"
+      ],
+      "correct_answer": "disturb",
+      "explanation_hebrew": "“disturb” בעברית היא להפריע"
+    },
+    {
+      "id": "A-q17",
+      "word": "alert",
+      "type": "english_to_hebrew",
+      "question": "What does “alert” mean?",
+      "options": [
+        "סביבה",
+        "מתנהגים",
+        "טורפים",
+        "ערני"
+      ],
+      "correct_answer": "ערני",
+      "explanation_hebrew": "“alert” = ערני (עירני ומודע לסביבה)"
+    },
+    {
+      "id": "A-q18",
+      "word": "behaving",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “מתנהגים”?",
+      "options": [
+        "poultry",
+        "behaving",
+        "environment",
+        "predators"
+      ],
+      "correct_answer": "behaving",
+      "explanation_hebrew": "“behaving” בעברית היא מתנהגים"
+    },
+    {
+      "id": "A-q19",
+      "word": "environment",
+      "type": "english_to_hebrew",
+      "question": "What does “environment” mean?",
+      "options": [
+        "סביבה",
+        "אזור כפרי, כפר",
+        "עופות (תרנגולות)",
+        "טורפים"
+      ],
+      "correct_answer": "סביבה",
+      "explanation_hebrew": "“environment” = סביבה (התנאים הטבעיים שסביב יצור)"
+    },
+    {
+      "id": "A-q20",
+      "word": "predators",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “טורפים”?",
+      "options": [
+        "countryside",
+        "deter",
+        "predators",
+        "poultry"
+      ],
+      "correct_answer": "predators",
+      "explanation_hebrew": "“predators” בעברית היא טורפים"
+    },
+    {
+      "id": "A-q21",
+      "word": "poultry",
+      "type": "english_to_hebrew",
+      "question": "What does “poultry” mean?",
+      "options": [
+        "פראי (שהתפרא)",
+        "להרתיע",
+        "אזור כפרי, כפר",
+        "עופות (תרנגולות)"
+      ],
+      "correct_answer": "עופות (תרנגולות)",
+      "explanation_hebrew": "“poultry” = עופות (תרנגולות) (עופות שמגדלים לבשר וביצים)"
+    },
+    {
+      "id": "A-q22",
+      "word": "countryside",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “אזור כפרי, כפר”?",
+      "options": [
+        "wildlife",
+        "deter",
+        "feral",
+        "countryside"
+      ],
+      "correct_answer": "countryside",
+      "explanation_hebrew": "“countryside” בעברית היא אזור כפרי, כפר"
+    },
+    {
+      "id": "A-q23",
+      "word": "deter",
+      "type": "english_to_hebrew",
+      "question": "What does “deter” mean?",
+      "options": [
+        "להרתיע",
+        "רבייה, מתרבים",
+        "פראי (שהתפרא)",
+        "חיות בר"
+      ],
+      "correct_answer": "להרתיע",
+      "explanation_hebrew": "“deter” = להרתיע (למנוע ממישהו לעשות משהו)"
+    },
+    {
+      "id": "A-q24",
+      "word": "feral",
+      "type": "hebrew_to_english",
+      "question": "איזו מילה באנגלית פירושה “פראי (שהתפרא)”?",
+      "options": [
+        "wildlife",
+        "breeding",
+        "feral",
+        "extinction"
+      ],
+      "correct_answer": "feral",
+      "explanation_hebrew": "“feral” בעברית היא פראי (שהתפרא)"
+    },
+    {
+      "id": "A-q25",
+      "word": "wildlife",
+      "type": "english_to_hebrew",
+      "question": "What does “wildlife” mean?",
+      "options": [
+        "הכחדה",
+        "נדחף, הובל",
+        "רבייה, מתרבים",
+        "חיות בר"
+      ],
+      "correct_answer": "חיות בר",
+      "explanation_hebrew": "“wildlife” = חיות בר (בעלי חיים החיים בטבע)"
+    }
+  ]
+}
