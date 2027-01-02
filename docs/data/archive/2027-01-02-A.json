@@ -1,0 +1,600 @@
+{
+  "date": "2027-01-02",
+  "id": "A",
+  "level": "A",
+  "level_label": "A — Easier English",
+  "title": "Truck explosion in New York City injures eight people",
+  "source": "BBC",
+  "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
+  "published_at": "2027-01-01T20:38:39+00:00",
+  "age_hours_at_selection": 5.62,
+  "word_count": 573,
+  "generated_at": "2027-01-02T02:15:38.829960+00:00",
+  "difficulty_reason": "דיווח חדשות קצר וישיר עם סיפור ברור, משפטים קצרים ואוצר מילים ברמת B1/B2.",
+  "settings": {
+    "source_mode": "BBC-only",
+    "freshness_limit_hours": 12.0,
+    "history_exclusion": true,
+    "vocabulary_count": 25,
+    "quiz_enabled": true
+  },
+  "words": [
+    {
+      "word": "exploded",
+      "lemma": "explode",
+      "level": "B1",
+      "hebrew": "התפוצץ",
+      "explanation_hebrew": "התפרק בפיצוץ חזק ורועש",
+      "pronunciation_hebrew": "אֶקְסְפְּלוֹדֶד",
+      "example": "The old boiler exploded with a loud bang."
+    },
+    {
+      "word": "explosion",
+      "lemma": "explosion",
+      "level": "B1",
+      "hebrew": "פיצוץ",
+      "explanation_hebrew": "התפרצות פתאומית של אנרגיה ורעש",
+      "pronunciation_hebrew": "אֶקְסְפְּלוֹזְ'ן",
+      "example": "The explosion broke many windows nearby."
+    },
+    {
+      "word": "severe",
+      "lemma": "severe",
+      "level": "B2",
+      "hebrew": "חמור",
+      "explanation_hebrew": "קשה ורציני מאוד",
+      "pronunciation_hebrew": "סִיבִיר",
+      "example": "She suffered severe injuries in the crash."
+    },
+    {
+      "word": "makeshift",
+      "lemma": "makeshift",
+      "level": "C1",
+      "hebrew": "מאולתר",
+      "explanation_hebrew": "זמני, מוכן בחופזה מחומרים שיש",
+      "pronunciation_hebrew": "מֵייקְשִׁיפְט",
+      "example": "They built a makeshift shelter from boxes."
+    },
+    {
+      "word": "accidental",
+      "lemma": "accidental",
+      "level": "B2",
+      "hebrew": "מקרי",
+      "explanation_hebrew": "קרה במקרה, לא בכוונה",
+      "pronunciation_hebrew": "אֶקְסִידֶנְטָל",
+      "example": "The fire was accidental, not deliberate."
+    },
+    {
+      "word": "nefarious",
+      "lemma": "nefarious",
+      "level": "C2",
+      "hebrew": "זדוני",
+      "explanation_hebrew": "רשע ופלילי במהותו",
+      "pronunciation_hebrew": "נֶפֵארִיוּס",
+      "example": "Police found no nefarious intent behind it."
+    },
+    {
+      "word": "intent",
+      "lemma": "intent",
+      "level": "B2",
+      "hebrew": "כוונה",
+      "explanation_hebrew": "המטרה או הרצון לעשות משהו",
+      "pronunciation_hebrew": "אִינְטֶנְט",
+      "example": "There was no criminal intent in his act."
+    },
+    {
+      "word": "custody",
+      "lemma": "custody",
+      "level": "C1",
+      "hebrew": "מעצר",
+      "explanation_hebrew": "החזקת אדם בידי המשטרה",
+      "pronunciation_hebrew": "קַסְטֶדִי",
+      "example": "The driver was taken into police custody."
+    },
+    {
+      "word": "blast",
+      "lemma": "blast",
+      "level": "B2",
+      "hebrew": "פיצוץ",
+      "explanation_hebrew": "פיצוץ חזק וגל ההדף שלו",
+      "pronunciation_hebrew": "בְּלַאסְט",
+      "example": "The blast could be heard for miles."
+    },
+    {
+      "word": "occurred",
+      "lemma": "occur",
+      "level": "B2",
+      "hebrew": "התרחש",
+      "explanation_hebrew": "קרה, אירע",
+      "pronunciation_hebrew": "אוֹקֶרְד",
+      "example": "The accident occurred late at night."
+    },
+    {
+      "word": "deployed",
+      "lemma": "deploy",
+      "level": "C1",
+      "hebrew": "הוצב",
+      "explanation_hebrew": "נשלח או הוצב לביצוע משימה",
+      "pronunciation_hebrew": "דִיפְּלוֹיְד",
+      "example": "Rescue teams were deployed within minutes."
+    },
+    {
+      "word": "debris",
+      "lemma": "debris",
+      "level": "C1",
+      "hebrew": "הריסות",
+      "explanation_hebrew": "שברים ושאריות שנותרו אחרי הרס",
+      "pronunciation_hebrew": "דֶבְּרִי",
+      "example": "The street was covered in debris."
+    },
+    {
+      "word": "structural",
+      "lemma": "structural",
+      "level": "B2",
+      "hebrew": "מבני",
+      "explanation_hebrew": "הקשור לשלד ולחוזק של מבנה",
+      "pronunciation_hebrew": "סְטְרַקְצְ'רָל",
+      "example": "Engineers checked for structural damage."
+    },
+    {
+      "word": "canvassing",
+      "lemma": "canvass",
+      "level": "C2",
+      "hebrew": "סורקים",
+      "explanation_hebrew": "בודקים שיטתית אזור או אנשים",
+      "pronunciation_hebrew": "קַנְבָסִינְג",
+      "example": "Officers were canvassing the area for clues."
+    },
+    {
+      "word": "moderate",
+      "lemma": "moderate",
+      "level": "B1",
+      "hebrew": "מתון",
+      "explanation_hebrew": "לא קיצוני, בדרגה בינונית",
+      "pronunciation_hebrew": "מוֹדֶרֶט",
+      "example": "He had only moderate injuries."
+    },
+    {
+      "word": "pavement",
+      "lemma": "pavement",
+      "level": "B1",
+      "hebrew": "מדרכה",
+      "explanation_hebrew": "השביל המרוצף לצד הכביש",
+      "pronunciation_hebrew": "פֵּייבְמֶנְט",
+      "example": "Broken glass lay on the pavement."
+    },
+    {
+      "word": "strewn",
+      "lemma": "strew",
+      "level": "C1",
+      "hebrew": "מפוזר",
+      "explanation_hebrew": "פזור בלי סדר על פני שטח",
+      "pronunciation_hebrew": "סְטְרוּן",
+      "example": "Papers were strewn across the floor."
+    },
+    {
+      "word": "criminal",
+      "lemma": "criminal",
+      "level": "B2",
+      "hebrew": "פלילי",
+      "explanation_hebrew": "הקשור לפשע או לעבריין",
+      "pronunciation_hebrew": "קְרִימִינָל",
+      "example": "He may face criminal charges."
+    },
+    {
+      "word": "inspect",
+      "lemma": "inspect",
+      "level": "B2",
+      "hebrew": "לבדוק",
+      "explanation_hebrew": "לבחון משהו בקפידה",
+      "pronunciation_hebrew": "אִינְסְפֶּקְט",
+      "example": "They went to inspect the damage."
+    },
+    {
+      "word": "windshield",
+      "lemma": "windshield",
+      "level": "B2",
+      "hebrew": "שמשה קדמית",
+      "explanation_hebrew": "הזגוגית הקדמית של רכב",
+      "pronunciation_hebrew": "וִוינְדְשִׁילְד",
+      "example": "The windshield was lying on the ground."
+    },
+    {
+      "word": "commotion",
+      "lemma": "commotion",
+      "level": "C1",
+      "hebrew": "מהומה",
+      "explanation_hebrew": "רעש ובלבול פתאומיים",
+      "pronunciation_hebrew": "קֶמוֹשְׁן",
+      "example": "He heard a commotion outside."
+    },
+    {
+      "word": "cabin",
+      "lemma": "cabin",
+      "level": "B2",
+      "hebrew": "תא",
+      "explanation_hebrew": "התא הסגור שבו יושב הנהג",
+      "pronunciation_hebrew": "קַבִּין",
+      "example": "The cabin of the truck was destroyed."
+    },
+    {
+      "word": "evidence",
+      "lemma": "evidence",
+      "level": "B2",
+      "hebrew": "ראיה",
+      "explanation_hebrew": "הוכחה או סימן שמשהו נכון",
+      "pronunciation_hebrew": "אֶבִידֶנְס",
+      "example": "There was no evidence of a crime."
+    },
+    {
+      "word": "rescue",
+      "lemma": "rescue",
+      "level": "B1",
+      "hebrew": "חילוץ",
+      "explanation_hebrew": "הצלה של מישהו מסכנה",
+      "pronunciation_hebrew": "רֶסְקְיוּ",
+      "example": "Rescue crews arrived very quickly."
+    },
+    {
+      "word": "suffered",
+      "lemma": "suffer",
+      "level": "B2",
+      "hebrew": "סבל",
+      "explanation_hebrew": "חווה כאב, נזק או פגיעה",
+      "pronunciation_hebrew": "סַאפֶרְד",
+      "example": "Two people suffered severe injuries."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "A-q1",
+      "word": "exploded",
+      "type": "english_to_hebrew",
+      "question": "What does “exploded” mean?",
+      "options": [
+        "חמור",
+        "פיצוץ",
+        "מאולתר",
+        "התפוצץ"
+      ],
+      "correct_answer": "התפוצץ",
+      "explanation_hebrew": "“exploded” = התפוצץ — התפרק בפיצוץ חזק ורועש."
+    },
+    {
+      "id": "A-q2",
+      "word": "explosion",
+      "type": "hebrew_to_english",
+      "question": "מה הפירוש של המילה “פיצוץ”?",
+      "options": [
+        "severe",
+        "explosion",
+        "accidental",
+        "makeshift"
+      ],
+      "correct_answer": "explosion",
+      "explanation_hebrew": "“explosion” = פיצוץ — התפרצות פתאומית של אנרגיה ורעש."
+    },
+    {
+      "id": "A-q3",
+      "word": "severe",
+      "type": "english_to_hebrew",
+      "question": "What does “severe” mean?",
+      "options": [
+        "זדוני",
+        "מאולתר",
+        "חמור",
+        "מקרי"
+      ],
+      "correct_answer": "חמור",
+      "explanation_hebrew": "“severe” = חמור — קשה ורציני מאוד."
+    },
+    {
+      "id": "A-q4",
+      "word": "makeshift",
+      "type": "hebrew_to_english",
+      "question": "מה הפירוש של המילה “מאולתר”?",
+      "options": [
+        "nefarious",
+        "accidental",
+        "makeshift",
+        "intent"
+      ],
+      "correct_answer": "makeshift",
+      "explanation_hebrew": "“makeshift” = מאולתר — זמני, מוכן בחופזה מחומרים שיש."
+    },
+    {
+      "id": "A-q5",
+      "word": "accidental",
+      "type": "english_to_hebrew",
+      "question": "What does “accidental” mean?",
+      "options": [
+        "מקרי",
+        "זדוני",
+        "כוונה",
+        "מעצר"
+      ],
+      "correct_answer": "מקרי",
+      "explanation_hebrew": "“accidental” = מקרי — קרה במקרה, לא בכוונה."
+    },
+    {
+      "id": "A-q6",
+      "word": "nefarious",
+      "type": "hebrew_to_english",
+      "question": "מה הפירוש של המילה “זדוני”?",
+      "options": [
+        "custody",
+        "blast",
+        "nefarious",
+        "intent"
+      ],
+      "correct_answer": "nefarious",
+      "explanation_hebrew": "“nefarious” = זדוני — רשע ופלילי במהותו."
+    },
+    {
+      "id": "A-q7",
+      "word": "intent",
+      "type": "english_to_hebrew",
+      "question": "What does “intent” mean?",
+      "options": [
+        "התרחש",
+        "מעצר",
+        "כוונה",
+        "פיצוץ"
+      ],
+      "correct_answer": "כוונה",
+      "explanation_hebrew": "“intent” = כוונה — המטרה או הרצון לעשות משהו."
+    },
+    {
+      "id": "A-q8",
+      "word": "custody",
+      "type": "hebrew_to_english",
+      "question": "מה הפירוש של המילה “מעצר”?",
+      "options": [
+        "custody",
+        "blast",
+        "deployed",
+        "occurred"
+      ],
+      "correct_answer": "custody",
+      "explanation_hebrew": "“custody” = מעצר — החזקת אדם בידי המשטרה."
+    },
+    {
+      "id": "A-q9",
+      "word": "blast",
+      "type": "english_to_hebrew",
+      "question": "What does “blast” mean?",
+      "options": [
+        "הוצב",
+        "פיצוץ",
+        "התרחש",
+        "הריסות"
+      ],
+      "correct_answer": "פיצוץ",
+      "explanation_hebrew": "“blast” = פיצוץ — פיצוץ חזק וגל ההדף שלו."
+    },
+    {
+      "id": "A-q10",
+      "word": "occurred",
+      "type": "hebrew_to_english",
+      "question": "מה הפירוש של המילה “התרחש”?",
+      "options": [
+        "structural",
+        "deployed",
+        "occurred",
+        "debris"
+      ],
+      "correct_answer": "occurred",
+      "explanation_hebrew": "“occurred” = התרחש — קרה, אירע."
+    },
+    {
+      "id": "A-q11",
+      "word": "deployed",
+      "type": "english_to_hebrew",
+      "question": "What does “deployed” mean?",
+      "options": [
+        "סורקים",
+        "מבני",
+        "הוצב",
+        "הריסות"
+      ],
+      "correct_answer": "הוצב",
+      "explanation_hebrew": "“deployed” = הוצב — נשלח או הוצב לביצוע משימה."
+    },
+    {
+      "id": "A-q12",
+      "word": "debris",
+      "type": "hebrew_to_english",
+      "question": "מה הפירוש של המילה “הריסות”?",
+      "options": [
+        "debris",
+        "structural",
+        "canvassing",
+        "moderate"
+      ],
+      "correct_answer": "debris",
+      "explanation_hebrew": "“debris” = הריסות — שברים ושאריות שנותרו אחרי הרס."
+    },
+    {
+      "id": "A-q13",
+      "word": "structural",
+      "type": "english_to_hebrew",
+      "question": "What does “structural” mean?",
+      "options": [
+        "מתון",
+        "מבני",
+        "סורקים",
+        "מדרכה"
+      ],
+      "correct_answer": "מבני",
+      "explanation_hebrew": "“structural” = מבני — הקשור לשלד ולחוזק של מבנה."
+    },
+    {
+      "id": "A-q14",
+      "word": "canvassing",
+      "type": "hebrew_to_english",
+      "question": "מה הפירוש של המילה “סורקים”?",
+      "options": [
+        "pavement",
+        "canvassing",
+        "strewn",
+        "moderate"
+      ],
+      "correct_answer": "canvassing",
+      "explanation_hebrew": "“canvassing” = סורקים — בודקים שיטתית אזור או אנשים."
+    },
+    {
+      "id": "A-q15",
+      "word": "moderate",
+      "type": "english_to_hebrew",
+      "question": "What does “moderate” mean?",
+      "options": [
+        "מדרכה",
+        "מתון",
+        "מפוזר",
+        "פלילי"
+      ],
+      "correct_answer": "מתון",
+      "explanation_hebrew": "“moderate” = מתון — לא קיצוני, בדרגה בינונית."
+    },
+    {
+      "id": "A-q16",
+      "word": "pavement",
+      "type": "hebrew_to_english",
+      "question": "מה הפירוש של המילה “מדרכה”?",
+      "options": [
+        "strewn",
+        "criminal",
+        "pavement",
+        "inspect"
+      ],
+      "correct_answer": "pavement",
+      "explanation_hebrew": "“pavement” = מדרכה — השביל המרוצף לצד הכביש."
+    },
+    {
+      "id": "A-q17",
+      "word": "strewn",
+      "type": "english_to_hebrew",
+      "question": "What does “strewn” mean?",
+      "options": [
+        "שמשה קדמית",
+        "מפוזר",
+        "לבדוק",
+        "פלילי"
+      ],
+      "correct_answer": "מפוזר",
+      "explanation_hebrew": "“strewn” = מפוזר — פזור בלי סדר על פני שטח."
+    },
+    {
+      "id": "A-q18",
+      "word": "criminal",
+      "type": "hebrew_to_english",
+      "question": "מה הפירוש של המילה “פלילי”?",
+      "options": [
+        "windshield",
+        "criminal",
+        "inspect",
+        "commotion"
+      ],
+      "correct_answer": "criminal",
+      "explanation_hebrew": "“criminal” = פלילי — הקשור לפשע או לעבריין."
+    },
+    {
+      "id": "A-q19",
+      "word": "inspect",
+      "type": "english_to_hebrew",
+      "question": "What does “inspect” mean?",
+      "options": [
+        "לבדוק",
+        "תא",
+        "מהומה",
+        "שמשה קדמית"
+      ],
+      "correct_answer": "לבדוק",
+      "explanation_hebrew": "“inspect” = לבדוק — לבחון משהו בקפידה."
+    },
+    {
+      "id": "A-q20",
+      "word": "windshield",
+      "type": "hebrew_to_english",
+      "question": "מה הפירוש של המילה “שמשה קדמית”?",
+      "options": [
+        "windshield",
+        "commotion",
+        "cabin",
+        "evidence"
+      ],
+      "correct_answer": "windshield",
+      "explanation_hebrew": "“windshield” = שמשה קדמית — הזגוגית הקדמית של רכב."
+    },
+    {
+      "id": "A-q21",
+      "word": "commotion",
+      "type": "english_to_hebrew",
+      "question": "What does “commotion” mean?",
+      "options": [
+        "מהומה",
+        "ראיה",
+        "תא",
+        "חילוץ"
+      ],
+      "correct_answer": "מהומה",
+      "explanation_hebrew": "“commotion” = מהומה — רעש ובלבול פתאומיים."
+    },
+    {
+      "id": "A-q22",
+      "word": "cabin",
+      "type": "hebrew_to_english",
+      "question": "מה הפירוש של המילה “תא”?",
+      "options": [
+        "cabin",
+        "rescue",
+        "evidence",
+        "suffered"
+      ],
+      "correct_answer": "cabin",
+      "explanation_hebrew": "“cabin” = תא — התא הסגור שבו יושב הנהג."
+    },
+    {
+      "id": "A-q23",
+      "word": "evidence",
+      "type": "english_to_hebrew",
+      "question": "What does “evidence” mean?",
+      "options": [
+        "חילוץ",
+        "התפוצץ",
+        "ראיה",
+        "סבל"
+      ],
+      "correct_answer": "ראיה",
+      "explanation_hebrew": "“evidence” = ראיה — הוכחה או סימן שמשהו נכון."
+    },
+    {
+      "id": "A-q24",
+      "word": "rescue",
+      "type": "hebrew_to_english",
+      "question": "מה הפירוש של המילה “חילוץ”?",
+      "options": [
+        "exploded",
+        "suffered",
+        "rescue",
+        "explosion"
+      ],
+      "correct_answer": "rescue",
+      "explanation_hebrew": "“rescue” = חילוץ — הצלה של מישהו מסכנה."
+    },
+    {
+      "id": "A-q25",
+      "word": "suffered",
+      "type": "english_to_hebrew",
+      "question": "What does “suffered” mean?",
+      "options": [
+        "התפוצץ",
+        "פיצוץ",
+        "סבל",
+        "חמור"
+      ],
+      "correct_answer": "סבל",
+      "explanation_hebrew": "“suffered” = סבל — חווה כאב, נזק או פגיעה."
+    }
+  ]
+}

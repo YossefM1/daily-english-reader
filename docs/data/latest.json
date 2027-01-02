@@ -1,16 +1,16 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "id": "B",
   "level": "B",
   "level_label": "B — Intermediate English",
-  "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+  "title": "Friend attempts surrogacy three times after cancer infertility",
   "source": "BBC",
-  "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo",
-  "published_at": "2027-01-01T00:15:13+00:00",
-  "age_hours_at_selection": 1.96,
-  "word_count": 820,
-  "generated_at": "2027-01-01T02:12:45.172810+00:00",
-  "difficulty_reason": "מאמר צרכנות מעשי באורך בינוני עם מונחים משפטיים וכלכליים ואוצר מילים B1/B2/C1.",
+  "url": "https://www.bbc.co.uk/news/articles/cqe9kepynk38o",
+  "published_at": "2027-01-01T21:49:30+00:00",
+  "age_hours_at_selection": 4.44,
+  "word_count": 756,
+  "generated_at": "2027-01-02T02:15:38.829960+00:00",
+  "difficulty_reason": "סיפור אנושי אישי עם מונחים רפואיים ורגשיים ואוצר מילים B1/B2/C1.",
   "settings": {
     "source_mode": "BBC-only",
     "freshness_limit_hours": 12.0,
@@ -20,581 +20,581 @@
   },
   "words": [
     {
-      "word": "coincides",
-      "lemma": "coincide",
+      "word": "diagnosed",
+      "lemma": "diagnose",
+      "level": "B2",
+      "hebrew": "אובחן",
+      "explanation_hebrew": "זוהה אצלו מצב רפואי",
+      "pronunciation_hebrew": "דַאיאֶגְנוֹזְד",
+      "example": "She was diagnosed with cancer at 23."
+    },
+    {
+      "word": "infertile",
+      "lemma": "infertile",
       "level": "C1",
-      "hebrew": "חופף, מתרחש יחד עם",
-      "explanation_hebrew": "קורה באותו זמן כמו משהו אחר",
-      "pronunciation_hebrew": "קוֹאִינְסַיידְז",
-      "example": "Her visit coincides with the festival."
+      "hebrew": "עקר",
+      "explanation_hebrew": "מי שאינו יכול להביא ילדים",
+      "pronunciation_hebrew": "אִינְפֶרְטַיְל",
+      "example": "The treatment left her infertile."
     },
     {
-      "word": "desire",
-      "lemma": "desire",
-      "level": "B2",
-      "hebrew": "רצון, תשוקה",
-      "explanation_hebrew": "רצון חזק למשהו",
-      "pronunciation_hebrew": "דִיזַאייר",
-      "example": "He has a strong desire to succeed."
-    },
-    {
-      "word": "falter",
-      "lemma": "falter",
+      "word": "surrogate",
+      "lemma": "surrogate",
       "level": "C1",
-      "hebrew": "להיחלש, להסס",
-      "explanation_hebrew": "לאבד כוח או ביטחון ולהסס",
-      "pronunciation_hebrew": "פוֹלְטֶר",
-      "example": "Her confidence began to falter."
+      "hebrew": "פונדקאית",
+      "explanation_hebrew": "אישה הנושאת תינוק עבור אחרת",
+      "pronunciation_hebrew": "סַארוֹגֶט",
+      "example": "Her friend offered to be a surrogate."
     },
     {
-      "word": "initial",
-      "lemma": "initial",
-      "level": "B2",
-      "hebrew": "ראשוני, התחלתי",
-      "explanation_hebrew": "הראשון, בהתחלה",
-      "pronunciation_hebrew": "אִינִישְׁל",
-      "example": "My initial reaction was surprise."
+      "word": "surrogacy",
+      "lemma": "surrogacy",
+      "level": "C1",
+      "hebrew": "פונדקאות",
+      "explanation_hebrew": "נשיאת היריון עבור זוג אחר",
+      "pronunciation_hebrew": "סַארוֹגֶסִי",
+      "example": "They began the surrogacy journey in 2022."
     },
     {
-      "word": "fades",
-      "lemma": "fade",
-      "level": "B2",
-      "hebrew": "דוהה, נחלש",
-      "explanation_hebrew": "נחלש ונעלם בהדרגה",
-      "pronunciation_hebrew": "פֵייְדְז",
-      "example": "The sound slowly fades away."
-    },
-    {
-      "word": "intentions",
-      "lemma": "intention",
-      "level": "B2",
-      "hebrew": "כוונות",
-      "explanation_hebrew": "מה שמישהו מתכוון לעשות",
-      "pronunciation_hebrew": "אִינְטֶנְשְׁנְז",
-      "example": "His intentions were good."
-    },
-    {
-      "word": "estimates",
-      "lemma": "estimate",
-      "level": "B2",
-      "hebrew": "מעריך, אומדן",
-      "explanation_hebrew": "מחשב בערך מספר או כמות",
-      "pronunciation_hebrew": "אֶסְטִימֵייטְס",
-      "example": "The report estimates the cost at millions."
-    },
-    {
-      "word": "consumers",
-      "lemma": "consumer",
-      "level": "B2",
-      "hebrew": "צרכנים",
-      "explanation_hebrew": "אנשים שקונים מוצרים או שירותים",
-      "pronunciation_hebrew": "קוֹנְסְיוּמֶרְז",
-      "example": "Consumers want lower prices."
-    },
-    {
-      "word": "potentially",
-      "lemma": "potentially",
-      "level": "B2",
-      "hebrew": "באופן פוטנציאלי",
-      "explanation_hebrew": "בצורה שעשויה לקרות",
-      "pronunciation_hebrew": "פּוֹטֶנְשְׁלִי",
-      "example": "This is potentially dangerous."
-    },
-    {
-      "word": "unwanted",
-      "lemma": "unwanted",
-      "level": "B2",
-      "hebrew": "לא רצוי",
-      "explanation_hebrew": "שלא רוצים בו",
-      "pronunciation_hebrew": "אַנְווֹנְטִד",
-      "example": "He deleted the unwanted files."
-    },
-    {
-      "word": "misleading",
-      "lemma": "misleading",
-      "level": "B2",
-      "hebrew": "מטעה",
-      "explanation_hebrew": "גורם לאנשים להאמין למשהו לא נכון",
-      "pronunciation_hebrew": "מִיסְלִידִינְג",
-      "example": "The advert was misleading."
-    },
-    {
-      "word": "discounts",
-      "lemma": "discount",
+      "word": "treatment",
+      "lemma": "treatment",
       "level": "B1",
-      "hebrew": "הנחות",
-      "explanation_hebrew": "הורדות במחיר",
-      "pronunciation_hebrew": "דִיסְקַאוּנְטְס",
-      "example": "The shop offers big discounts."
+      "hebrew": "טיפול",
+      "explanation_hebrew": "טיפול רפואי במחלה",
+      "pronunciation_hebrew": "טְרִיטְמֶנְט",
+      "example": "The cancer treatment was very intense."
     },
     {
-      "word": "sneaky",
-      "lemma": "sneaky",
+      "word": "fertility",
+      "lemma": "fertility",
+      "level": "B2",
+      "hebrew": "פוריות",
+      "explanation_hebrew": "היכולת להביא ילדים",
+      "pronunciation_hebrew": "פֶרְטִילִיטִי",
+      "example": "Surgery tried to protect her fertility."
+    },
+    {
+      "word": "embryo",
+      "lemma": "embryo",
       "level": "C1",
-      "hebrew": "ערמומי, חמקני",
-      "explanation_hebrew": "פועל בחשאי ובדרך לא הוגנת",
-      "pronunciation_hebrew": "סְנִיקִי",
-      "example": "That was a sneaky trick."
+      "hebrew": "עובר",
+      "explanation_hebrew": "שלב מוקדם מאוד של התפתחות חיים",
+      "pronunciation_hebrew": "אֶמְבְּרִיוֹ",
+      "example": "Three embryo transfers were not successful."
     },
     {
-      "word": "renewal",
-      "lemma": "renewal",
+      "word": "froze",
+      "lemma": "freeze",
       "level": "B2",
-      "hebrew": "חידוש",
-      "explanation_hebrew": "הארכה או התחלה מחדש של חוזה",
-      "pronunciation_hebrew": "רִינְיוּאֶל",
-      "example": "The renewal of the contract is automatic."
+      "hebrew": "הקפיא",
+      "explanation_hebrew": "שמר משהו בקור כדי לשמרו",
+      "pronunciation_hebrew": "פְרוֹז",
+      "example": "She froze her eggs before treatment."
     },
     {
-      "word": "reasonable",
-      "lemma": "reasonable",
-      "level": "B2",
-      "hebrew": "סביר",
-      "explanation_hebrew": "הוגן והגיוני",
-      "pronunciation_hebrew": "רִיזֶנֶבֶּל",
-      "example": "The price seems reasonable."
-    },
-    {
-      "word": "straightforward",
-      "lemma": "straightforward",
-      "level": "B2",
-      "hebrew": "פשוט, ישיר",
-      "explanation_hebrew": "קל להבנה או לביצוע",
-      "pronunciation_hebrew": "סְטְרֵייטְפוֹרְווֹרְד",
-      "example": "The instructions are straightforward."
-    },
-    {
-      "word": "acknowledgement",
-      "lemma": "acknowledgement",
+      "word": "chemotherapy",
+      "lemma": "chemotherapy",
       "level": "C1",
-      "hebrew": "אישור (בכתב), הכרה",
-      "explanation_hebrew": "הודעה שמאשרת קבלת משהו",
-      "pronunciation_hebrew": "אַקְנוֹלִג'מֶנְט",
-      "example": "I received an acknowledgement of my email."
+      "hebrew": "כימותרפיה",
+      "explanation_hebrew": "טיפול בסרטן באמצעות תרופות",
+      "pronunciation_hebrew": "קִמוֹתֶרַפִּי",
+      "example": "He had five rounds of chemotherapy."
     },
     {
-      "word": "regulations",
-      "lemma": "regulation",
-      "level": "B2",
-      "hebrew": "תקנות",
-      "explanation_hebrew": "כללים רשמיים של החוק",
-      "pronunciation_hebrew": "רֶגְיוּלֵיישְׁנְז",
-      "example": "New safety regulations came into force."
-    },
-    {
-      "word": "existing",
-      "lemma": "existing",
-      "level": "B2",
-      "hebrew": "קיים",
-      "explanation_hebrew": "שכבר נמצא עכשיו",
-      "pronunciation_hebrew": "אֶגְזִיסְטִינְג",
-      "example": "The plan keeps the existing rules."
-    },
-    {
-      "word": "entitled",
-      "lemma": "entitle",
+      "word": "radiotherapy",
+      "lemma": "radiotherapy",
       "level": "C1",
-      "hebrew": "זכאי",
-      "explanation_hebrew": "בעל זכות חוקית למשהו",
-      "pronunciation_hebrew": "אֶנְטַייטְלְד",
-      "example": "You are entitled to a refund."
+      "hebrew": "הקרנות",
+      "explanation_hebrew": "טיפול בסרטן באמצעות קרינה",
+      "pronunciation_hebrew": "רֵיידְיוֹתֶרַפִּי",
+      "example": "She had many sessions of radiotherapy."
     },
     {
-      "word": "breaches",
-      "lemma": "breach",
-      "level": "C1",
-      "hebrew": "מפר",
-      "explanation_hebrew": "עובר על כלל או חוזה",
-      "pronunciation_hebrew": "בְּרִיצִ'יז",
-      "example": "If he breaches the contract, he pays a fine."
-    },
-    {
-      "word": "duties",
-      "lemma": "duty",
+      "word": "intense",
+      "lemma": "intense",
       "level": "B2",
-      "hebrew": "חובות",
-      "explanation_hebrew": "דברים שחייבים לעשות",
-      "pronunciation_hebrew": "דְיוּטִיז",
-      "example": "She takes her duties seriously."
+      "hebrew": "עז",
+      "explanation_hebrew": "חזק מאוד בעוצמתו",
+      "pronunciation_hebrew": "אִינְטֶנְס",
+      "example": "The treatment was really intense."
     },
     {
-      "word": "penalties",
-      "lemma": "penalty",
+      "word": "surreal",
+      "lemma": "surreal",
+      "level": "C1",
+      "hebrew": "לא מציאותי",
+      "explanation_hebrew": "מוזר וחלומי, כאילו לא אמיתי",
+      "pronunciation_hebrew": "סֶרִיאָל",
+      "example": "It felt surreal to be so ill so young."
+    },
+    {
+      "word": "frightened",
+      "lemma": "frighten",
+      "level": "B1",
+      "hebrew": "מפוחד",
+      "explanation_hebrew": "חש פחד",
+      "pronunciation_hebrew": "פְרַייטֶנְד",
+      "example": "She felt frightened and alone."
+    },
+    {
+      "word": "fundamental",
+      "lemma": "fundamental",
+      "level": "C1",
+      "hebrew": "יסודי",
+      "explanation_hebrew": "בסיסי וחשוב ביותר",
+      "pronunciation_hebrew": "פַנְדֶמֶנְטָל",
+      "example": "Her mother was fundamental to her life."
+    },
+    {
+      "word": "prospect",
+      "lemma": "prospect",
       "level": "B2",
-      "hebrew": "קנסות, עונשים",
-      "explanation_hebrew": "עונשים על הפרת חוק",
-      "pronunciation_hebrew": "פֶּנַלְטִיז",
-      "example": "The fines and penalties can be large."
+      "hebrew": "סיכוי",
+      "explanation_hebrew": "אפשרות שמשהו יקרה בעתיד",
+      "pronunciation_hebrew": "פְּרוֹסְפֶּקְט",
+      "example": "She faced the prospect of no children."
     },
     {
-      "word": "enforcement",
-      "lemma": "enforcement",
-      "level": "C1",
-      "hebrew": "אכיפה",
-      "explanation_hebrew": "הפעלת החוק כדי שיקיימו אותו",
-      "pronunciation_hebrew": "אֶנְפוֹרְסְמֶנְט",
-      "example": "Law enforcement is taking it seriously."
+      "word": "grief",
+      "lemma": "grief",
+      "level": "B2",
+      "hebrew": "אבל",
+      "explanation_hebrew": "עצב עמוק על אובדן",
+      "pronunciation_hebrew": "גְרִיף",
+      "example": "The grief never fully leaves you."
     },
     {
-      "word": "exempt",
-      "lemma": "exempt",
+      "word": "reassured",
+      "lemma": "reassure",
+      "level": "B2",
+      "hebrew": "הרגיע",
+      "explanation_hebrew": "גרם למישהו להרגיש בטוח יותר",
+      "pronunciation_hebrew": "רִיאָשׁוּרְד",
+      "example": "She felt reassured that someone listened."
+    },
+    {
+      "word": "process",
+      "lemma": "process",
+      "level": "B2",
+      "hebrew": "תהליך",
+      "explanation_hebrew": "סדרת שלבים, או להתמודד רגשית",
+      "pronunciation_hebrew": "פְּרוֹסֶס",
+      "example": "It took time to process the news."
+    },
+    {
+      "word": "disappointment",
+      "lemma": "disappointment",
+      "level": "B2",
+      "hebrew": "אכזבה",
+      "explanation_hebrew": "תחושה רעה כשמשהו לא מצליח",
+      "pronunciation_hebrew": "דִיסַאפּוֹיְנְטְמֶנְט",
+      "example": "The journey was full of disappointment."
+    },
+    {
+      "word": "anticipation",
+      "lemma": "anticipation",
       "level": "C1",
-      "hebrew": "פטור",
-      "explanation_hebrew": "משוחרר מחובה או מכלל",
-      "pronunciation_hebrew": "אֶגְזֶמְפְּט",
-      "example": "Some goods are exempt from tax."
+      "hebrew": "ציפייה",
+      "explanation_hebrew": "המתנה דרוכה לקראת משהו",
+      "pronunciation_hebrew": "אַנְטִיסִיפֵּיישְׁן",
+      "example": "There was anticipation before each attempt."
+    },
+    {
+      "word": "struggling",
+      "lemma": "struggle",
+      "level": "B2",
+      "hebrew": "נאבק",
+      "explanation_hebrew": "מתמודד בקושי רב",
+      "pronunciation_hebrew": "סְטְרַגְלִינְג",
+      "example": "She was struggling with her health."
+    },
+    {
+      "word": "opportunity",
+      "lemma": "opportunity",
+      "level": "B1",
+      "hebrew": "הזדמנות",
+      "explanation_hebrew": "מצב המאפשר לעשות משהו",
+      "pronunciation_hebrew": "אוֹפֶּרְטְיוּנִיטִי",
+      "example": "When the opportunity arose, she helped."
+    },
+    {
+      "word": "arose",
+      "lemma": "arise",
+      "level": "C1",
+      "hebrew": "צץ",
+      "explanation_hebrew": "הופיע או קרה",
+      "pronunciation_hebrew": "אֶרוֹז",
+      "example": "A chance to help finally arose."
+    },
+    {
+      "word": "intimate",
+      "lemma": "intimate",
+      "level": "C1",
+      "hebrew": "אינטימי",
+      "explanation_hebrew": "אישי, חם וקרוב מאוד",
+      "pronunciation_hebrew": "אִינְטִימֶט",
+      "example": "The shop feels cosy and intimate."
+    },
+    {
+      "word": "despite",
+      "lemma": "despite",
+      "level": "B2",
+      "hebrew": "למרות",
+      "explanation_hebrew": "על אף, חרף",
+      "pronunciation_hebrew": "דִיסְפַּייט",
+      "example": "Despite the challenges, they stayed close."
     }
   ],
   "quiz": [
     {
       "id": "B-q1",
-      "word": "coincides",
+      "word": "diagnosed",
       "type": "english_to_hebrew",
-      "question": "What does “coincides” mean?",
+      "question": "What does “diagnosed” mean?",
       "options": [
-        "חופף, מתרחש יחד עם",
-        "להיחלש, להסס",
-        "ראשוני, התחלתי",
-        "רצון, תשוקה"
+        "פונדקאות",
+        "עקר",
+        "פונדקאית",
+        "אובחן"
       ],
-      "correct_answer": "חופף, מתרחש יחד עם",
-      "explanation_hebrew": "“coincides” = חופף, מתרחש יחד עם (קורה באותו זמן כמו משהו אחר)"
+      "correct_answer": "אובחן",
+      "explanation_hebrew": "“diagnosed” = אובחן — זוהה אצלו מצב רפואי."
     },
     {
       "id": "B-q2",
-      "word": "desire",
+      "word": "infertile",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “רצון, תשוקה”?",
+      "question": "מה הפירוש של המילה “עקר”?",
       "options": [
-        "desire",
-        "fades",
-        "falter",
-        "initial"
+        "surrogacy",
+        "surrogate",
+        "treatment",
+        "infertile"
       ],
-      "correct_answer": "desire",
-      "explanation_hebrew": "“desire” בעברית היא רצון, תשוקה"
+      "correct_answer": "infertile",
+      "explanation_hebrew": "“infertile” = עקר — מי שאינו יכול להביא ילדים."
     },
     {
       "id": "B-q3",
-      "word": "falter",
+      "word": "surrogate",
       "type": "english_to_hebrew",
-      "question": "What does “falter” mean?",
+      "question": "What does “surrogate” mean?",
       "options": [
-        "ראשוני, התחלתי",
-        "כוונות",
-        "דוהה, נחלש",
-        "להיחלש, להסס"
+        "פוריות",
+        "טיפול",
+        "פונדקאות",
+        "פונדקאית"
       ],
-      "correct_answer": "להיחלש, להסס",
-      "explanation_hebrew": "“falter” = להיחלש, להסס (לאבד כוח או ביטחון ולהסס)"
+      "correct_answer": "פונדקאית",
+      "explanation_hebrew": "“surrogate” = פונדקאית — אישה הנושאת תינוק עבור אחרת."
     },
     {
       "id": "B-q4",
-      "word": "initial",
+      "word": "surrogacy",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “ראשוני, התחלתי”?",
+      "question": "מה הפירוש של המילה “פונדקאות”?",
       "options": [
-        "estimates",
-        "intentions",
-        "fades",
-        "initial"
+        "fertility",
+        "embryo",
+        "surrogacy",
+        "treatment"
       ],
-      "correct_answer": "initial",
-      "explanation_hebrew": "“initial” בעברית היא ראשוני, התחלתי"
+      "correct_answer": "surrogacy",
+      "explanation_hebrew": "“surrogacy” = פונדקאות — נשיאת היריון עבור זוג אחר."
     },
     {
       "id": "B-q5",
-      "word": "fades",
+      "word": "treatment",
       "type": "english_to_hebrew",
-      "question": "What does “fades” mean?",
+      "question": "What does “treatment” mean?",
       "options": [
-        "דוהה, נחלש",
-        "צרכנים",
-        "כוונות",
-        "מעריך, אומדן"
+        "פוריות",
+        "עובר",
+        "הקפיא",
+        "טיפול"
       ],
-      "correct_answer": "דוהה, נחלש",
-      "explanation_hebrew": "“fades” = דוהה, נחלש (נחלש ונעלם בהדרגה)"
+      "correct_answer": "טיפול",
+      "explanation_hebrew": "“treatment” = טיפול — טיפול רפואי במחלה."
     },
     {
       "id": "B-q6",
-      "word": "intentions",
+      "word": "fertility",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “כוונות”?",
+      "question": "מה הפירוש של המילה “פוריות”?",
       "options": [
-        "consumers",
-        "estimates",
-        "potentially",
-        "intentions"
+        "embryo",
+        "fertility",
+        "froze",
+        "chemotherapy"
       ],
-      "correct_answer": "intentions",
-      "explanation_hebrew": "“intentions” בעברית היא כוונות"
+      "correct_answer": "fertility",
+      "explanation_hebrew": "“fertility” = פוריות — היכולת להביא ילדים."
     },
     {
       "id": "B-q7",
-      "word": "estimates",
+      "word": "embryo",
       "type": "english_to_hebrew",
-      "question": "What does “estimates” mean?",
+      "question": "What does “embryo” mean?",
       "options": [
-        "מעריך, אומדן",
-        "באופן פוטנציאלי",
-        "צרכנים",
-        "לא רצוי"
+        "עובר",
+        "הקרנות",
+        "הקפיא",
+        "כימותרפיה"
       ],
-      "correct_answer": "מעריך, אומדן",
-      "explanation_hebrew": "“estimates” = מעריך, אומדן (מחשב בערך מספר או כמות)"
+      "correct_answer": "עובר",
+      "explanation_hebrew": "“embryo” = עובר — שלב מוקדם מאוד של התפתחות חיים."
     },
     {
       "id": "B-q8",
-      "word": "consumers",
+      "word": "froze",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “צרכנים”?",
+      "question": "מה הפירוש של המילה “הקפיא”?",
       "options": [
-        "potentially",
-        "misleading",
-        "unwanted",
-        "consumers"
+        "chemotherapy",
+        "radiotherapy",
+        "froze",
+        "intense"
       ],
-      "correct_answer": "consumers",
-      "explanation_hebrew": "“consumers” בעברית היא צרכנים"
+      "correct_answer": "froze",
+      "explanation_hebrew": "“froze” = הקפיא — שמר משהו בקור כדי לשמרו."
     },
     {
       "id": "B-q9",
-      "word": "potentially",
+      "word": "chemotherapy",
       "type": "english_to_hebrew",
-      "question": "What does “potentially” mean?",
+      "question": "What does “chemotherapy” mean?",
       "options": [
-        "מטעה",
-        "לא רצוי",
-        "באופן פוטנציאלי",
-        "הנחות"
+        "כימותרפיה",
+        "עז",
+        "לא מציאותי",
+        "הקרנות"
       ],
-      "correct_answer": "באופן פוטנציאלי",
-      "explanation_hebrew": "“potentially” = באופן פוטנציאלי (בצורה שעשויה לקרות)"
+      "correct_answer": "כימותרפיה",
+      "explanation_hebrew": "“chemotherapy” = כימותרפיה — טיפול בסרטן באמצעות תרופות."
     },
     {
       "id": "B-q10",
-      "word": "unwanted",
+      "word": "radiotherapy",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “לא רצוי”?",
+      "question": "מה הפירוש של המילה “הקרנות”?",
       "options": [
-        "misleading",
-        "discounts",
-        "unwanted",
-        "sneaky"
+        "intense",
+        "radiotherapy",
+        "frightened",
+        "surreal"
       ],
-      "correct_answer": "unwanted",
-      "explanation_hebrew": "“unwanted” בעברית היא לא רצוי"
+      "correct_answer": "radiotherapy",
+      "explanation_hebrew": "“radiotherapy” = הקרנות — טיפול בסרטן באמצעות קרינה."
     },
     {
       "id": "B-q11",
-      "word": "misleading",
+      "word": "intense",
       "type": "english_to_hebrew",
-      "question": "What does “misleading” mean?",
+      "question": "What does “intense” mean?",
       "options": [
-        "מטעה",
-        "הנחות",
-        "ערמומי, חמקני",
-        "חידוש"
+        "מפוחד",
+        "לא מציאותי",
+        "עז",
+        "יסודי"
       ],
-      "correct_answer": "מטעה",
-      "explanation_hebrew": "“misleading” = מטעה (גורם לאנשים להאמין למשהו לא נכון)"
+      "correct_answer": "עז",
+      "explanation_hebrew": "“intense” = עז — חזק מאוד בעוצמתו."
     },
     {
       "id": "B-q12",
-      "word": "discounts",
+      "word": "surreal",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “הנחות”?",
+      "question": "מה הפירוש של המילה “לא מציאותי”?",
       "options": [
-        "discounts",
-        "renewal",
-        "reasonable",
-        "sneaky"
+        "prospect",
+        "frightened",
+        "surreal",
+        "fundamental"
       ],
-      "correct_answer": "discounts",
-      "explanation_hebrew": "“discounts” בעברית היא הנחות"
+      "correct_answer": "surreal",
+      "explanation_hebrew": "“surreal” = לא מציאותי — מוזר וחלומי, כאילו לא אמיתי."
     },
     {
       "id": "B-q13",
-      "word": "sneaky",
+      "word": "frightened",
       "type": "english_to_hebrew",
-      "question": "What does “sneaky” mean?",
+      "question": "What does “frightened” mean?",
       "options": [
-        "ערמומי, חמקני",
-        "חידוש",
-        "סביר",
-        "פשוט, ישיר"
+        "סיכוי",
+        "יסודי",
+        "מפוחד",
+        "אבל"
       ],
-      "correct_answer": "ערמומי, חמקני",
-      "explanation_hebrew": "“sneaky” = ערמומי, חמקני (פועל בחשאי ובדרך לא הוגנת)"
+      "correct_answer": "מפוחד",
+      "explanation_hebrew": "“frightened” = מפוחד — חש פחד."
     },
     {
       "id": "B-q14",
-      "word": "renewal",
+      "word": "fundamental",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “חידוש”?",
+      "question": "מה הפירוש של המילה “יסודי”?",
       "options": [
-        "acknowledgement",
-        "straightforward",
-        "reasonable",
-        "renewal"
+        "fundamental",
+        "grief",
+        "prospect",
+        "reassured"
       ],
-      "correct_answer": "renewal",
-      "explanation_hebrew": "“renewal” בעברית היא חידוש"
+      "correct_answer": "fundamental",
+      "explanation_hebrew": "“fundamental” = יסודי — בסיסי וחשוב ביותר."
     },
     {
       "id": "B-q15",
-      "word": "reasonable",
+      "word": "prospect",
       "type": "english_to_hebrew",
-      "question": "What does “reasonable” mean?",
+      "question": "What does “prospect” mean?",
       "options": [
-        "תקנות",
-        "אישור (בכתב), הכרה",
-        "סביר",
-        "פשוט, ישיר"
+        "תהליך",
+        "הרגיע",
+        "אבל",
+        "סיכוי"
       ],
-      "correct_answer": "סביר",
-      "explanation_hebrew": "“reasonable” = סביר (הוגן והגיוני)"
+      "correct_answer": "סיכוי",
+      "explanation_hebrew": "“prospect” = סיכוי — אפשרות שמשהו יקרה בעתיד."
     },
     {
       "id": "B-q16",
-      "word": "straightforward",
+      "word": "grief",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “פשוט, ישיר”?",
+      "question": "מה הפירוש של המילה “אבל”?",
       "options": [
-        "regulations",
-        "existing",
-        "acknowledgement",
-        "straightforward"
+        "process",
+        "grief",
+        "reassured",
+        "disappointment"
       ],
-      "correct_answer": "straightforward",
-      "explanation_hebrew": "“straightforward” בעברית היא פשוט, ישיר"
+      "correct_answer": "grief",
+      "explanation_hebrew": "“grief” = אבל — עצב עמוק על אובדן."
     },
     {
       "id": "B-q17",
-      "word": "acknowledgement",
+      "word": "reassured",
       "type": "english_to_hebrew",
-      "question": "What does “acknowledgement” mean?",
+      "question": "What does “reassured” mean?",
       "options": [
-        "זכאי",
-        "תקנות",
-        "אישור (בכתב), הכרה",
-        "קיים"
+        "אכזבה",
+        "הרגיע",
+        "תהליך",
+        "ציפייה"
       ],
-      "correct_answer": "אישור (בכתב), הכרה",
-      "explanation_hebrew": "“acknowledgement” = אישור (בכתב), הכרה (הודעה שמאשרת קבלת משהו)"
+      "correct_answer": "הרגיע",
+      "explanation_hebrew": "“reassured” = הרגיע — גרם למישהו להרגיש בטוח יותר."
     },
     {
       "id": "B-q18",
-      "word": "regulations",
+      "word": "process",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “תקנות”?",
+      "question": "מה הפירוש של המילה “תהליך”?",
       "options": [
-        "breaches",
-        "existing",
-        "entitled",
-        "regulations"
+        "process",
+        "struggling",
+        "anticipation",
+        "disappointment"
       ],
-      "correct_answer": "regulations",
-      "explanation_hebrew": "“regulations” בעברית היא תקנות"
+      "correct_answer": "process",
+      "explanation_hebrew": "“process” = תהליך — סדרת שלבים, או להתמודד רגשית."
     },
     {
       "id": "B-q19",
-      "word": "existing",
+      "word": "disappointment",
       "type": "english_to_hebrew",
-      "question": "What does “existing” mean?",
+      "question": "What does “disappointment” mean?",
       "options": [
-        "חובות",
-        "מפר",
-        "זכאי",
-        "קיים"
+        "ציפייה",
+        "אכזבה",
+        "הזדמנות",
+        "נאבק"
       ],
-      "correct_answer": "קיים",
-      "explanation_hebrew": "“existing” = קיים (שכבר נמצא עכשיו)"
+      "correct_answer": "אכזבה",
+      "explanation_hebrew": "“disappointment” = אכזבה — תחושה רעה כשמשהו לא מצליח."
     },
     {
       "id": "B-q20",
-      "word": "entitled",
+      "word": "anticipation",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “זכאי”?",
+      "question": "מה הפירוש של המילה “ציפייה”?",
       "options": [
-        "entitled",
-        "breaches",
-        "duties",
-        "penalties"
+        "arose",
+        "anticipation",
+        "opportunity",
+        "struggling"
       ],
-      "correct_answer": "entitled",
-      "explanation_hebrew": "“entitled” בעברית היא זכאי"
+      "correct_answer": "anticipation",
+      "explanation_hebrew": "“anticipation” = ציפייה — המתנה דרוכה לקראת משהו."
     },
     {
       "id": "B-q21",
-      "word": "breaches",
+      "word": "struggling",
       "type": "english_to_hebrew",
-      "question": "What does “breaches” mean?",
+      "question": "What does “struggling” mean?",
       "options": [
-        "אכיפה",
-        "חובות",
-        "קנסות, עונשים",
-        "מפר"
+        "נאבק",
+        "אינטימי",
+        "הזדמנות",
+        "צץ"
       ],
-      "correct_answer": "מפר",
-      "explanation_hebrew": "“breaches” = מפר (עובר על כלל או חוזה)"
+      "correct_answer": "נאבק",
+      "explanation_hebrew": "“struggling” = נאבק — מתמודד בקושי רב."
     },
     {
       "id": "B-q22",
-      "word": "duties",
+      "word": "opportunity",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “חובות”?",
+      "question": "מה הפירוש של המילה “הזדמנות”?",
       "options": [
-        "exempt",
-        "duties",
-        "penalties",
-        "enforcement"
+        "despite",
+        "intimate",
+        "arose",
+        "opportunity"
       ],
-      "correct_answer": "duties",
-      "explanation_hebrew": "“duties” בעברית היא חובות"
+      "correct_answer": "opportunity",
+      "explanation_hebrew": "“opportunity” = הזדמנות — מצב המאפשר לעשות משהו."
     },
     {
       "id": "B-q23",
-      "word": "penalties",
+      "word": "arose",
       "type": "english_to_hebrew",
-      "question": "What does “penalties” mean?",
+      "question": "What does “arose” mean?",
       "options": [
-        "חופף, מתרחש יחד עם",
-        "קנסות, עונשים",
-        "פטור",
-        "אכיפה"
+        "צץ",
+        "למרות",
+        "אובחן",
+        "אינטימי"
       ],
-      "correct_answer": "קנסות, עונשים",
-      "explanation_hebrew": "“penalties” = קנסות, עונשים (עונשים על הפרת חוק)"
+      "correct_answer": "צץ",
+      "explanation_hebrew": "“arose” = צץ — הופיע או קרה."
     },
     {
       "id": "B-q24",
-      "word": "enforcement",
+      "word": "intimate",
       "type": "hebrew_to_english",
-      "question": "איזו מילה באנגלית פירושה “אכיפה”?",
+      "question": "מה הפירוש של המילה “אינטימי”?",
       "options": [
-        "coincides",
-        "enforcement",
-        "desire",
-        "exempt"
+        "despite",
+        "diagnosed",
+        "intimate",
+        "infertile"
       ],
-      "correct_answer": "enforcement",
-      "explanation_hebrew": "“enforcement” בעברית היא אכיפה"
+      "correct_answer": "intimate",
+      "explanation_hebrew": "“intimate” = אינטימי — אישי, חם וקרוב מאוד."
     },
     {
       "id": "B-q25",
-      "word": "exempt",
+      "word": "despite",
       "type": "english_to_hebrew",
-      "question": "What does “exempt” mean?",
+      "question": "What does “despite” mean?",
       "options": [
-        "רצון, תשוקה",
-        "להיחלש, להסס",
-        "חופף, מתרחש יחד עם",
-        "פטור"
+        "למרות",
+        "פונדקאית",
+        "עקר",
+        "אובחן"
       ],
-      "correct_answer": "פטור",
-      "explanation_hebrew": "“exempt” = פטור (משוחרר מחובה או מכלל)"
+      "correct_answer": "למרות",
+      "explanation_hebrew": "“despite” = למרות — על אף, חרף."
     }
   ]
 }
